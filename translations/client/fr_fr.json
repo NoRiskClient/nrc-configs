@@ -2518,5 +2518,6 @@
   "nrc.cosmetics.spray.error.no_surface": "Aucune surface à taguer",
   "nrc.cosmetics.spray.error.not_owned": "Tu ne possèdes pas ce spray",
   "nrc.cosmetics.spray.error.server_cooldown": "Tu tagues trop vite",
-  "nrc.cosmetics.spray.error.refused": "Ce spray a été refusé"
+  "nrc.cosmetics.spray.error.refused": "Ce spray a été refusé",
+  "nrc.ui.modules.value.sprayVisibility": "Visibilité des sprays"
 }

@@ -2520,5 +2520,6 @@
   "nrc.cosmetics.spray.error.no_surface": "Keine Fläche zum Sprühen",
   "nrc.cosmetics.spray.error.not_owned": "Dieses Spray gehört dir nicht",
   "nrc.cosmetics.spray.error.server_cooldown": "Du sprühst zu schnell",
-  "nrc.cosmetics.spray.error.refused": "Dieses Spray wurde abgelehnt"
+  "nrc.cosmetics.spray.error.refused": "Dieses Spray wurde abgelehnt",
+  "nrc.ui.modules.value.sprayVisibility": "Spray-Sichtbarkeit"
 }

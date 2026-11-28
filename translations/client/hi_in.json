@@ -2518,5 +2518,6 @@
   "nrc.cosmetics.spray.error.no_surface": "स्प्रे करने के लिए कोई सतह नहीं",
   "nrc.cosmetics.spray.error.not_owned": "यह स्प्रे आपके पास नहीं है",
   "nrc.cosmetics.spray.error.server_cooldown": "आप बहुत तेज़ी से स्प्रे कर रहे हैं",
-  "nrc.cosmetics.spray.error.refused": "यह स्प्रे अस्वीकार कर दिया गया"
+  "nrc.cosmetics.spray.error.refused": "यह स्प्रे अस्वीकार कर दिया गया",
+  "nrc.ui.modules.value.sprayVisibility": "स्प्रे दृश्यता"
 }

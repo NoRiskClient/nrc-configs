@@ -2518,5 +2518,6 @@
   "nrc.cosmetics.spray.error.no_surface": "Нет поверхности для граффити",
   "nrc.cosmetics.spray.error.not_owned": "У тебя нет этого граффити",
   "nrc.cosmetics.spray.error.server_cooldown": "Ты наносишь граффити слишком быстро",
-  "nrc.cosmetics.spray.error.refused": "Это граффити было отклонено"
+  "nrc.cosmetics.spray.error.refused": "Это граффити было отклонено",
+  "nrc.ui.modules.value.sprayVisibility": "Видимость граффити"
 }

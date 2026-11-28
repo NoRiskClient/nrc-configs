@@ -2520,5 +2520,6 @@
   "nrc.cosmetics.spray.error.no_surface": "No surface to spray on",
   "nrc.cosmetics.spray.error.not_owned": "You don't own this spray",
   "nrc.cosmetics.spray.error.server_cooldown": "You're spraying too fast",
-  "nrc.cosmetics.spray.error.refused": "This spray was rejected"
+  "nrc.cosmetics.spray.error.refused": "This spray was rejected",
+  "nrc.ui.modules.value.sprayVisibility": "Spray Visibility"
 }

@@ -2518,5 +2518,6 @@
   "nrc.cosmetics.spray.error.no_surface": "No hay superficie para pintar",
   "nrc.cosmetics.spray.error.not_owned": "No tienes este spray",
   "nrc.cosmetics.spray.error.server_cooldown": "Estás pintando demasiado rápido",
-  "nrc.cosmetics.spray.error.refused": "Este spray fue rechazado"
+  "nrc.cosmetics.spray.error.refused": "Este spray fue rechazado",
+  "nrc.ui.modules.value.sprayVisibility": "Visibilidad de sprays"
 }

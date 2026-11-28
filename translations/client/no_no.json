@@ -1665,5 +1665,6 @@
   "nrc.cosmetics.spray.error.no_surface": "Ingen flate å spraye på",
   "nrc.cosmetics.spray.error.not_owned": "Du eier ikke denne sprayen",
   "nrc.cosmetics.spray.error.server_cooldown": "Du sprayer for fort",
-  "nrc.cosmetics.spray.error.refused": "Denne sprayen ble avvist"
+  "nrc.cosmetics.spray.error.refused": "Denne sprayen ble avvist",
+  "nrc.ui.modules.value.sprayVisibility": "Spraysynlighet"
 }

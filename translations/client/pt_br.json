@@ -2518,5 +2518,6 @@
   "nrc.cosmetics.spray.error.no_surface": "Nenhuma superfície para grafitar",
   "nrc.cosmetics.spray.error.not_owned": "Você não possui este spray",
   "nrc.cosmetics.spray.error.server_cooldown": "Você está grafitando rápido demais",
-  "nrc.cosmetics.spray.error.refused": "Este spray foi recusado"
+  "nrc.cosmetics.spray.error.refused": "Este spray foi recusado",
+  "nrc.ui.modules.value.sprayVisibility": "Visibilidade dos sprays"
 }
