@@ -2506,5 +2506,17 @@
   "nrc.chat.wizard.add": "Add",
   "nrc.chat.sound.pick": "Pick a sound",
   "nrc.chat.find.placeholder": "Search...",
-  "nrc.chat.find.empty": "Nothing found"
+  "nrc.chat.find.empty": "Nothing found",
+  "nrc.cosmetics.spray.sprayed": "%s स्प्रे किया (%sx%s ब्लॉक)",
+  "nrc.cosmetics.spray.cleared": "सभी स्प्रे हटा दिए गए",
+  "nrc.cosmetics.spray.none": "कोई स्प्रे नहीं मिला (टेस्ट फ़ोल्डर: %s)",
+  "nrc.cosmetics.spray.list": "स्प्रे: %s",
+  "nrc.cosmetics.spray.error.unavailable": "आप अभी स्प्रे नहीं कर सकते",
+  "nrc.cosmetics.spray.error.cooldown": "दोबारा स्प्रे करने से पहले %s सेकंड रुकें",
+  "nrc.cosmetics.spray.error.not_found": "स्प्रे '%s' नहीं मिला",
+  "nrc.cosmetics.spray.error.no_block": "पहुँच में कोई ब्लॉक नहीं",
+  "nrc.cosmetics.spray.error.no_surface": "स्प्रे करने के लिए कोई सतह नहीं",
+  "nrc.cosmetics.spray.error.not_owned": "यह स्प्रे आपके पास नहीं है",
+  "nrc.cosmetics.spray.error.server_cooldown": "आप बहुत तेज़ी से स्प्रे कर रहे हैं",
+  "nrc.cosmetics.spray.error.refused": "यह स्प्रे अस्वीकार कर दिया गया"
 }

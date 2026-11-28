@@ -2506,5 +2506,17 @@
   "nrc.chat.wizard.add": "Add",
   "nrc.chat.sound.pick": "Pick a sound",
   "nrc.chat.find.placeholder": "Search...",
-  "nrc.chat.find.empty": "Nothing found"
+  "nrc.chat.find.empty": "Nothing found",
+  "nrc.cosmetics.spray.sprayed": "%s pintado (%sx%s bloques)",
+  "nrc.cosmetics.spray.cleared": "Todos los sprays eliminados",
+  "nrc.cosmetics.spray.none": "No se encontraron sprays (carpeta de prueba: %s)",
+  "nrc.cosmetics.spray.list": "Sprays: %s",
+  "nrc.cosmetics.spray.error.unavailable": "No puedes pintar ahora mismo",
+  "nrc.cosmetics.spray.error.cooldown": "Espera %ss antes de volver a pintar",
+  "nrc.cosmetics.spray.error.not_found": "Spray '%s' no encontrado",
+  "nrc.cosmetics.spray.error.no_block": "No hay ningún bloque al alcance",
+  "nrc.cosmetics.spray.error.no_surface": "No hay superficie para pintar",
+  "nrc.cosmetics.spray.error.not_owned": "No tienes este spray",
+  "nrc.cosmetics.spray.error.server_cooldown": "Estás pintando demasiado rápido",
+  "nrc.cosmetics.spray.error.refused": "Este spray fue rechazado"
 }

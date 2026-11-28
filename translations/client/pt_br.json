@@ -2506,5 +2506,17 @@
   "nrc.chat.wizard.add": "Add",
   "nrc.chat.sound.pick": "Pick a sound",
   "nrc.chat.find.placeholder": "Search...",
-  "nrc.chat.find.empty": "Nothing found"
+  "nrc.chat.find.empty": "Nothing found",
+  "nrc.cosmetics.spray.sprayed": "%s grafitado (%sx%s blocos)",
+  "nrc.cosmetics.spray.cleared": "Todos os sprays foram removidos",
+  "nrc.cosmetics.spray.none": "Nenhum spray encontrado (pasta de teste: %s)",
+  "nrc.cosmetics.spray.list": "Sprays: %s",
+  "nrc.cosmetics.spray.error.unavailable": "Você não pode grafitar agora",
+  "nrc.cosmetics.spray.error.cooldown": "Espere %ss antes de grafitar de novo",
+  "nrc.cosmetics.spray.error.not_found": "Spray '%s' não encontrado",
+  "nrc.cosmetics.spray.error.no_block": "Nenhum bloco ao alcance",
+  "nrc.cosmetics.spray.error.no_surface": "Nenhuma superfície para grafitar",
+  "nrc.cosmetics.spray.error.not_owned": "Você não possui este spray",
+  "nrc.cosmetics.spray.error.server_cooldown": "Você está grafitando rápido demais",
+  "nrc.cosmetics.spray.error.refused": "Este spray foi recusado"
 }

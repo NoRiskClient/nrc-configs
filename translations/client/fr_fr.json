@@ -2506,5 +2506,17 @@
   "nrc.chat.wizard.add": "Add",
   "nrc.chat.sound.pick": "Pick a sound",
   "nrc.chat.find.placeholder": "Search...",
-  "nrc.chat.find.empty": "Nothing found"
+  "nrc.chat.find.empty": "Nothing found",
+  "nrc.cosmetics.spray.sprayed": "%s tagué (%sx%s blocs)",
+  "nrc.cosmetics.spray.cleared": "Tous les sprays ont été supprimés",
+  "nrc.cosmetics.spray.none": "Aucun spray trouvé (dossier de test : %s)",
+  "nrc.cosmetics.spray.list": "Sprays : %s",
+  "nrc.cosmetics.spray.error.unavailable": "Tu ne peux pas taguer pour le moment",
+  "nrc.cosmetics.spray.error.cooldown": "Attends %ss avant de taguer à nouveau",
+  "nrc.cosmetics.spray.error.not_found": "Spray '%s' introuvable",
+  "nrc.cosmetics.spray.error.no_block": "Aucun bloc à portée",
+  "nrc.cosmetics.spray.error.no_surface": "Aucune surface à taguer",
+  "nrc.cosmetics.spray.error.not_owned": "Tu ne possèdes pas ce spray",
+  "nrc.cosmetics.spray.error.server_cooldown": "Tu tagues trop vite",
+  "nrc.cosmetics.spray.error.refused": "Ce spray a été refusé"
 }
