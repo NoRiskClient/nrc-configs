@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Ten gracz nie ma tabliczki z imieniem do zgłoszenia.",
   "nrc.moderation.report.error.already_reported": "Już to zgłosiłeś.",
   "nrc.moderation.report.error.cooldown": "Poczekaj przed kolejnym zgłoszeniem.",
+  "nrc.moderation.report.error.self": "Nie możesz zgłosić samego siebie.",
+  "nrc.moderation.report.error.too_long": "Twój tekst jest za długi (maks. %s znaków).",
   "nrc.core.error.user_not_found": "Nie znaleziono użytkownika.",
   "nrc.core.advent_calendar.unknown_item": "Nieznany przedmiot kalendarza adwentowego.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Nie możesz jeszcze otworzyć przyszłego dnia.",

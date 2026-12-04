@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Este jugador no tiene etiqueta de nombre que reportar.",
   "nrc.moderation.report.error.already_reported": "Ya has reportado esto.",
   "nrc.moderation.report.error.cooldown": "Espera antes de volver a reportar.",
+  "nrc.moderation.report.error.self": "No puedes reportarte a ti mismo.",
+  "nrc.moderation.report.error.too_long": "Tu texto es demasiado largo (máx. %s caracteres).",
   "nrc.core.error.user_not_found": "Usuario no encontrado.",
   "nrc.core.advent_calendar.unknown_item": "Objeto del calendario de adviento desconocido.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Todavía no puedes abrir un día futuro.",

@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Este jogador não tem nametag para denunciar.",
   "nrc.moderation.report.error.already_reported": "Você já denunciou isso.",
   "nrc.moderation.report.error.cooldown": "Aguarde antes de denunciar novamente.",
+  "nrc.moderation.report.error.self": "Você não pode denunciar a si mesmo.",
+  "nrc.moderation.report.error.too_long": "Seu texto é muito longo (máx. %s caracteres).",
   "nrc.core.error.user_not_found": "Usuário não encontrado.",
   "nrc.core.advent_calendar.unknown_item": "Item de calendário do advento desconhecido.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Você ainda não pode abrir um dia futuro.",

@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Bu oyuncunun şikayet edilecek isim etiketi yok.",
   "nrc.moderation.report.error.already_reported": "Bunu zaten şikayet ettin.",
   "nrc.moderation.report.error.cooldown": "Tekrar şikayet etmeden önce bekle.",
+  "nrc.moderation.report.error.self": "Kendini şikayet edemezsin.",
+  "nrc.moderation.report.error.too_long": "Metnin çok uzun (en fazla %s karakter).",
   "nrc.core.error.user_not_found": "Kullanıcı bulunamadı.",
   "nrc.core.advent_calendar.unknown_item": "Bilinmeyen advent takvimi öğesi.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Henüz ileriki bir günü açamazsın.",

@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Ce joueur n'a pas de tag de nom à signaler.",
   "nrc.moderation.report.error.already_reported": "Vous avez déjà signalé ceci.",
   "nrc.moderation.report.error.cooldown": "Veuillez patienter avant de signaler à nouveau.",
+  "nrc.moderation.report.error.self": "Tu ne peux pas te signaler toi-même.",
+  "nrc.moderation.report.error.too_long": "Ton texte est trop long (max. %s caractères).",
   "nrc.core.error.user_not_found": "Utilisateur introuvable.",
   "nrc.core.advent_calendar.unknown_item": "Objet du calendrier de l'Avent inconnu.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Vous ne pouvez pas encore ouvrir un jour futur.",

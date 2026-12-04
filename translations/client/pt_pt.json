@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Este jogador não tem etiqueta de nome para denunciar.",
   "nrc.moderation.report.error.already_reported": "Já denunciaste isto.",
   "nrc.moderation.report.error.cooldown": "Aguarda antes de denunciar novamente.",
+  "nrc.moderation.report.error.self": "Não te podes denunciar a ti próprio.",
+  "nrc.moderation.report.error.too_long": "O teu texto é demasiado longo (máx. %s caracteres).",
   "nrc.core.error.user_not_found": "Utilizador não encontrado.",
   "nrc.core.advent_calendar.unknown_item": "Item de calendário do Advento desconhecido.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Ainda não podes abrir um dia futuro.",

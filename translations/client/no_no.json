@@ -669,6 +669,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Denne spilleren har ingen navneskilt å rapportere.",
   "nrc.moderation.report.error.already_reported": "Du har allerede rapportert dette.",
   "nrc.moderation.report.error.cooldown": "Vent litt før du rapporterer igjen.",
+  "nrc.moderation.report.error.self": "Du kan ikke rapportere deg selv.",
+  "nrc.moderation.report.error.too_long": "Teksten din er for lang (maks. %s tegn).",
   "nrc.core.error.user_not_found": "Bruker ikke funnet.",
   "nrc.core.advent_calendar.unknown_item": "Ukjent adventskalender-gjenstand.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Du kan ikke åpne en fremtidig dag ennå.",

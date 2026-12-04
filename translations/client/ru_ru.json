@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "У этого игрока нет тега имени для жалобы.",
   "nrc.moderation.report.error.already_reported": "Вы уже подали жалобу на это.",
   "nrc.moderation.report.error.cooldown": "Подождите перед повторной отправкой жалобы.",
+  "nrc.moderation.report.error.self": "Нельзя пожаловаться на самого себя.",
+  "nrc.moderation.report.error.too_long": "Текст слишком длинный (макс. %s символов).",
   "nrc.core.error.user_not_found": "Пользователь не найден.",
   "nrc.core.advent_calendar.unknown_item": "Неизвестный предмет адвент-календаря.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Вы ещё не можете открыть день из будущего.",

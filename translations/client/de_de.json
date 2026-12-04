@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "Dieser Spieler hat kein Namensschild zum Melden.",
   "nrc.moderation.report.error.already_reported": "Du hast das bereits gemeldet.",
   "nrc.moderation.report.error.cooldown": "Warte, bevor du dich erneut meldest.",
+  "nrc.moderation.report.error.self": "Du kannst dich nicht selbst melden.",
+  "nrc.moderation.report.error.too_long": "Dein Text ist zu lang (max. %s Zeichen).",
   "nrc.core.error.user_not_found": "Benutzer nicht gefunden.",
   "nrc.core.advent_calendar.unknown_item": "Unbekannter Adventskalender-Gegenstand.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "Du kannst einen zukünftigen Tag noch nicht öffnen.",

@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "इस खिलाड़ी के पास रिपोर्ट करने योग्य कोई नेमटैग नहीं है।",
   "nrc.moderation.report.error.already_reported": "आपने इसे पहले ही रिपोर्ट कर दिया है।",
   "nrc.moderation.report.error.cooldown": "दोबारा रिपोर्ट करने से पहले प्रतीक्षा करें।",
+  "nrc.moderation.report.error.self": "आप खुद को रिपोर्ट नहीं कर सकते।",
+  "nrc.moderation.report.error.too_long": "आपका टेक्स्ट बहुत लंबा है (अधिकतम %s अक्षर)।",
   "nrc.core.error.user_not_found": "उपयोगकर्ता नहीं मिला।",
   "nrc.core.advent_calendar.unknown_item": "अज्ञात एडवेंट कैलेंडर आइटम।",
   "nrc.core.error.advent_calender.cant_claim_future_day": "आप अभी कोई भविष्य का दिन नहीं खोल सकते।",

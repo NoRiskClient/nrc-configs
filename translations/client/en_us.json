@@ -1577,6 +1577,8 @@
   "nrc.moderation.cosmetics.report.error.no_additional_nametag": "This player has no nametag to report.",
   "nrc.moderation.report.error.already_reported": "You already reported this.",
   "nrc.moderation.report.error.cooldown": "Please wait before reporting again.",
+  "nrc.moderation.report.error.self": "You can't report yourself.",
+  "nrc.moderation.report.error.too_long": "Your text is too long (max. %s characters).",
   "nrc.core.error.user_not_found": "User not found.",
   "nrc.core.advent_calendar.unknown_item": "Unknown advent calendar item.",
   "nrc.core.error.advent_calender.cant_claim_future_day": "You can't open a future day yet.",
