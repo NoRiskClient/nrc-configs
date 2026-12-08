@@ -2508,5 +2508,18 @@
   "nrc.chat.wizard.add": "Add",
   "nrc.chat.sound.pick": "Pick a sound",
   "nrc.chat.find.placeholder": "Search...",
-  "nrc.chat.find.empty": "Nothing found"
+  "nrc.chat.find.empty": "Nothing found",
+  "nrc.cosmetics.spray.sprayed": "Нанесён %s (%sx%s блоков)",
+  "nrc.cosmetics.spray.cleared": "Все граффити удалены",
+  "nrc.cosmetics.spray.none": "Граффити не найдены (тестовая папка: %s)",
+  "nrc.cosmetics.spray.list": "Граффити: %s",
+  "nrc.cosmetics.spray.error.unavailable": "Сейчас нельзя нанести граффити",
+  "nrc.cosmetics.spray.error.cooldown": "Подожди %s с, прежде чем наносить снова",
+  "nrc.cosmetics.spray.error.not_found": "Граффити '%s' не найдено",
+  "nrc.cosmetics.spray.error.no_block": "Нет блока в зоне досягаемости",
+  "nrc.cosmetics.spray.error.no_surface": "Нет поверхности для граффити",
+  "nrc.cosmetics.spray.error.not_owned": "У тебя нет этого граффити",
+  "nrc.cosmetics.spray.error.server_cooldown": "Ты наносишь граффити слишком быстро",
+  "nrc.cosmetics.spray.error.refused": "Это граффити было отклонено",
+  "nrc.ui.modules.value.sprayVisibility": "Видимость граффити"
 }

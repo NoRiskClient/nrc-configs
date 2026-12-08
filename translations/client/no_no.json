@@ -1655,5 +1655,18 @@
   "nrc.voicechat.denied": "NoRisk-talechat er ikke tilgjengelig: %s",
   "nrc.voicechat.denied.incompatible": "Simple Voice Chat-versjonen din (%s) støttes ikke av NoRisk-talechat. Oppdater den",
   "nrc.ui.emote.duo.tooltip.title": "Duo-emote",
-  "nrc.ui.emote.duo.tooltip.description": "Spill den ved siden av andre spillere. De kan bli med med ett tastetrykk."
+  "nrc.ui.emote.duo.tooltip.description": "Spill den ved siden av andre spillere. De kan bli med med ett tastetrykk.",
+  "nrc.cosmetics.spray.sprayed": "%s sprayet (%sx%s blokker)",
+  "nrc.cosmetics.spray.cleared": "Alle sprayer fjernet",
+  "nrc.cosmetics.spray.none": "Fant ingen sprayer (testmappe: %s)",
+  "nrc.cosmetics.spray.list": "Sprayer: %s",
+  "nrc.cosmetics.spray.error.unavailable": "Du kan ikke spraye akkurat nå",
+  "nrc.cosmetics.spray.error.cooldown": "Vent %ss før du sprayer igjen",
+  "nrc.cosmetics.spray.error.not_found": "Fant ikke sprayen '%s'",
+  "nrc.cosmetics.spray.error.no_block": "Ingen blokk innen rekkevidde",
+  "nrc.cosmetics.spray.error.no_surface": "Ingen flate å spraye på",
+  "nrc.cosmetics.spray.error.not_owned": "Du eier ikke denne sprayen",
+  "nrc.cosmetics.spray.error.server_cooldown": "Du sprayer for fort",
+  "nrc.cosmetics.spray.error.refused": "Denne sprayen ble avvist",
+  "nrc.ui.modules.value.sprayVisibility": "Spraysynlighet"
 }

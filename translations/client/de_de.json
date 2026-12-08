@@ -2510,5 +2510,18 @@
   "nrc.chat.wizard.add": "Hinzufügen",
   "nrc.chat.sound.pick": "Sound wählen",
   "nrc.chat.find.placeholder": "Suchen...",
-  "nrc.chat.find.empty": "Nichts gefunden"
+  "nrc.chat.find.empty": "Nichts gefunden",
+  "nrc.cosmetics.spray.sprayed": "%s gesprüht (%sx%s Blöcke)",
+  "nrc.cosmetics.spray.cleared": "Alle Sprays entfernt",
+  "nrc.cosmetics.spray.none": "Keine Sprays gefunden (Test-Ordner: %s)",
+  "nrc.cosmetics.spray.list": "Sprays: %s",
+  "nrc.cosmetics.spray.error.unavailable": "Du kannst gerade nicht sprühen",
+  "nrc.cosmetics.spray.error.cooldown": "Warte %ss, bevor du wieder sprühst",
+  "nrc.cosmetics.spray.error.not_found": "Spray '%s' nicht gefunden",
+  "nrc.cosmetics.spray.error.no_block": "Kein Block in Reichweite",
+  "nrc.cosmetics.spray.error.no_surface": "Keine Fläche zum Sprühen",
+  "nrc.cosmetics.spray.error.not_owned": "Dieses Spray gehört dir nicht",
+  "nrc.cosmetics.spray.error.server_cooldown": "Du sprühst zu schnell",
+  "nrc.cosmetics.spray.error.refused": "Dieses Spray wurde abgelehnt",
+  "nrc.ui.modules.value.sprayVisibility": "Spray-Sichtbarkeit"
 }

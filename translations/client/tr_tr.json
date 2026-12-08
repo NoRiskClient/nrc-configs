@@ -2508,5 +2508,18 @@
   "nrc.chat.wizard.add": "Add",
   "nrc.chat.sound.pick": "Pick a sound",
   "nrc.chat.find.placeholder": "Search...",
-  "nrc.chat.find.empty": "Nothing found"
+  "nrc.chat.find.empty": "Nothing found",
+  "nrc.cosmetics.spray.sprayed": "%s sprey yapıldı (%sx%s blok)",
+  "nrc.cosmetics.spray.cleared": "Tüm spreyler kaldırıldı",
+  "nrc.cosmetics.spray.none": "Sprey bulunamadı (test klasörü: %s)",
+  "nrc.cosmetics.spray.list": "Spreyler: %s",
+  "nrc.cosmetics.spray.error.unavailable": "Şu anda sprey yapamazsın",
+  "nrc.cosmetics.spray.error.cooldown": "Tekrar sprey yapmadan önce %ss bekle",
+  "nrc.cosmetics.spray.error.not_found": "'%s' spreyi bulunamadı",
+  "nrc.cosmetics.spray.error.no_block": "Menzilde blok yok",
+  "nrc.cosmetics.spray.error.no_surface": "Sprey yapılacak yüzey yok",
+  "nrc.cosmetics.spray.error.not_owned": "Bu spreye sahip değilsin",
+  "nrc.cosmetics.spray.error.server_cooldown": "Çok hızlı sprey yapıyorsun",
+  "nrc.cosmetics.spray.error.refused": "Bu sprey reddedildi",
+  "nrc.ui.modules.value.sprayVisibility": "Sprey Görünürlüğü"
 }
