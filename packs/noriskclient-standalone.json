@@ -322,6 +322,13 @@
                         "filename": null,
                         "source": null
                     }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5949709-dev-nrc-mini+fabric.26.4",
+                        "filename": null,
+                        "source": null
+                    }
                 }
             }
         }
