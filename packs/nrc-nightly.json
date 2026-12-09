@@ -322,6 +322,13 @@
                         "filename": null,
                         "source": null
                     }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5938616-dev-nrc-mini+fabric.26.4",
+                        "filename": null,
+                        "source": null
+                    }
                 }
             }
         },
@@ -640,6 +647,13 @@
                 "26.3": {
                     "fabric": {
                         "identifier": "26.4.5911211-dev-nrc-mini+fabric.26.3",
+                        "filename": null,
+                        "source": null
+                    }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5911211-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -964,6 +978,13 @@
                         "filename": null,
                         "source": null
                     }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5937288-dev-nrc-mini+fabric.26.4",
+                        "filename": null,
+                        "source": null
+                    }
                 }
             }
         },
@@ -1282,6 +1303,13 @@
                 "26.3": {
                     "fabric": {
                         "identifier": "26.4.5937288-dev-nrc-mini+fabric.26.3",
+                        "filename": null,
+                        "source": null
+                    }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5937288-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -1606,6 +1634,13 @@
                         "filename": null,
                         "source": null
                     }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5949709-dev-nrc-mini+fabric.26.4",
+                        "filename": null,
+                        "source": null
+                    }
                 }
             }
         },
@@ -1924,6 +1959,13 @@
                 "26.3": {
                     "fabric": {
                         "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.3",
+                        "filename": null,
+                        "source": null
+                    }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -2248,6 +2290,13 @@
                         "filename": null,
                         "source": null
                     }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.4",
+                        "filename": null,
+                        "source": null
+                    }
                 }
             }
         },
@@ -2566,6 +2615,13 @@
                 "26.3": {
                     "fabric": {
                         "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.3",
+                        "filename": null,
+                        "source": null
+                    }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -2890,6 +2946,13 @@
                         "filename": null,
                         "source": null
                     }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5949709-dev-nrc-mini+fabric.26.4",
+                        "filename": null,
+                        "source": null
+                    }
                 }
             }
         },
@@ -3007,6 +3070,13 @@
                 "26.3": {
                     "fabric": {
                         "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.3",
+                        "filename": null,
+                        "source": null
+                    }
+                },
+                "26.4": {
+                    "fabric": {
+                        "identifier": "26.4.5247850-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
