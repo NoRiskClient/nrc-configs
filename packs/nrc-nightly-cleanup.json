@@ -981,7 +981,7 @@
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.6157245-dev-26.4-test+fabric.26.4",
+                        "identifier": "26.4.6195825-dev-26.4-test+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -1309,7 +1309,7 @@
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.6188804-dev-26.4-test+fabric.26.4",
+                        "identifier": "26.4.6196856-dev-26.4-test+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -2949,7 +2949,7 @@
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.6161286-dev-26.4-test+fabric.26.4",
+                        "identifier": "26.4.6197686-dev-26.4-test+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
