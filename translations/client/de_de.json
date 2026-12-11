@@ -1248,6 +1248,7 @@
   "nrc.ui.modules.value.useCustomName": "Benutzerdefinierten Namen verwenden",
   "nrc.ui.modules.value.customName": "Benutzerdefinierter Name",
   "nrc.ui.modules.value.noVignette": "Keine Vignettierung",
+  "nrc.ui.modules.value.rawMouseInput": "Direkte Mauseingabe",
   "nrc.ui.modules.value.disableDimensionOrBoss": "Dimension oder Boss deaktivieren",
   "nrc.ui.modules.value.adjustMouseSensitivity": "Adjust Mouse Sensitivity",
   "nrc.ui.modules.value.friendsOnly": "Friends Only",

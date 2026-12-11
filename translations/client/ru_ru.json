@@ -1248,6 +1248,7 @@
   "nrc.ui.modules.value.useCustomName": "Использовать Своё Имя",
   "nrc.ui.modules.value.customName": "Своё Имя",
   "nrc.ui.modules.value.noVignette": "Без Виньетки",
+  "nrc.ui.modules.value.rawMouseInput": "Прямой ввод мыши",
   "nrc.ui.modules.value.disableDimensionOrBoss": "Отключить Измерение Или Босса",
   "nrc.ui.modules.value.adjustMouseSensitivity": "Настроить Чувствительность Мыши",
   "nrc.ui.modules.value.friendsOnly": "Только Друзья",

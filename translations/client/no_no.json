@@ -1,4 +1,5 @@
 {
+  "nrc.ui.modules.value.rawMouseInput": "Rå museinndata",
   "nrc.module_command.modules": "Moduler",
   "nrc.module_command.on": "på",
   "nrc.module_command.off": "av",

@@ -1248,6 +1248,7 @@
   "nrc.ui.modules.value.useCustomName": "कस्टम नाम का उपयोग करें",
   "nrc.ui.modules.value.customName": "कस्टम नाम",
   "nrc.ui.modules.value.noVignette": "कोई विगनेट नहीं",
+  "nrc.ui.modules.value.rawMouseInput": "रॉ माउस इनपुट",
   "nrc.ui.modules.value.disableDimensionOrBoss": "डाइमेंशन या बॉस अक्षम करें",
   "nrc.ui.modules.value.adjustMouseSensitivity": "माउस संवेदनशीलता समायोजित करें",
   "nrc.ui.modules.value.friendsOnly": "केवल दोस्त",

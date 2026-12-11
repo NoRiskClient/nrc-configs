@@ -1248,6 +1248,7 @@
   "nrc.ui.modules.value.useCustomName": "Usar Nome Personalizado",
   "nrc.ui.modules.value.customName": "Nome Personalizado",
   "nrc.ui.modules.value.noVignette": "Sem Vinheta",
+  "nrc.ui.modules.value.rawMouseInput": "Entrada bruta do mouse",
   "nrc.ui.modules.value.disableDimensionOrBoss": "Desativar Dimensão Ou Boss",
   "nrc.ui.modules.value.adjustMouseSensitivity": "Ajustar Sensibilidade do Mouse",
   "nrc.ui.modules.value.friendsOnly": "Apenas Amigos",

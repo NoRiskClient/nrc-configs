@@ -1248,6 +1248,7 @@
   "nrc.ui.modules.value.useCustomName": "Użyj Własnej Nazwy",
   "nrc.ui.modules.value.customName": "Własna Nazwa",
   "nrc.ui.modules.value.noVignette": "Bez Winiety",
+  "nrc.ui.modules.value.rawMouseInput": "Surowe wejście myszy",
   "nrc.ui.modules.value.disableDimensionOrBoss": "Wyłącz Wymiar Lub Bossa",
   "nrc.ui.modules.value.adjustMouseSensitivity": "Dostosuj Czułość Myszy",
   "nrc.ui.modules.value.friendsOnly": "Tylko Znajomi",

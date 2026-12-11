@@ -1248,6 +1248,7 @@
   "nrc.ui.modules.value.useCustomName": "Özel Ad Kullan",
   "nrc.ui.modules.value.customName": "Özel Ad",
   "nrc.ui.modules.value.noVignette": "Vinyet Yok",
+  "nrc.ui.modules.value.rawMouseInput": "Ham fare girdisi",
   "nrc.ui.modules.value.disableDimensionOrBoss": "Boyut veya Boss'u Kapat",
   "nrc.ui.modules.value.adjustMouseSensitivity": "Fare Hassasiyetini Ayarla",
   "nrc.ui.modules.value.friendsOnly": "Sadece Arkadaşlar",
