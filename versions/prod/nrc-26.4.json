@@ -1,0 +1,43 @@
+{
+  "id": "d1025a96-2a88-407e-95cf-810361e1c5bb",
+  "name": "NRC 26.4 (BETA)",
+  "path": "noriskclient/new",
+  "game_version": "26.4",
+  "loader": "fabric",
+  "loader_version": "0.20.1",
+  "created": "2026-12-11T09:36:45.000Z",
+  "last_played": null,
+  "settings": {
+    "java_path": null,
+    "use_custom_java_path": false,
+    "memory": {
+      "min": 1024,
+      "max": 3584
+    },
+    "resolution": null,
+    "fullscreen": false,
+    "extra_game_args": [],
+    "custom_jvm_args": null
+  },
+  "state": "not_installed",
+  "mods": [],
+  "selected_norisk_pack_id": "norisk-prod",
+  "disabled_norisk_mods_detailed": [],
+  "source_standard_profile_id": null,
+  "group": "NORISK CLIENT",
+  "is_standard_version": true,
+  "description": "NoRisk Client 26.4 (BETA)",
+  "banner": {
+    "source": {
+      "type": "url",
+      "url": "https://raw.githubusercontent.com/InventivetalentDev/minecraft-assets/26.4/assets/minecraft/textures/block/packed_ice_bricks.png"
+    }
+  },
+  "background": null,
+  "norisk_information": {
+    "keep_local_assets": false,
+    "is_experimental": false,
+    "copy_initial_mc_data": false,
+    "is_main_version": false
+  }
+}
