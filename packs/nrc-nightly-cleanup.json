@@ -325,7 +325,7 @@
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.6180996-dev-26.4-test+fabric.26.4",
+                        "identifier": "26.4.6188803-dev-26.4-test+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
@@ -1309,7 +1309,7 @@
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.6184068-dev-26.4-test+fabric.26.4",
+                        "identifier": "26.4.6188804-dev-26.4-test+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
