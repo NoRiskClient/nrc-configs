@@ -1000,14 +1000,14 @@
             "compatibility": {
                 "1.7.10": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.7.10",
+                        "identifier": "26.4.6214659-working+forge.1.7.10",
                         "filename": null,
                         "source": null
                     }
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.8.9",
+                        "identifier": "26.4.6214659-working+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -1026,7 +1026,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.16.5",
+                        "identifier": "26.4.6214659-working+forge.1.16.5",
                         "filename": null,
                         "source": null
                     }
@@ -1217,7 +1217,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.11",
+                        "identifier": "26.4.6214659-working+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -1234,7 +1234,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1",
+                        "identifier": "26.4.6214659-working+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -1251,7 +1251,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.1",
+                        "identifier": "26.4.6214659-working+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -1268,7 +1268,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.2",
+                        "identifier": "26.4.6214659-working+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -1285,7 +1285,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.2",
+                        "identifier": "26.4.6214659-working+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -1302,7 +1302,7 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.3",
+                        "identifier": "26.4.6214659-working+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
@@ -1328,14 +1328,14 @@
             "compatibility": {
                 "1.7.10": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.7.10",
+                        "identifier": "26.4.6214659-working+forge.1.7.10",
                         "filename": null,
                         "source": null
                     }
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.8.9",
+                        "identifier": "26.4.6214659-working+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -1354,7 +1354,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.16.5",
+                        "identifier": "26.4.6214659-working+forge.1.16.5",
                         "filename": null,
                         "source": null
                     }
@@ -1545,7 +1545,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.11",
+                        "identifier": "26.4.6214659-working+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -1562,7 +1562,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1",
+                        "identifier": "26.4.6214659-working+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -1579,7 +1579,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.1",
+                        "identifier": "26.4.6214659-working+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -1596,7 +1596,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.2",
+                        "identifier": "26.4.6214659-working+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -1613,7 +1613,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.2",
+                        "identifier": "26.4.6214659-working+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -1630,7 +1630,7 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.3",
+                        "identifier": "26.4.6214659-working+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
@@ -1656,14 +1656,14 @@
             "compatibility": {
                 "1.7.10": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.7.10",
+                        "identifier": "26.4.6023907-working+forge.1.7.10",
                         "filename": null,
                         "source": null
                     }
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.8.9",
+                        "identifier": "26.4.6023907-working+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -1682,7 +1682,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.16.5",
+                        "identifier": "26.4.6023907-working+forge.1.16.5",
                         "filename": null,
                         "source": null
                     }
@@ -1873,7 +1873,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.11",
+                        "identifier": "26.4.6023907-working+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -1890,7 +1890,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1",
+                        "identifier": "26.4.6023907-working+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -1907,7 +1907,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.1",
+                        "identifier": "26.4.6023907-working+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -1924,7 +1924,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.2",
+                        "identifier": "26.4.6023907-working+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -1941,7 +1941,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.2",
+                        "identifier": "26.4.6023907-working+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -1958,7 +1958,7 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.3",
+                        "identifier": "26.4.6023907-working+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
@@ -1984,14 +1984,14 @@
             "compatibility": {
                 "1.7.10": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.7.10",
+                        "identifier": "26.4.6213227-working+forge.1.7.10",
                         "filename": null,
                         "source": null
                     }
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.8.9",
+                        "identifier": "26.4.6213227-working+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -2010,7 +2010,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.16.5",
+                        "identifier": "26.4.6213227-working+forge.1.16.5",
                         "filename": null,
                         "source": null
                     }
@@ -2201,7 +2201,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.11",
+                        "identifier": "26.4.6213227-working+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -2218,7 +2218,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1",
+                        "identifier": "26.4.6213227-working+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -2235,7 +2235,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.1",
+                        "identifier": "26.4.6213227-working+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -2252,7 +2252,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.2",
+                        "identifier": "26.4.6213227-working+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -2269,7 +2269,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.2",
+                        "identifier": "26.4.6213227-working+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -2286,7 +2286,7 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.3",
+                        "identifier": "26.4.6213227-working+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
@@ -2640,14 +2640,14 @@
             "compatibility": {
                 "1.7.10": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.7.10",
+                        "identifier": "26.4.6216437-working+forge.1.7.10",
                         "filename": null,
                         "source": null
                     }
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.8.9",
+                        "identifier": "26.4.6216437-working+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -2666,7 +2666,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.16.5",
+                        "identifier": "26.4.6216437-working+forge.1.16.5",
                         "filename": null,
                         "source": null
                     }
@@ -2857,7 +2857,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.11",
+                        "identifier": "26.4.6216437-working+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -2874,7 +2874,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1",
+                        "identifier": "26.4.6216437-working+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -2891,7 +2891,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.1",
+                        "identifier": "26.4.6216437-working+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -2908,7 +2908,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.1.2",
+                        "identifier": "26.4.6216437-working+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -2925,7 +2925,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.2",
+                        "identifier": "26.4.6216437-working+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -2942,7 +2942,7 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.26.3",
+                        "identifier": "26.4.6216437-working+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
@@ -3095,14 +3095,14 @@
             "compatibility": {
                 "1.7.10": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.7.10",
+                        "identifier": "26.4.6023907-working+forge.1.7.10",
                         "filename": null,
                         "source": null
                     }
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.4986007-working+forge.1.8.9",
+                        "identifier": "26.4.6023907-working+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
