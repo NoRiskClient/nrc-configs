@@ -2552,5 +2552,6 @@
   "nrc.ui.modules.value.customSky.hint.empty": "Nothing here yet",
   "nrc.ui.modules.value.customSky.color": "Color",
   "nrc.ui.modules.value.customSky.resetSky": "Reset this sky",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "Changes apply to %s only"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "Changes apply to %s only",
+  "nrc.serverapi.from_server": "This is from the server"
 }
