@@ -545,24 +545,6 @@
             }
         },
         {
-            "id": "entityculling",
-            "displayName": "EntityCulling",
-            "source": {
-                "type": "modrinth",
-                "projectId": "NNAgCjsB",
-                "projectSlug": "entityculling"
-            },
-            "compatibility": {
-                "1.21.10": {
-                    "fabric": {
-                        "identifier": "jUAl8SgQ",
-                        "filename": null,
-                        "source": null
-                    }
-                }
-            }
-        },
-        {
             "id": "nrc-abstraction",
             "displayName": "nrc-abstraction",
             "source": {
@@ -574,7 +556,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -593,7 +575,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -612,7 +594,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4987138-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -631,7 +613,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -650,7 +632,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -669,7 +651,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -688,7 +670,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -707,7 +689,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -726,7 +708,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -745,7 +727,7 @@
             "compatibility": {
                 "1.21.10": {
                     "fabric": {
-                        "identifier": "26.4.4986007-working+fabric.1.21.10",
+                        "identifier": "26.4.6249599-working+fabric.1.21.10",
                         "filename": null,
                         "source": null
                     }
@@ -944,24 +926,6 @@
                 "1.21.10": {
                     "fabric": {
                         "identifier": "1.21.10-0.0.7-fabric",
-                        "filename": null,
-                        "source": null
-                    }
-                }
-            }
-        },
-        {
-            "id": "moreculling",
-            "displayName": "MoreCulling",
-            "source": {
-                "type": "modrinth",
-                "projectId": "51shyZVL",
-                "projectSlug": "moreculling"
-            },
-            "compatibility": {
-                "1.21.10": {
-                    "fabric": {
-                        "identifier": "nASRyMbu",
                         "filename": null,
                         "source": null
                     }
