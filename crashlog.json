@@ -105,8 +105,8 @@
     }
   },
   "nrccompat-jpms-split-package": {
-    "mc": ["1.20.1"],
-    "loader": ["forge"],
+    "mc": ["1.20.1", "1.21.1"],
+    "loader": ["forge", "neoforge"],
     "mod": "nrccompat",
     "status": "investigating",
     "severity": "crash",
@@ -275,7 +275,7 @@
     }
   },
   "gpu-vram-failed-to-map-buffer": {
-    "mc": ["26.2", "26.3"],
+    "mc": [],
     "loader": [],
     "mod": "voxy",
     "status": "solved",
@@ -296,7 +296,7 @@
     }
   },
   "yacl-fabric-loader-mixinextras": {
-    "mc": ["26.1.2", "26.2"],
+    "mc": [],
     "loader": ["fabric"],
     "mod": "yet_another_config_lib_v3",
     "status": "solved",
@@ -443,7 +443,7 @@
     }
   },
   "amd-atio6axx-driver-crash": {
-    "mc": ["1.21.11", "26.3"],
+    "mc": [],
     "loader": [],
     "status": "investigating",
     "severity": "crash",
@@ -463,7 +463,7 @@
     }
   },
   "vulkan-device-lost": {
-    "mc": ["26.2", "26.3"],
+    "mc": [],
     "loader": [],
     "status": "investigating",
     "severity": "crash",
@@ -483,7 +483,7 @@
     }
   },
   "vulkan-semaphore-timeout": {
-    "mc": ["26.2", "26.3"],
+    "mc": [],
     "loader": [],
     "status": "investigating",
     "severity": "crash",
@@ -503,7 +503,7 @@
     }
   },
   "fabric-classtweaker-old-mod": {
-    "mc": ["26.1", "26.2", "26.3"],
+    "mc": [],
     "loader": ["fabric"],
     "status": "solved",
     "severity": "crash",
