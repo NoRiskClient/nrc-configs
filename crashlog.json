@@ -400,13 +400,34 @@
       "hi": { "title": "शुरू होते ही क्रैश — Forge की सेटिंग फ़ाइल खराब है", "summary": "प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"forge-client.toml\" फ़ाइल हटाएँ। Forge अगली बार शुरू होने पर नई बना देगा।" }
     }
   },
+  "iris-too-old-for-pack-sodium": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "iris",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["NEG_HARD_DEP sodium 0.9.4+mc26.3 {breaks iris", "{breaks iris @ [<=1.12.0]}"],
+    "actions": ["update_mod:iris:1.12.3"],
+    "texts": {
+      "en": { "title": "Game won't start — your Iris is too old", "summary": "Update Iris to 1.12.3. Your version does not work with the Sodium from the NoRisk pack.", "message": "The NoRisk pack now brings Sodium 0.9.4 for 26.3, and it needs Iris 1.12.3 or newer. Update Iris and start the game again. Turning off Sodium does not help. If you turned it off before, turn it back on.", "actionLabels": ["Update Iris"] },
+      "de": { "title": "Spiel startet nicht — dein Iris ist zu alt", "summary": "Update Iris auf 1.12.3. Deine Version passt nicht zum Sodium aus dem NoRisk-Pack.", "message": "Das NoRisk-Pack bringt für 26.3 jetzt Sodium 0.9.4 mit, und das braucht Iris 1.12.3 oder neuer. Update Iris und starte das Spiel neu. Sodium ausschalten hilft nicht. Falls du es schon ausgeschaltet hast, schalte es wieder ein.", "actionLabels": ["Iris updaten"] },
+      "pl": { "title": "Gra się nie uruchamia — twój Iris jest za stary", "summary": "Zaktualizuj Iris do 1.12.3. Twoja wersja nie działa z Sodium z paczki NoRisk.", "message": "Paczka NoRisk ma teraz dla 26.3 Sodium 0.9.4, a on potrzebuje Iris 1.12.3 lub nowszego. Zaktualizuj Iris i uruchom grę ponownie. Wyłączenie Sodium nie pomoże. Jeśli już go wyłączyłeś, włącz go z powrotem.", "actionLabels": ["Zaktualizuj Iris"] },
+      "fr": { "title": "Le jeu ne démarre pas — ton Iris est trop ancien", "summary": "Mets Iris à jour vers la 1.12.3. Ta version ne marche pas avec le Sodium du pack NoRisk.", "message": "Le pack NoRisk fournit maintenant Sodium 0.9.4 pour la 26.3, et il lui faut Iris 1.12.3 ou plus récent. Mets Iris à jour et relance le jeu. Désactiver Sodium n'aide pas. Si tu l'as déjà désactivé, réactive-le.", "actionLabels": ["Mettre Iris à jour"] },
+      "it": { "title": "Il gioco non parte — il tuo Iris è troppo vecchio", "summary": "Aggiorna Iris alla 1.12.3. La tua versione non funziona con il Sodium del pack NoRisk.", "message": "Il pack NoRisk ora include Sodium 0.9.4 per la 26.3, che richiede Iris 1.12.3 o più recente. Aggiorna Iris e riavvia il gioco. Disattivare Sodium non aiuta. Se l'hai già disattivato, riattivalo.", "actionLabels": ["Aggiorna Iris"] },
+      "tr": { "title": "Oyun açılmıyor — Iris sürümün çok eski", "summary": "Iris'i 1.12.3'e güncelle. Sürümün NoRisk paketindeki Sodium ile çalışmıyor.", "message": "NoRisk paketi artık 26.3 için Sodium 0.9.4 getiriyor ve bunun için Iris 1.12.3 veya daha yenisi gerekiyor. Iris'i güncelle ve oyunu yeniden başlat. Sodium'u kapatmak işe yaramaz. Daha önce kapattıysan tekrar aç.", "actionLabels": ["Iris'i güncelle"] },
+      "pt": { "title": "O jogo não abre — seu Iris é antigo demais", "summary": "Atualize o Iris para a 1.12.3. Sua versão não funciona com o Sodium do pacote NoRisk.", "message": "O pacote NoRisk agora traz o Sodium 0.9.4 para a 26.3, e ele precisa do Iris 1.12.3 ou mais novo. Atualize o Iris e abra o jogo de novo. Desativar o Sodium não ajuda. Se você já desativou, ative de novo.", "actionLabels": ["Atualizar Iris"] },
+      "es": { "title": "El juego no arranca — tu Iris es demasiado antiguo", "summary": "Actualiza Iris a la 1.12.3. Tu versión no funciona con el Sodium del pack de NoRisk.", "message": "El pack de NoRisk ahora trae Sodium 0.9.4 para la 26.3, y necesita Iris 1.12.3 o más nuevo. Actualiza Iris y vuelve a iniciar el juego. Desactivar Sodium no ayuda. Si ya lo desactivaste, vuelve a activarlo.", "actionLabels": ["Actualizar Iris"] },
+      "ru": { "title": "Игра не запускается — ваш Iris слишком старый", "summary": "Обновите Iris до 1.12.3. Ваша версия не работает с Sodium из пака NoRisk.", "message": "Пак NoRisk теперь содержит Sodium 0.9.4 для 26.3, а ему нужен Iris 1.12.3 или новее. Обновите Iris и запустите игру снова. Отключение Sodium не поможет. Если вы уже отключили его, включите обратно.", "actionLabels": ["Обновить Iris"] },
+      "hi": { "title": "गेम शुरू नहीं होता — आपका Iris बहुत पुराना है", "summary": "Iris को 1.12.3 पर अपडेट करें। आपका वर्ज़न NoRisk पैक वाले Sodium के साथ काम नहीं करता।", "message": "NoRisk पैक अब 26.3 के लिए Sodium 0.9.4 देता है, और उसे Iris 1.12.3 या नया चाहिए। Iris अपडेट करें और गेम फिर से शुरू करें। Sodium बंद करने से मदद नहीं मिलेगी। अगर आपने उसे बंद किया है, तो फिर से चालू करें।", "actionLabels": ["Iris अपडेट करें"] }
+    }
+  },
   "own-sodium-beta-conflict": {
     "mc": ["26.2"],
     "loader": ["fabric"],
     "mod": "sodium",
     "status": "solved",
     "severity": "crash",
-    "signatures": ["NEG_HARD_DEP sodium", "{breaks"],
+    "signatures": ["NEG_HARD_DEP sodium", "+mc26.2 {breaks"],
     "actions": ["disable_mod:sodium"],
     "texts": {
       "en": { "title": "Game won't start — your own Sodium clashes with the NoRisk mods", "summary": "Turn off your own Sodium. NoRisk already brings a Sodium that fits.", "message": "You installed your own Sodium (often a beta). NoRisk already brings Sodium, and your version does not work with Iris, More Culling or Better Block Entities. Remove or turn off your own Sodium, and don't update Iris, More Culling or Better Block Entities yourself — use the versions from the NoRisk pack.", "actionLabels": ["Turn off my own Sodium"] },
