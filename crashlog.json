@@ -401,7 +401,7 @@
     }
   },
   "own-sodium-beta-conflict": {
-    "mc": ["26.2", "26.3"],
+    "mc": ["26.2"],
     "loader": ["fabric"],
     "mod": "sodium",
     "status": "solved",
