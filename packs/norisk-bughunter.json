@@ -3691,32 +3691,6 @@
                         "filename": null,
                         "source": null
                     }
-                },
-                "26.2": {
-                    "fabric": {
-                        "identifier": "pMWERcSu",
-                        "filename": null,
-                        "source": null
-                    },
-                    "neoforge": {
-                        "identifier": "4C8Vb9ab",
-                        "filename": null,
-                        "source": null
-                    }
-                },
-                "26.3": {
-                    "fabric": {
-                        "identifier": "3MP9UR23",
-                        "filename": null,
-                        "source": null
-                    }
-                },
-                "26.4": {
-                    "fabric": {
-                        "identifier": "VMPIPJjH",
-                        "filename": null,
-                        "source": null
-                    }
                 }
             }
         },
