@@ -400,6 +400,27 @@
       "hi": { "title": "शुरू होते ही क्रैश — Forge की सेटिंग फ़ाइल खराब है", "summary": "प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"forge-client.toml\" फ़ाइल हटाएँ। Forge अगली बार शुरू होने पर नई बना देगा।" }
     }
   },
+  "essential-game-still-running": {
+    "mc": [],
+    "loader": ["fabric"],
+    "mod": "essential",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Caused by: java.nio.file.FileSystemException: ", "\\essential\\loader\\stage1\\fabric\\stage2."],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Minecraft is still running in this profile", "summary": "Close the Minecraft that is still open, then start again.", "message": "This profile is already running in the background, so Essential cannot open its files. Close every Minecraft window. If you see none, restart your PC. Then start the game again.", "actionLabels": [] },
+      "de": { "title": "Minecraft läuft in diesem Profil noch", "summary": "Schließ das offene Minecraft und starte dann neu.", "message": "Dieses Profil läuft schon im Hintergrund, deshalb kommt Essential nicht an seine Dateien. Schließ alle Minecraft-Fenster. Siehst du keins, starte deinen PC neu. Starte danach das Spiel nochmal.", "actionLabels": [] },
+      "pl": { "title": "Minecraft w tym profilu nadal działa", "summary": "Zamknij otwartego Minecrafta i uruchom grę ponownie.", "message": "Ten profil już działa w tle, więc Essential nie może otworzyć swoich plików. Zamknij wszystkie okna Minecrafta. Jeśli żadnego nie widzisz, uruchom ponownie komputer. Potem włącz grę jeszcze raz.", "actionLabels": [] },
+      "fr": { "title": "Minecraft tourne encore dans ce profil", "summary": "Ferme le Minecraft encore ouvert, puis relance.", "message": "Ce profil tourne déjà en arrière-plan, donc Essential ne peut pas ouvrir ses fichiers. Ferme toutes les fenêtres Minecraft. Si tu n'en vois aucune, redémarre ton PC. Relance ensuite le jeu.", "actionLabels": [] },
+      "it": { "title": "Minecraft è ancora aperto in questo profilo", "summary": "Chiudi il Minecraft ancora aperto e riavvia.", "message": "Questo profilo è già in esecuzione in background, quindi Essential non può aprire i suoi file. Chiudi tutte le finestre di Minecraft. Se non ne vedi, riavvia il PC. Poi avvia di nuovo il gioco.", "actionLabels": [] },
+      "tr": { "title": "Minecraft bu profilde hâlâ açık", "summary": "Açık kalan Minecraft'ı kapat, sonra yeniden başlat.", "message": "Bu profil arka planda zaten çalışıyor, bu yüzden Essential dosyalarını açamıyor. Tüm Minecraft pencerelerini kapat. Hiç pencere görmüyorsan bilgisayarını yeniden başlat. Sonra oyunu tekrar aç.", "actionLabels": [] },
+      "pt": { "title": "O Minecraft ainda está aberto neste perfil", "summary": "Feche o Minecraft que ainda está aberto e abra de novo.", "message": "Este perfil já está rodando em segundo plano, então o Essential não consegue abrir os arquivos dele. Feche todas as janelas do Minecraft. Se não vir nenhuma, reinicie o PC. Depois abra o jogo de novo.", "actionLabels": [] },
+      "es": { "title": "Minecraft sigue abierto en este perfil", "summary": "Cierra el Minecraft que sigue abierto y vuelve a iniciar.", "message": "Este perfil ya se está ejecutando en segundo plano, así que Essential no puede abrir sus archivos. Cierra todas las ventanas de Minecraft. Si no ves ninguna, reinicia el PC. Después inicia el juego de nuevo.", "actionLabels": [] },
+      "ru": { "title": "Minecraft в этом профиле ещё запущен", "summary": "Закройте открытый Minecraft и запустите игру снова.", "message": "Этот профиль уже работает в фоне, поэтому Essential не может открыть свои файлы. Закройте все окна Minecraft. Если их не видно, перезагрузите компьютер. Затем запустите игру снова.", "actionLabels": [] },
+      "hi": { "title": "इस प्रोफ़ाइल में Minecraft अभी भी चल रहा है", "summary": "खुला हुआ Minecraft बंद करें, फिर दोबारा शुरू करें।", "message": "यह प्रोफ़ाइल पहले से बैकग्राउंड में चल रही है, इसलिए Essential अपनी फ़ाइलें नहीं खोल सकता। Minecraft की सभी विंडो बंद करें। कोई विंडो न दिखे तो PC रीस्टार्ट करें। फिर गेम दोबारा शुरू करें।", "actionLabels": [] }
+    }
+  },
   "iris-for-wrong-minecraft": {
     "mc": ["26.3"],
     "loader": ["fabric"],
