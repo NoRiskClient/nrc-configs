@@ -2550,5 +2550,6 @@
   "nrc.ui.modules.value.customSky.hint.empty": "अभी यहाँ कुछ नहीं है",
   "nrc.ui.modules.value.customSky.color": "रंग",
   "nrc.ui.modules.value.customSky.resetSky": "इस आकाश को रीसेट करें",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "बदलाव केवल %s पर लागू होते हैं"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "बदलाव केवल %s पर लागू होते हैं",
+  "nrc.serverapi.from_server": "यह सर्वर से है"
 }
