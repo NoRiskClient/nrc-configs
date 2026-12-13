@@ -400,6 +400,27 @@
       "hi": { "title": "शुरू होते ही क्रैश — Forge की सेटिंग फ़ाइल खराब है", "summary": "प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"forge-client.toml\" फ़ाइल हटाएँ। Forge अगली बार शुरू होने पर नई बना देगा।" }
     }
   },
+  "iris-for-wrong-minecraft": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "iris",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["@Shadow field updatables was not located in the target class net.minecraft.client.gui.screens.Screen", "- iris 1.12.3+mc26.4"],
+    "actions": ["update_mod:iris:1.12.3+26.3-fabric"],
+    "texts": {
+      "en": { "title": "Game won't start — your Iris is for Minecraft 26.4", "summary": "Update Iris to the version for 26.3.", "message": "Your Iris was made for Minecraft 26.4, but you play 26.3. Press the button to get the right Iris, then start the game again.", "actionLabels": ["Get the right Iris"] },
+      "de": { "title": "Spiel startet nicht — dein Iris ist für Minecraft 26.4", "summary": "Hol dir das Iris für 26.3.", "message": "Dein Iris ist für Minecraft 26.4 gemacht, du spielst aber 26.3. Drück auf den Knopf, dann bekommst du das richtige Iris. Starte das Spiel danach neu.", "actionLabels": ["Richtiges Iris holen"] },
+      "pl": { "title": "Gra się nie uruchamia — twój Iris jest dla Minecrafta 26.4", "summary": "Pobierz Iris dla 26.3.", "message": "Twój Iris jest zrobiony dla Minecrafta 26.4, a grasz na 26.3. Naciśnij przycisk, aby pobrać właściwy Iris, i uruchom grę ponownie.", "actionLabels": ["Pobierz właściwy Iris"] },
+      "fr": { "title": "Le jeu ne démarre pas — ton Iris est fait pour Minecraft 26.4", "summary": "Installe l'Iris pour la 26.3.", "message": "Ton Iris est fait pour Minecraft 26.4, mais tu joues en 26.3. Appuie sur le bouton pour obtenir le bon Iris, puis relance le jeu.", "actionLabels": ["Installer le bon Iris"] },
+      "it": { "title": "Il gioco non parte — il tuo Iris è per Minecraft 26.4", "summary": "Installa l'Iris per la 26.3.", "message": "Il tuo Iris è fatto per Minecraft 26.4, ma tu giochi alla 26.3. Premi il pulsante per avere l'Iris giusto, poi riavvia il gioco.", "actionLabels": ["Installa l'Iris giusto"] },
+      "tr": { "title": "Oyun açılmıyor — Iris'in Minecraft 26.4 için", "summary": "26.3 için olan Iris'i yükle.", "message": "Iris'in Minecraft 26.4 için yapılmış ama sen 26.3 oynuyorsun. Doğru Iris'i almak için düğmeye bas, sonra oyunu yeniden başlat.", "actionLabels": ["Doğru Iris'i yükle"] },
+      "pt": { "title": "O jogo não abre — seu Iris é para o Minecraft 26.4", "summary": "Instale o Iris para a 26.3.", "message": "Seu Iris foi feito para o Minecraft 26.4, mas você joga na 26.3. Aperte o botão para pegar o Iris certo e abra o jogo de novo.", "actionLabels": ["Instalar o Iris certo"] },
+      "es": { "title": "El juego no arranca — tu Iris es para Minecraft 26.4", "summary": "Instala el Iris para la 26.3.", "message": "Tu Iris está hecho para Minecraft 26.4, pero juegas en la 26.3. Pulsa el botón para obtener el Iris correcto y vuelve a iniciar el juego.", "actionLabels": ["Instalar el Iris correcto"] },
+      "ru": { "title": "Игра не запускается — ваш Iris для Minecraft 26.4", "summary": "Установите Iris для 26.3.", "message": "Ваш Iris сделан для Minecraft 26.4, а вы играете на 26.3. Нажмите кнопку, чтобы получить подходящий Iris, и снова запустите игру.", "actionLabels": ["Установить нужный Iris"] },
+      "hi": { "title": "गेम शुरू नहीं होता — आपका Iris Minecraft 26.4 के लिए है", "summary": "26.3 वाला Iris इंस्टॉल करें।", "message": "आपका Iris Minecraft 26.4 के लिए बना है, लेकिन आप 26.3 खेल रहे हैं। सही Iris पाने के लिए बटन दबाएँ, फिर गेम दोबारा शुरू करें।", "actionLabels": ["सही Iris इंस्टॉल करें"] }
+    }
+  },
   "iris-too-old-for-pack-sodium": {
     "mc": ["26.3"],
     "loader": ["fabric"],
@@ -407,7 +428,7 @@
     "status": "solved",
     "severity": "crash",
     "signatures": ["NEG_HARD_DEP sodium 0.9.4+mc26.3 {breaks iris", "{breaks iris @ [<=1.12.0]}"],
-    "actions": ["update_mod:iris:1.12.3"],
+    "actions": ["update_mod:iris:1.12.3+26.3-fabric"],
     "texts": {
       "en": { "title": "Game won't start — your Iris is too old", "summary": "Update Iris to 1.12.3. Your version does not work with the Sodium from the NoRisk pack.", "message": "The NoRisk pack now brings Sodium 0.9.4 for 26.3, and it needs Iris 1.12.3 or newer. Update Iris and start the game again. Turning off Sodium does not help. If you turned it off before, turn it back on.", "actionLabels": ["Update Iris"] },
       "de": { "title": "Spiel startet nicht — dein Iris ist zu alt", "summary": "Update Iris auf 1.12.3. Deine Version passt nicht zum Sodium aus dem NoRisk-Pack.", "message": "Das NoRisk-Pack bringt für 26.3 jetzt Sodium 0.9.4 mit, und das braucht Iris 1.12.3 oder neuer. Update Iris und starte das Spiel neu. Sodium ausschalten hilft nicht. Falls du es schon ausgeschaltet hast, schalte es wieder ein.", "actionLabels": ["Iris updaten"] },
