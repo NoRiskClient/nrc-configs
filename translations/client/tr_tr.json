@@ -2550,5 +2550,6 @@
   "nrc.ui.modules.value.customSky.hint.empty": "Burada henüz bir şey yok",
   "nrc.ui.modules.value.customSky.color": "Renk",
   "nrc.ui.modules.value.customSky.resetSky": "Bu gökyüzünü sıfırla",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "Değişiklikler yalnızca %s için geçerli"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "Değişiklikler yalnızca %s için geçerli",
+  "nrc.serverapi.from_server": "Bu sunucudan geliyor"
 }

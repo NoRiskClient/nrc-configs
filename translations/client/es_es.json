@@ -2550,5 +2550,6 @@
   "nrc.ui.modules.value.customSky.hint.empty": "Aún no hay nada",
   "nrc.ui.modules.value.customSky.color": "Color",
   "nrc.ui.modules.value.customSky.resetSky": "Restablecer este cielo",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "Los cambios solo se aplican a %s"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "Los cambios solo se aplican a %s",
+  "nrc.serverapi.from_server": "Esto viene del servidor"
 }

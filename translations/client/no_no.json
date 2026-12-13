@@ -1697,5 +1697,6 @@
   "nrc.ui.modules.value.customSky.hint.empty": "Ingenting her ennå",
   "nrc.ui.modules.value.customSky.color": "Farge",
   "nrc.ui.modules.value.customSky.resetSky": "Tilbakestill denne himmelen",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "Endringer gjelder bare for %s"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "Endringer gjelder bare for %s",
+  "nrc.serverapi.from_server": "Dette kommer fra serveren"
 }
