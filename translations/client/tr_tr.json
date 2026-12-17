@@ -2550,5 +2550,7 @@
   "nrc.ui.modules.value.customSky.hint.empty": "Burada henüz bir şey yok",
   "nrc.ui.modules.value.customSky.color": "Renk",
   "nrc.ui.modules.value.customSky.resetSky": "Bu gökyüzünü sıfırla",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "Değişiklikler yalnızca %s için geçerli"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "Değişiklikler yalnızca %s için geçerli",
+  "nrc.friends.host.bedrock_request.title": "Barındırılan Dünya",
+  "nrc.friends.host.bedrock_request.description": "%s Bedrock'tan katılmak istiyor"
 }

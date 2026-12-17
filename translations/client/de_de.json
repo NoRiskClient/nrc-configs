@@ -355,6 +355,8 @@
   "lanServer.slots": "Slots",
   "nrc.friends.host.privacy_mode": "Privatsphäre-Modus",
   "nrc.friends.host.motd": "MOTD",
+  "nrc.friends.host.bedrock_request.title": "Gehostete Welt",
+  "nrc.friends.host.bedrock_request.description": "%s möchte von Bedrock beitreten",
   "nrc.friends.host.hosting_error": "Fehler beim Hosten der Welt, bitte versuche es erneut :/",
   "nrc.friends.host.hosting_success": "Welt wurde erfolgreich auf Port %s gehostet",
   "nrc.friends.host.hosting_success_friends_invite_info": "Du kannst jetzt Freunde einladen",

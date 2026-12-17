@@ -355,6 +355,8 @@
   "lanServer.slots": "Slot",
   "nrc.friends.host.privacy_mode": "Modalità Privacy",
   "nrc.friends.host.motd": "MOTD",
+  "nrc.friends.host.bedrock_request.title": "Mondo ospitato",
+  "nrc.friends.host.bedrock_request.description": "%s vuole entrare da Bedrock",
   "nrc.friends.host.hosting_error": "Errore nell'ospitare il mondo, riprova :/",
   "nrc.friends.host.hosting_success": "Mondo ospitato con successo sulla porta %s",
   "nrc.friends.host.hosting_success_friends_invite_info": "Ora puoi invitare amici",

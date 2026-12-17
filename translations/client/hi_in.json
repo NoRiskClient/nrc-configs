@@ -355,6 +355,8 @@
   "lanServer.slots": "स्लॉट",
   "nrc.friends.host.privacy_mode": "गोपनीयता मोड",
   "nrc.friends.host.motd": "MOTD",
+  "nrc.friends.host.bedrock_request.title": "होस्ट की गई दुनिया",
+  "nrc.friends.host.bedrock_request.description": "%s Bedrock से जुड़ना चाहता है",
   "nrc.friends.host.hosting_error": "दुनिया होस्ट करने में त्रुटि, कृपया पुनः प्रयास करें :/",
   "nrc.friends.host.hosting_success": "दुनिया पोर्ट %s पर सफलतापूर्वक होस्ट की गई",
   "nrc.friends.host.hosting_success_friends_invite_info": "अब आप दोस्तों को आमंत्रित कर सकते हैं",

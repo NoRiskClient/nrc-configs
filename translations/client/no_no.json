@@ -1697,5 +1697,7 @@
   "nrc.ui.modules.value.customSky.hint.empty": "Ingenting her ennå",
   "nrc.ui.modules.value.customSky.color": "Farge",
   "nrc.ui.modules.value.customSky.resetSky": "Tilbakestill denne himmelen",
-  "nrc.ui.modules.value.customSky.changesApplyTo": "Endringer gjelder bare for %s"
+  "nrc.ui.modules.value.customSky.changesApplyTo": "Endringer gjelder bare for %s",
+  "nrc.friends.host.bedrock_request.title": "Hostet verden",
+  "nrc.friends.host.bedrock_request.description": "%s vil bli med fra Bedrock"
 }

@@ -355,6 +355,8 @@
   "lanServer.slots": "Plazas",
   "nrc.friends.host.privacy_mode": "Modo de Privacidad",
   "nrc.friends.host.motd": "MOTD",
+  "nrc.friends.host.bedrock_request.title": "Mundo alojado",
+  "nrc.friends.host.bedrock_request.description": "%s quiere unirse desde Bedrock",
   "nrc.friends.host.hosting_error": "Error al alojar el mundo, inténtalo de nuevo :/",
   "nrc.friends.host.hosting_success": "Mundo alojado con éxito en el puerto %s",
   "nrc.friends.host.hosting_success_friends_invite_info": "Ya puedes invitar amigos",
