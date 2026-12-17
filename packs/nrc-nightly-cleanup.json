@@ -1,6 +1,6 @@
 {
     "displayName": "NRC Nightly (Cleanup)",
-    "description": "NoRiskClient builds from the dev-nrc-mini-cleanup branch — every NRC module as a separate jar, including nrc-animations (emote/cosmetic animation library split out of cosmetics). Bump the identifiers in this file when newer dev-nrc-mini-cleanup builds land.",
+    "description": "Nightly builds from the cleanup branch",
     "inheritsFrom": null,
     "excludeMods": null,
     "mods": [

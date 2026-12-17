@@ -1,6 +1,6 @@
 {
     "displayName": "NoRiskClient Mini (Nightly)",
-    "description": "The social side of NoRiskClient in one mod, built from the dev-nrc-mini branch. Hosted Worlds, Friends, Cosmetics, Emotes and Capes, no QoL or HUD modules. Bump the identifiers in this file when newer dev-nrc-mini builds land.",
+    "description": "Nightly build of NRC Mini",
     "inheritsFrom": null,
     "excludeMods": null,
     "mods": [

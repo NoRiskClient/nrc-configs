@@ -1,6 +1,6 @@
 {
     "displayName": "Twitch Integration",
-    "description": "nrc-nightly based pack for testing the feat/twitch branch (Twitch integration). Same mods as nrc-nightly, NRC module identifiers point at the feat-twitch branch.",
+    "description": "Test build of the Twitch integration",
     "inheritsFrom": null,
     "excludeMods": null,
     "mods": [

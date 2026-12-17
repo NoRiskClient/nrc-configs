@@ -1,6 +1,6 @@
 {
     "displayName": "NoRisk Stable",
-    "description": "stable norisk branch based on the new nexus update",
+    "description": "Stable preview of the upcoming Nexus update",
     "inheritsFrom": null,
     "excludeMods": null,
     "mods": [

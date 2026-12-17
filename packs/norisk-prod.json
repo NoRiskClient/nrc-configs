@@ -1,6 +1,6 @@
 {
-    "displayName": "Norisk Production",
-    "description": "Default NRC modpack with various pvp & survival mods",
+    "displayName": "NoRisk Production",
+    "description": "The full NoRisk Client with performance and PvP mods",
     "inheritsFrom": null,
     "excludeMods": null,
     "mods": [
