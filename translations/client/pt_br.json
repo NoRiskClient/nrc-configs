@@ -372,6 +372,7 @@
   "nrc.friends.host.error.tunnel_failed": "Não foi possível conectar ao servidor de hospedagem. Tente novamente.",
   "nrc.friends.host.error.not_hosting": "Você não está hospedando nenhum mundo.",
   "nrc.friends.host.error.no_tunnel": "Nenhuma conexão de hospedagem ativa.",
+  "nrc.friends.host.error.invalid_session": "Não foi possível hospedar seu mundo porque seu login não é mais válido. Entre novamente pelo botão de conta na tela multijogador ou reinicie o jogo pelo launcher.",
   "nrc.friends.host.ended.token_expired": "Mundo hospedado interrompido: sua sessão expirou. Inicie a hospedagem novamente.",
   "nrc.friends.host.ended.relay_unreachable": "Mundo hospedado interrompido: conexão com o servidor de hospedagem perdida.",
   "nrc.friends.host.ended.world_closed": "Mundo hospedado interrompido: o mundo foi fechado.",

@@ -372,6 +372,7 @@
   "nrc.friends.host.error.tunnel_failed": "Barındırma sunucusuna ulaşılamadı. Lütfen tekrar dene.",
   "nrc.friends.host.error.not_hosting": "Herhangi bir dünya barındırmıyorsun.",
   "nrc.friends.host.error.no_tunnel": "Aktif bir barındırma bağlantısı yok.",
+  "nrc.friends.host.error.invalid_session": "Girişin artık geçerli olmadığı için dünyan barındırılamadı. Çok oyunculu ekranındaki hesap düğmesiyle yeniden giriş yap veya oyunu launcher üzerinden yeniden başlat.",
   "nrc.friends.host.ended.token_expired": "Barındırılan dünya durduruldu: oturumun sona erdi. Lütfen barındırmayı yeniden başlat.",
   "nrc.friends.host.ended.relay_unreachable": "Barındırılan dünya durduruldu: barındırma sunucusuyla bağlantı koptu.",
   "nrc.friends.host.ended.world_closed": "Barındırılan dünya durduruldu: dünya kapatıldı.",

@@ -374,6 +374,7 @@
   "nrc.friends.host.error.tunnel_failed": "होस्टिंग सर्वर तक नहीं पहुँच सके। कृपया फिर से प्रयास करें।",
   "nrc.friends.host.error.not_hosting": "आप कोई दुनिया होस्ट नहीं कर रहे हैं।",
   "nrc.friends.host.error.no_tunnel": "कोई सक्रिय होस्टिंग कनेक्शन नहीं है।",
+  "nrc.friends.host.error.invalid_session": "आपकी दुनिया होस्ट नहीं हो सकी क्योंकि आपका लॉगिन अब मान्य नहीं है। मल्टीप्लेयर स्क्रीन पर अकाउंट बटन से फिर से लॉग इन करें या लॉन्चर से गेम को फिर से शुरू करें।",
   "nrc.friends.host.ended.token_expired": "होस्ट की गई दुनिया रुक गई: आपका सत्र समाप्त हो गया। कृपया होस्टिंग फिर से शुरू करें।",
   "nrc.friends.host.ended.relay_unreachable": "होस्ट की गई दुनिया रुक गई: होस्टिंग सर्वर से कनेक्शन टूट गया।",
   "nrc.friends.host.ended.world_closed": "होस्ट की गई दुनिया रुक गई: दुनिया बंद कर दी गई।",

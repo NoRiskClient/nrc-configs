@@ -374,6 +374,7 @@
   "nrc.friends.host.error.tunnel_failed": "Could not reach the hosting server. Please try again.",
   "nrc.friends.host.error.not_hosting": "You are not hosting a world.",
   "nrc.friends.host.error.no_tunnel": "No active hosting connection.",
+  "nrc.friends.host.error.invalid_session": "Your world could not be hosted because your login is no longer valid. Log in again with the account button on the multiplayer screen, or restart the game from the launcher.",
   "nrc.friends.host.ended.token_expired": "Hosted world stopped: your session expired. Please start hosting again.",
   "nrc.friends.host.ended.relay_unreachable": "Hosted world stopped: lost connection to the hosting server.",
   "nrc.friends.host.ended.world_closed": "Hosted world stopped: the world was closed.",

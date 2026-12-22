@@ -372,6 +372,7 @@
   "nrc.friends.host.error.tunnel_failed": "Não foi possível contactar o servidor de alojamento. Tenta novamente.",
   "nrc.friends.host.error.not_hosting": "Não estás a alojar nenhum mundo.",
   "nrc.friends.host.error.no_tunnel": "Não há nenhuma ligação de alojamento ativa.",
+  "nrc.friends.host.error.invalid_session": "Não foi possível alojar o teu mundo porque a tua sessão já não é válida. Inicia sessão novamente com o botão da conta no ecrã multijogador ou reinicia o jogo a partir do launcher.",
   "nrc.friends.host.ended.token_expired": "Mundo alojado parado: a tua sessão expirou. Inicia o alojamento novamente.",
   "nrc.friends.host.ended.relay_unreachable": "Mundo alojado parado: perdeu-se a ligação ao servidor de alojamento.",
   "nrc.friends.host.ended.world_closed": "Mundo alojado parado: o mundo foi fechado.",

@@ -252,6 +252,7 @@
   "nrc.friends.host.error.tunnel_failed": "Kunne ikke nå hosting-serveren. Prøv igjen.",
   "nrc.friends.host.error.not_hosting": "Du hoster ingen verden.",
   "nrc.friends.host.error.no_tunnel": "Ingen aktiv hosting-tilkobling.",
+  "nrc.friends.host.error.invalid_session": "Verdenen din kunne ikke hostes fordi innloggingen din ikke lenger er gyldig. Logg inn på nytt med kontoknappen på flerspillerskjermen, eller start spillet på nytt fra launcheren.",
   "nrc.friends.host.ended.token_expired": "Hostet verden stoppet: økten din er utløpt. Start hostingen på nytt.",
   "nrc.friends.host.ended.relay_unreachable": "Hostet verden stoppet: mistet tilkoblingen til hosting-serveren.",
   "nrc.friends.host.ended.world_closed": "Hostet verden stoppet: verdenen ble lukket.",

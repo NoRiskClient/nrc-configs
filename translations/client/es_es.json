@@ -374,6 +374,7 @@
   "nrc.friends.host.error.tunnel_failed": "No se pudo conectar con el servidor de hosting. Inténtalo de nuevo.",
   "nrc.friends.host.error.not_hosting": "No estás alojando ningún mundo.",
   "nrc.friends.host.error.no_tunnel": "No hay ninguna conexión de hosting activa.",
+  "nrc.friends.host.error.invalid_session": "No se pudo alojar tu mundo porque tu inicio de sesión ya no es válido. Vuelve a iniciar sesión con el botón de cuenta en la pantalla multijugador o reinicia el juego desde el launcher.",
   "nrc.friends.host.ended.token_expired": "Mundo alojado detenido: tu sesión ha caducado. Vuelve a iniciar el hosting.",
   "nrc.friends.host.ended.relay_unreachable": "Mundo alojado detenido: se perdió la conexión con el servidor de hosting.",
   "nrc.friends.host.ended.world_closed": "Mundo alojado detenido: el mundo se ha cerrado.",

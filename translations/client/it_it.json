@@ -374,6 +374,7 @@
   "nrc.friends.host.error.tunnel_failed": "Impossibile raggiungere il server di hosting. Riprova.",
   "nrc.friends.host.error.not_hosting": "Non stai ospitando alcun mondo.",
   "nrc.friends.host.error.no_tunnel": "Nessuna connessione di hosting attiva.",
+  "nrc.friends.host.error.invalid_session": "Non è stato possibile hostare il tuo mondo perché il tuo accesso non è più valido. Accedi di nuovo con il pulsante dell'account nella schermata multigiocatore o riavvia il gioco dal launcher.",
   "nrc.friends.host.ended.token_expired": "Mondo ospitato interrotto: la tua sessione è scaduta. Riavvia l'hosting.",
   "nrc.friends.host.ended.relay_unreachable": "Mondo ospitato interrotto: connessione al server di hosting persa.",
   "nrc.friends.host.ended.world_closed": "Mondo ospitato interrotto: il mondo è stato chiuso.",

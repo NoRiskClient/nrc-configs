@@ -372,6 +372,7 @@
   "nrc.friends.host.error.tunnel_failed": "Nie można połączyć się z serwerem hostingu. Spróbuj ponownie.",
   "nrc.friends.host.error.not_hosting": "Nie hostujesz żadnego świata.",
   "nrc.friends.host.error.no_tunnel": "Brak aktywnego połączenia hostingu.",
+  "nrc.friends.host.error.invalid_session": "Nie udało się hostować twojego świata, ponieważ twoje logowanie wygasło. Zaloguj się ponownie przyciskiem konta na ekranie trybu wieloosobowego lub uruchom grę ponownie z launchera.",
   "nrc.friends.host.ended.token_expired": "Hostowany świat zatrzymany: twoja sesja wygasła. Uruchom hosting ponownie.",
   "nrc.friends.host.ended.relay_unreachable": "Hostowany świat zatrzymany: utracono połączenie z serwerem hostingu.",
   "nrc.friends.host.ended.world_closed": "Hostowany świat zatrzymany: świat został zamknięty.",
