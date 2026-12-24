@@ -463,6 +463,27 @@
       "hi": { "title": "गेम शुरू नहीं होता — आपका Iris बहुत पुराना है", "summary": "Iris को 1.12.3 पर अपडेट करें। आपका वर्ज़न NoRisk पैक वाले Sodium के साथ काम नहीं करता।", "message": "NoRisk पैक अब 26.3 के लिए Sodium 0.9.4 देता है, और उसे Iris 1.12.3 या नया चाहिए। Iris अपडेट करें और गेम फिर से शुरू करें। Sodium बंद करने से मदद नहीं मिलेगी। अगर आपने उसे बंद किया है, तो फिर से चालू करें।", "actionLabels": ["Iris अपडेट करें"] }
     }
   },
+  "iris-needs-newer-sodium-neoforge": {
+    "mc": ["26.3"],
+    "loader": ["neoforge"],
+    "mod": "sodium",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Callback method iris$traverseFix(", "MixinRenderSectionManagerShadow from mod iris failed injection check"],
+    "actions": ["update_mod:sodium"],
+    "texts": {
+      "en": { "title": "Sodium is too old for Iris", "summary": "Your Iris needs a newer Sodium, that is why the game crashes when you join a world. Update Sodium, Iris can stay.", "actionLabels": ["Update Sodium"] },
+      "de": { "title": "Sodium ist zu alt für Iris", "summary": "Dein Iris braucht ein neueres Sodium, deshalb stürzt das Spiel beim Betreten einer Welt ab. Aktualisiere Sodium, Iris kann bleiben.", "actionLabels": ["Sodium aktualisieren"] },
+      "pl": { "title": "Sodium jest za stare dla Iris", "summary": "Twój Iris potrzebuje nowszego Sodium, dlatego gra crashuje przy wejściu do świata. Zaktualizuj Sodium, Iris może zostać.", "actionLabels": ["Zaktualizuj Sodium"] },
+      "fr": { "title": "Sodium est trop ancien pour Iris", "summary": "Ton Iris a besoin d'un Sodium plus récent, c'est pourquoi le jeu plante quand tu rejoins un monde. Mets Sodium à jour, Iris peut rester.", "actionLabels": ["Mettre Sodium à jour"] },
+      "it": { "title": "Sodium è troppo vecchio per Iris", "summary": "Il tuo Iris richiede un Sodium più recente, per questo il gioco va in crash quando entri in un mondo. Aggiorna Sodium, Iris può restare.", "actionLabels": ["Aggiorna Sodium"] },
+      "tr": { "title": "Sodium, Iris için çok eski", "summary": "Iris sürümün daha yeni bir Sodium istiyor, bu yüzden oyun bir dünyaya girerken çöküyor. Sodium'u güncelle, Iris kalabilir.", "actionLabels": ["Sodium'u güncelle"] },
+      "pt": { "title": "O Sodium é antigo demais para o Iris", "summary": "Seu Iris precisa de um Sodium mais novo, por isso o jogo trava ao entrar em um mundo. Atualize o Sodium, o Iris pode ficar.", "actionLabels": ["Atualizar Sodium"] },
+      "es": { "title": "Sodium es demasiado antiguo para Iris", "summary": "Tu Iris necesita un Sodium más nuevo, por eso el juego se cierra al entrar en un mundo. Actualiza Sodium, Iris puede quedarse.", "actionLabels": ["Actualizar Sodium"] },
+      "ru": { "title": "Sodium слишком старый для Iris", "summary": "Твоему Iris нужен более новый Sodium, поэтому игра вылетает при входе в мир. Обнови Sodium, Iris можно оставить.", "actionLabels": ["Обновить Sodium"] },
+      "hi": { "title": "Iris के लिए Sodium बहुत पुराना है", "summary": "आपके Iris को नया Sodium चाहिए, इसलिए दुनिया में जाते ही गेम क्रैश होता है। Sodium अपडेट करें, Iris रह सकता है।", "actionLabels": ["Sodium अपडेट करें"] }
+    }
+  },
   "own-sodium-beta-conflict": {
     "mc": ["26.2"],
     "loader": ["fabric"],
