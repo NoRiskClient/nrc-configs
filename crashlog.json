@@ -505,6 +505,46 @@
       "hi": { "title": "गेम शुरू नहीं होता — आपका अपना Sodium NoRisk मॉड से टकरा रहा है", "summary": "अपना Sodium बंद करें। NoRisk पहले से सही Sodium देता है।", "message": "आपने अपना Sodium (अक्सर बीटा) इंस्टॉल किया है। NoRisk पहले से Sodium देता है, और आपका वर्ज़न Iris, More Culling या Better Block Entities के साथ काम नहीं करता। अपना Sodium हटाएँ या बंद करें, और Iris, More Culling या Better Block Entities खुद अपडेट न करें — NoRisk पैक वाले वर्ज़न इस्तेमाल करें।", "actionLabels": ["मेरा Sodium बंद करें"] }
     }
   },
+  "drive-full-german-windows": {
+    "mc": [],
+    "loader": [],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Caused by: java.io.IOException: Es steht nicht genug Speicherplatz auf dem Datentr"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Your drive is full", "summary": "Free up some space on the drive, then start the game again.", "message": "The drive with the game has no space left, so the game cannot save its files. Delete things you no longer need or empty the recycle bin, a few GB are enough. Then start the game again. No mod has to be removed." },
+      "de": { "title": "Dein Laufwerk ist voll", "summary": "Mach auf dem Laufwerk Platz frei und starte das Spiel neu.", "message": "Auf dem Laufwerk mit dem Spiel ist kein Platz mehr, deshalb kann das Spiel seine Dateien nicht speichern. Lösche, was du nicht mehr brauchst, oder leere den Papierkorb, ein paar GB reichen. Starte dann das Spiel neu. Du musst keine Mod entfernen." },
+      "pl": { "title": "Twój dysk jest pełny", "summary": "Zwolnij miejsce na dysku i uruchom grę ponownie.", "message": "Na dysku z grą nie ma już miejsca, więc gra nie może zapisać plików. Usuń niepotrzebne rzeczy albo opróżnij kosz, wystarczy kilka GB. Potem uruchom grę ponownie. Nie musisz usuwać żadnego moda." },
+      "fr": { "title": "Ton disque est plein", "summary": "Libère de la place sur le disque, puis relance le jeu.", "message": "Le disque du jeu n'a plus de place, le jeu ne peut donc pas enregistrer ses fichiers. Supprime ce dont tu n'as plus besoin ou vide la corbeille, quelques Go suffisent. Relance ensuite le jeu. Aucun mod n'est à retirer." },
+      "it": { "title": "Il tuo disco è pieno", "summary": "Libera spazio sul disco, poi riavvia il gioco.", "message": "Sul disco del gioco non c'è più spazio, quindi il gioco non può salvare i suoi file. Elimina ciò che non ti serve più o svuota il cestino, bastano pochi GB. Poi riavvia il gioco. Non devi rimuovere nessuna mod." },
+      "tr": { "title": "Diskin dolu", "summary": "Diskte yer aç ve oyunu yeniden başlat.", "message": "Oyunun olduğu diskte yer kalmadı, bu yüzden oyun dosyalarını kaydedemiyor. Artık gerekmeyen şeyleri sil ya da geri dönüşüm kutusunu boşalt, birkaç GB yeter. Sonra oyunu yeniden başlat. Hiçbir modu kaldırman gerekmiyor." },
+      "pt": { "title": "Seu disco está cheio", "summary": "Libere espaço no disco e inicie o jogo de novo.", "message": "O disco do jogo está sem espaço, por isso o jogo não consegue salvar os arquivos. Apague o que não precisa mais ou esvazie a lixeira, alguns GB bastam. Depois inicie o jogo de novo. Nenhum mod precisa ser removido." },
+      "es": { "title": "Tu disco está lleno", "summary": "Libera espacio en el disco y vuelve a iniciar el juego.", "message": "El disco del juego no tiene espacio, por eso el juego no puede guardar sus archivos. Borra lo que ya no necesites o vacía la papelera, bastan unos GB. Después vuelve a iniciar el juego. No hace falta quitar ningún mod." },
+      "ru": { "title": "Твой диск заполнен", "summary": "Освободи место на диске и запусти игру снова.", "message": "На диске с игрой не осталось места, поэтому игра не может сохранить свои файлы. Удали ненужное или очисти корзину, хватит нескольких ГБ. Затем запусти игру снова. Удалять моды не нужно." },
+      "hi": { "title": "आपकी ड्राइव भर गई है", "summary": "ड्राइव पर जगह खाली करें और गेम फिर से शुरू करें।", "message": "गेम वाली ड्राइव पर जगह नहीं बची है, इसलिए गेम अपनी फ़ाइलें सेव नहीं कर पाता। जो अब नहीं चाहिए उसे हटाएँ या रीसायकल बिन खाली करें, कुछ GB काफ़ी हैं। फिर गेम दोबारा शुरू करें। कोई मॉड हटाने की ज़रूरत नहीं है।" }
+    }
+  },
+  "drive-full-english-windows": {
+    "mc": [],
+    "loader": [],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Caused by: java.io.IOException: There is not enough space on the disk"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Your drive is full", "summary": "Free up some space on the drive, then start the game again.", "message": "The drive with the game has no space left, so the game cannot save its files. Delete things you no longer need or empty the recycle bin, a few GB are enough. Then start the game again. No mod has to be removed." },
+      "de": { "title": "Dein Laufwerk ist voll", "summary": "Mach auf dem Laufwerk Platz frei und starte das Spiel neu.", "message": "Auf dem Laufwerk mit dem Spiel ist kein Platz mehr, deshalb kann das Spiel seine Dateien nicht speichern. Lösche, was du nicht mehr brauchst, oder leere den Papierkorb, ein paar GB reichen. Starte dann das Spiel neu. Du musst keine Mod entfernen." },
+      "pl": { "title": "Twój dysk jest pełny", "summary": "Zwolnij miejsce na dysku i uruchom grę ponownie.", "message": "Na dysku z grą nie ma już miejsca, więc gra nie może zapisać plików. Usuń niepotrzebne rzeczy albo opróżnij kosz, wystarczy kilka GB. Potem uruchom grę ponownie. Nie musisz usuwać żadnego moda." },
+      "fr": { "title": "Ton disque est plein", "summary": "Libère de la place sur le disque, puis relance le jeu.", "message": "Le disque du jeu n'a plus de place, le jeu ne peut donc pas enregistrer ses fichiers. Supprime ce dont tu n'as plus besoin ou vide la corbeille, quelques Go suffisent. Relance ensuite le jeu. Aucun mod n'est à retirer." },
+      "it": { "title": "Il tuo disco è pieno", "summary": "Libera spazio sul disco, poi riavvia il gioco.", "message": "Sul disco del gioco non c'è più spazio, quindi il gioco non può salvare i suoi file. Elimina ciò che non ti serve più o svuota il cestino, bastano pochi GB. Poi riavvia il gioco. Non devi rimuovere nessuna mod." },
+      "tr": { "title": "Diskin dolu", "summary": "Diskte yer aç ve oyunu yeniden başlat.", "message": "Oyunun olduğu diskte yer kalmadı, bu yüzden oyun dosyalarını kaydedemiyor. Artık gerekmeyen şeyleri sil ya da geri dönüşüm kutusunu boşalt, birkaç GB yeter. Sonra oyunu yeniden başlat. Hiçbir modu kaldırman gerekmiyor." },
+      "pt": { "title": "Seu disco está cheio", "summary": "Libere espaço no disco e inicie o jogo de novo.", "message": "O disco do jogo está sem espaço, por isso o jogo não consegue salvar os arquivos. Apague o que não precisa mais ou esvazie a lixeira, alguns GB bastam. Depois inicie o jogo de novo. Nenhum mod precisa ser removido." },
+      "es": { "title": "Tu disco está lleno", "summary": "Libera espacio en el disco y vuelve a iniciar el juego.", "message": "El disco del juego no tiene espacio, por eso el juego no puede guardar sus archivos. Borra lo que ya no necesites o vacía la papelera, bastan unos GB. Después vuelve a iniciar el juego. No hace falta quitar ningún mod." },
+      "ru": { "title": "Твой диск заполнен", "summary": "Освободи место на диске и запусти игру снова.", "message": "На диске с игрой не осталось места, поэтому игра не может сохранить свои файлы. Удали ненужное или очисти корзину, хватит нескольких ГБ. Затем запусти игру снова. Удалять моды не нужно." },
+      "hi": { "title": "आपकी ड्राइव भर गई है", "summary": "ड्राइव पर जगह खाली करें और गेम फिर से शुरू करें।", "message": "गेम वाली ड्राइव पर जगह नहीं बची है, इसलिए गेम अपनी फ़ाइलें सेव नहीं कर पाता। जो अब नहीं चाहिए उसे हटाएँ या रीसायकल बिन खाली करें, कुछ GB काफ़ी हैं। फिर गेम दोबारा शुरू करें। कोई मॉड हटाने की ज़रूरत नहीं है।" }
+    }
+  },
   "pc-out-of-memory": {
     "mc": [],
     "loader": [],
