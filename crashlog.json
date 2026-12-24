@@ -666,6 +666,26 @@
       "hi": { "title": "क्रैश — ग्राफ़िक्स ड्राइवर ने इंतज़ार बीच में रोक दिया", "summary": "जब गेम ग्राफ़िक्स कार्ड का इंतज़ार कर रहा था, तब ग्राफ़िक्स ड्राइवर ने एक गड़बड़ी बताई। हमारी तरफ़ से सुधार तैयार है और एक अपडेट के साथ आएगा।", "workaround": "बस गेम फिर से शुरू करें। आपको कोई मॉड हटाने की ज़रूरत नहीं है।", "message": "ऐसा होने पर Minecraft गेम बंद कर देता है। हमारे सुधार से गेम चलता रहता है। अपडेट आने तक बस गेम फिर से शुरू करें।", "actionLabels": [] }
     }
   },
+  "java-kept-running-after-close": {
+    "mc": ["26.2", "26.3", "26.4", "26.4.1"],
+    "loader": [],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Description: Client shutdown from post-main"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "The game had already closed, Java kept running", "summary": "The game had already closed and your world was saved. Nothing is broken.", "workaround": "You don't have to do anything.", "message": "After the game had closed, something kept running in the background, mostly this is a mod. Minecraft then ends it after a short while and writes a crash report. You can ignore it and just start the game again.", "actionLabels": [] },
+      "de": { "title": "Das Spiel war schon zu, nur Java lief noch", "summary": "Das Spiel war schon geschlossen und deine Welt gespeichert. Es ist nichts kaputt.", "workaround": "Du musst nichts tun.", "message": "Nach dem Schließen lief im Hintergrund noch etwas weiter, meistens ist das ein Mod. Minecraft beendet es dann nach kurzer Zeit und schreibt einen Absturzbericht. Du kannst das ignorieren und das Spiel einfach neu starten.", "actionLabels": [] },
+      "pl": { "title": "Gra była już zamknięta, tylko Java działała dalej", "summary": "Gra była już zamknięta, a twój świat zapisany. Nic się nie zepsuło.", "workaround": "Nie musisz nic robić.", "message": "Po zamknięciu gry coś jeszcze działało w tle, najczęściej jest to mod. Minecraft kończy to po krótkiej chwili i zapisuje raport o awarii. Możesz to zignorować i po prostu uruchomić grę ponownie.", "actionLabels": [] },
+      "fr": { "title": "Le jeu était déjà fermé, seul Java tournait encore", "summary": "Le jeu était déjà fermé et ton monde sauvegardé. Rien n'est cassé.", "workaround": "Tu n'as rien à faire.", "message": "Après la fermeture du jeu, quelque chose tournait encore en arrière-plan, le plus souvent un mod. Minecraft y met alors fin après un court moment et écrit un rapport de crash. Tu peux l'ignorer et relancer simplement le jeu.", "actionLabels": [] },
+      "it": { "title": "Il gioco era già chiuso, solo Java era ancora attivo", "summary": "Il gioco era già chiuso e il tuo mondo salvato. Non si è rotto niente.", "workaround": "Non devi fare niente.", "message": "Dopo la chiusura del gioco qualcosa è rimasto attivo in background, di solito è una mod. Minecraft lo termina dopo poco e scrive un rapporto di crash. Puoi ignorarlo e riavviare semplicemente il gioco.", "actionLabels": [] },
+      "tr": { "title": "Oyun zaten kapanmıştı, yalnızca Java çalışıyordu", "summary": "Oyun zaten kapanmıştı ve dünyan kaydedilmişti. Bozulan bir şey yok.", "workaround": "Bir şey yapman gerekmiyor.", "message": "Oyun kapandıktan sonra arka planda bir şey çalışmaya devam etti, çoğunlukla bu bir moddur. Minecraft kısa bir süre sonra onu sonlandırır ve bir çökme raporu yazar. Bunu görmezden gelip oyunu yeniden başlatabilirsin.", "actionLabels": [] },
+      "pt": { "title": "O jogo já estava fechado, só o Java continuava rodando", "summary": "O jogo já estava fechado e o seu mundo salvo. Nada está quebrado.", "workaround": "Você não precisa fazer nada.", "message": "Depois que o jogo fechou, algo continuou rodando em segundo plano, na maioria das vezes é um mod. O Minecraft encerra isso depois de pouco tempo e grava um relatório de crash. Você pode ignorar e simplesmente iniciar o jogo de novo.", "actionLabels": [] },
+      "es": { "title": "El juego ya estaba cerrado, solo Java seguía en marcha", "summary": "El juego ya estaba cerrado y tu mundo guardado. No se ha roto nada.", "workaround": "No tienes que hacer nada.", "message": "Después de cerrar el juego, algo siguió en marcha en segundo plano, casi siempre es un mod. Minecraft lo termina al poco tiempo y escribe un informe de error. Puedes ignorarlo y volver a iniciar el juego.", "actionLabels": [] },
+      "ru": { "title": "Игра уже была закрыта, работала только Java", "summary": "Игра уже была закрыта, а мир сохранён. Ничего не сломалось.", "workaround": "Делать ничего не нужно.", "message": "После закрытия игры что-то ещё работало в фоне, чаще всего это мод. Minecraft через короткое время завершает его и пишет отчёт о сбое. Можешь не обращать на это внимания и просто запустить игру снова.", "actionLabels": [] },
+      "hi": { "title": "गेम पहले ही बंद हो चुका था, सिर्फ़ Java चल रहा था", "summary": "गेम पहले ही बंद हो चुका था और आपकी दुनिया सेव थी। कुछ भी खराब नहीं हुआ है।", "workaround": "आपको कुछ करने की ज़रूरत नहीं है।", "message": "गेम बंद होने के बाद बैकग्राउंड में कुछ चलता रहा, ज़्यादातर यह कोई मॉड होता है। Minecraft थोड़ी देर बाद उसे बंद कर देता है और एक क्रैश रिपोर्ट लिखता है। आप इसे अनदेखा करके बस गेम फिर से शुरू कर सकते हैं।", "actionLabels": [] }
+    }
+  },
   "vulkan-device-lost": {
     "mc": [],
     "loader": [],
