@@ -5716,24 +5716,28 @@
             "id": "zgc-java21",
             "when": {
                 "java": ">=21 <25",
-                "heapMb": ">=3072"
+                "heapMb": ">=3072",
+                "ramMb": ">=22000"
             },
             "args": [
                 "-XX:+UseZGC",
                 "-XX:+ZGenerational",
-                "-XX:+UseStringDeduplication"
+                "-XX:+UseStringDeduplication",
+                "-XX:ZCollectionIntervalMinor=5"
             ]
         },
         {
             "id": "zgc-java25",
             "when": {
                 "java": ">=25",
-                "heapMb": ">=3072"
+                "heapMb": ">=3072",
+                "ramMb": ">=22000"
             },
             "args": [
                 "-XX:+UseZGC",
                 "-XX:+UseCompactObjectHeaders",
-                "-XX:+UseStringDeduplication"
+                "-XX:+UseStringDeduplication",
+                "-XX:ZCollectionIntervalMinor=5"
             ]
         }
     ]
