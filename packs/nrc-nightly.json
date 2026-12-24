@@ -358,7 +358,7 @@
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+forge.1.8.9",
+                        "identifier": "26.4.7321046-dev-nrc-mini+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -425,7 +425,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+forge.1.20.1",
+                        "identifier": "26.4.7321046-dev-nrc-mini+forge.1.20.1",
                         "filename": null,
                         "source": null
                     }
@@ -568,7 +568,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.1.21.11",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -585,7 +585,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.1",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -602,7 +602,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.1.1",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -619,7 +619,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.1.2",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -636,7 +636,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.2",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -653,21 +653,21 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.3",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.4",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4.1": {
                     "fabric": {
-                        "identifier": "26.4.7313719-dev-nrc-mini+fabric.26.4.1",
+                        "identifier": "26.4.7321046-dev-nrc-mini+fabric.26.4.1",
                         "filename": null,
                         "source": null
                     }
@@ -693,7 +693,7 @@
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+forge.1.8.9",
+                        "identifier": "26.4.7326699-dev-nrc-mini+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -760,7 +760,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+forge.1.20.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+forge.1.20.1",
                         "filename": null,
                         "source": null
                     }
@@ -903,7 +903,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.1.21.11",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -920,7 +920,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -937,7 +937,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -954,7 +954,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1.2",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -971,7 +971,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.2",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -988,21 +988,21 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.3",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.4",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.4.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.4.1",
                         "filename": null,
                         "source": null
                     }
@@ -1698,7 +1698,7 @@
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+forge.1.8.9",
+                        "identifier": "26.4.7326699-dev-nrc-mini+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -1765,7 +1765,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+forge.1.20.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+forge.1.20.1",
                         "filename": null,
                         "source": null
                     }
@@ -1908,7 +1908,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.1.21.11",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -1925,7 +1925,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -1942,7 +1942,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -1959,7 +1959,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1.2",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -1976,7 +1976,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.2",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -1993,21 +1993,21 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.3",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.4",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.4.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.4.1",
                         "filename": null,
                         "source": null
                     }
@@ -2368,7 +2368,7 @@
                 },
                 "1.8.9": {
                     "forge": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+forge.1.8.9",
+                        "identifier": "26.4.7326699-dev-nrc-mini+forge.1.8.9",
                         "filename": null,
                         "source": null
                     }
@@ -2435,7 +2435,7 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+forge.1.20.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+forge.1.20.1",
                         "filename": null,
                         "source": null
                     }
@@ -2578,7 +2578,7 @@
                 },
                 "1.21.11": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.1.21.11",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.1.21.11",
                         "filename": null,
                         "source": null
                     },
@@ -2595,7 +2595,7 @@
                 },
                 "26.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1",
                         "filename": null,
                         "source": null
                     },
@@ -2612,7 +2612,7 @@
                 },
                 "26.1.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1.1",
                         "filename": null,
                         "source": null
                     },
@@ -2629,7 +2629,7 @@
                 },
                 "26.1.2": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.1.2",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.1.2",
                         "filename": null,
                         "source": null
                     },
@@ -2646,7 +2646,7 @@
                 },
                 "26.2": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.2",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.2",
                         "filename": null,
                         "source": null
                     },
@@ -2663,21 +2663,21 @@
                 },
                 "26.3": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.3",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.3",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.4",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.4",
                         "filename": null,
                         "source": null
                     }
                 },
                 "26.4.1": {
                     "fabric": {
-                        "identifier": "26.4.7316750-dev-nrc-mini+fabric.26.4.1",
+                        "identifier": "26.4.7326699-dev-nrc-mini+fabric.26.4.1",
                         "filename": null,
                         "source": null
                     }
