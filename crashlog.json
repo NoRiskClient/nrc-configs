@@ -952,5 +952,26 @@
       "ru": { "title": "Puzzles Lib слишком старый для вашего Fabric API", "workaround": "Ваш Puzzles Lib не работает с более новым Fabric API, поэтому игра вылетает при открытии мира. Обновите Puzzles Lib. Не отключайте его, он нужен другим модам.", "actionLabels": ["Обновить Puzzles Lib"] },
       "hi": { "title": "Puzzles Lib आपके Fabric API के लिए बहुत पुराना है", "workaround": "आपका Puzzles Lib आपके नए Fabric API के साथ काम नहीं करता, इसलिए दुनिया खोलते ही गेम क्रैश होता है। Puzzles Lib को अपडेट करें। इसे बंद न करें, दूसरे मॉड को इसकी ज़रूरत है।", "actionLabels": ["Puzzles Lib अपडेट करें"] }
     }
+  },
+  "boxlib-too-old": {
+    "mc": ["26.4.1"],
+    "loader": ["fabric"],
+    "mod": "boxlib",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["NoClassDefFoundError: net/minecraft/commands/SharedSuggestionProvider", "- boxlib 23.0.0"],
+    "actions": ["update_mod:boxlib:24.0.0"],
+    "texts": {
+      "en": { "title": "BoxLib is too old for Minecraft 26.4", "workaround": "BoxLib 23.0.0 is made for Minecraft 26.3 and crashes on 26.4 as soon as you join a world or server. Update BoxLib.", "actionLabels": ["Update BoxLib"] },
+      "de": { "title": "BoxLib ist zu alt für Minecraft 26.4", "workaround": "BoxLib 23.0.0 ist für Minecraft 26.3 gemacht und stürzt auf 26.4 ab, sobald du eine Welt oder einen Server betrittst. Aktualisiere BoxLib.", "actionLabels": ["BoxLib aktualisieren"] },
+      "pl": { "title": "BoxLib jest za stary dla Minecraft 26.4", "workaround": "BoxLib 23.0.0 jest zrobiony dla Minecraft 26.3 i wyłącza grę na 26.4, gdy wchodzisz do świata lub na serwer. Zaktualizuj BoxLib.", "actionLabels": ["Zaktualizuj BoxLib"] },
+      "fr": { "title": "BoxLib est trop ancien pour Minecraft 26.4", "workaround": "BoxLib 23.0.0 est fait pour Minecraft 26.3 et plante sur la 26.4 dès que tu rejoins un monde ou un serveur. Mets BoxLib à jour.", "actionLabels": ["Mettre à jour BoxLib"] },
+      "it": { "title": "BoxLib è troppo vecchio per Minecraft 26.4", "workaround": "BoxLib 23.0.0 è fatto per Minecraft 26.3 e si chiude sulla 26.4 appena entri in un mondo o in un server. Aggiorna BoxLib.", "actionLabels": ["Aggiorna BoxLib"] },
+      "tr": { "title": "BoxLib, Minecraft 26.4 için çok eski", "workaround": "BoxLib 23.0.0 Minecraft 26.3 için yapıldı ve 26.4'te bir dünyaya veya sunucuya girer girmez oyunu çökertiyor. BoxLib'i güncelle.", "actionLabels": ["BoxLib'i güncelle"] },
+      "pt": { "title": "O BoxLib é antigo demais para o Minecraft 26.4", "workaround": "O BoxLib 23.0.0 foi feito para o Minecraft 26.3 e fecha o jogo na 26.4 assim que você entra em um mundo ou servidor. Atualize o BoxLib.", "actionLabels": ["Atualizar o BoxLib"] },
+      "es": { "title": "BoxLib es demasiado antiguo para Minecraft 26.4", "workaround": "BoxLib 23.0.0 está hecho para Minecraft 26.3 y cierra el juego en la 26.4 en cuanto entras en un mundo o servidor. Actualiza BoxLib.", "actionLabels": ["Actualizar BoxLib"] },
+      "ru": { "title": "BoxLib слишком старый для Minecraft 26.4", "workaround": "BoxLib 23.0.0 сделан для Minecraft 26.3 и вылетает на 26.4, как только вы заходите в мир или на сервер. Обновите BoxLib.", "actionLabels": ["Обновить BoxLib"] },
+      "hi": { "title": "BoxLib Minecraft 26.4 के लिए बहुत पुराना है", "workaround": "BoxLib 23.0.0 Minecraft 26.3 के लिए बना है और 26.4 पर दुनिया या सर्वर में जाते ही क्रैश होता है। BoxLib को अपडेट करें।", "actionLabels": ["BoxLib अपडेट करें"] }
+    }
   }
 }
