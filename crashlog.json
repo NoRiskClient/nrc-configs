@@ -1056,5 +1056,26 @@
       "ru": { "title": "Две версии Distant Horizons API", "workaround": "В Distant Horizons уже есть свой API. Отдельный файл «Distant Horizons API» в твоём профиле старее и подменяет его, поэтому игра вылетает в мире. Отключи «Distant Horizons API». Distant Horizons можно оставить.", "actionLabels": ["Отключить Distant Horizons API"] },
       "hi": { "title": "Distant Horizons API के दो वर्शन", "workaround": "Distant Horizons में उसका अपना API पहले से है। आपकी प्रोफ़ाइल की अलग फ़ाइल \"Distant Horizons API\" पुरानी है और उसकी जगह ले लेती है, इसलिए दुनिया में गेम क्रैश होता है। \"Distant Horizons API\" बंद करें। Distant Horizons रख सकते हैं।", "actionLabels": ["Distant Horizons API बंद करें"] }
     }
+  },
+  "cursors-extended-empty-settings": {
+    "mc": ["26.1.2"],
+    "loader": ["fabric"],
+    "mod": "cursors_extended",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["CursorsExtended.CONFIG\" is null", "cursors_extended.config.Config.getOrCreateSettings("],
+    "actions": ["disable_mod:Cursors Extended"],
+    "texts": {
+      "en": { "title": "Cursors Extended cannot read its settings", "workaround": "The settings file of Cursors Extended is empty, so the game crashes on every start. Open the profile folder, go to \"config\" and delete the file \"cursors_extended.json\". The mod makes a new one on the next start. Or switch off Cursors Extended.", "actionLabels": ["Disable Cursors Extended"] },
+      "de": { "title": "Cursors Extended kann seine Einstellungen nicht lesen", "workaround": "Die Einstellungsdatei von Cursors Extended ist leer, deshalb stürzt das Spiel bei jedem Start ab. Öffne den Profilordner, geh in „config“ und lösche die Datei „cursors_extended.json“. Die Mod macht beim nächsten Start eine neue. Oder schalte Cursors Extended aus.", "actionLabels": ["Cursors Extended deaktivieren"] },
+      "pl": { "title": "Cursors Extended nie może odczytać swoich ustawień", "workaround": "Plik ustawień Cursors Extended jest pusty, dlatego gra wyłącza się przy każdym starcie. Otwórz folder profilu, wejdź do „config” i usuń plik „cursors_extended.json”. Mod zrobi nowy przy następnym starcie. Możesz też wyłączyć Cursors Extended.", "actionLabels": ["Wyłącz Cursors Extended"] },
+      "fr": { "title": "Cursors Extended ne peut pas lire ses réglages", "workaround": "Le fichier de réglages de Cursors Extended est vide, donc le jeu plante à chaque lancement. Ouvre le dossier du profil, va dans « config » et supprime le fichier « cursors_extended.json ». Le mod en crée un nouveau au prochain lancement. Ou désactive Cursors Extended.", "actionLabels": ["Désactiver Cursors Extended"] },
+      "it": { "title": "Cursors Extended non riesce a leggere le sue impostazioni", "workaround": "Il file delle impostazioni di Cursors Extended è vuoto, quindi il gioco va in crash a ogni avvio. Apri la cartella del profilo, vai in \"config\" ed elimina il file \"cursors_extended.json\". La mod ne crea uno nuovo al prossimo avvio. Oppure disattiva Cursors Extended.", "actionLabels": ["Disattiva Cursors Extended"] },
+      "tr": { "title": "Cursors Extended ayarlarını okuyamıyor", "workaround": "Cursors Extended ayar dosyası boş, bu yüzden oyun her açılışta çöküyor. Profil klasörünü aç, \"config\" klasörüne gir ve \"cursors_extended.json\" dosyasını sil. Mod bir sonraki açılışta yenisini yapar. Ya da Cursors Extended modunu kapat.", "actionLabels": ["Cursors Extended modunu kapat"] },
+      "pt": { "title": "Cursors Extended não consegue ler suas configurações", "workaround": "O arquivo de configurações do Cursors Extended está vazio, por isso o jogo trava em todo início. Abra a pasta do perfil, entre em \"config\" e apague o arquivo \"cursors_extended.json\". O mod cria um novo no próximo início. Ou desative o Cursors Extended.", "actionLabels": ["Desativar Cursors Extended"] },
+      "es": { "title": "Cursors Extended no puede leer sus ajustes", "workaround": "El archivo de ajustes de Cursors Extended está vacío, por eso el juego se cierra en cada inicio. Abre la carpeta del perfil, entra en \"config\" y borra el archivo \"cursors_extended.json\". El mod crea uno nuevo en el próximo inicio. O desactiva Cursors Extended.", "actionLabels": ["Desactivar Cursors Extended"] },
+      "ru": { "title": "Cursors Extended не может прочитать свои настройки", "workaround": "Файл настроек Cursors Extended пуст, поэтому игра вылетает при каждом запуске. Открой папку профиля, зайди в «config» и удали файл «cursors_extended.json». Мод создаст новый при следующем запуске. Или отключи Cursors Extended.", "actionLabels": ["Отключить Cursors Extended"] },
+      "hi": { "title": "Cursors Extended अपनी सेटिंग नहीं पढ़ पा रहा", "workaround": "Cursors Extended की सेटिंग फ़ाइल खाली है, इसलिए गेम हर बार शुरू होते ही क्रैश होता है। प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"cursors_extended.json\" फ़ाइल हटाएँ। मॉड अगली बार शुरू होने पर नई बना देगा। या Cursors Extended बंद करें।", "actionLabels": ["Cursors Extended बंद करें"] }
+    }
   }
 }
