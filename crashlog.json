@@ -1035,5 +1035,26 @@
       "ru": { "title": "Файл игры повреждён", "workaround": "Файл, который нужен Forge для запуска, повреждён на твоём ПК. Твои моды ни при чём. Нажми «Восстановить профиль». Лаунчер проверит файлы игры и заново скачает повреждённые. Удалять моды не нужно." },
       "hi": { "title": "गेम की एक फ़ाइल खराब है", "workaround": "Forge को शुरू होने के लिए जो फ़ाइल चाहिए, वह आपके PC पर खराब है। आपके मॉड्स इसकी वजह नहीं हैं। \"प्रोफ़ाइल ठीक करें\" पर क्लिक करें। लॉन्चर गेम की फ़ाइलें जाँचता है और खराब फ़ाइलें फिर से डाउनलोड करता है। कोई मॉड हटाने की ज़रूरत नहीं है।" }
     }
+  },
+  "distant-horizons-older-api-file": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "dh-api",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["AbstractDhApiRenderDefinition.getModelTableWrapper()'", "- dh-api 1.0"],
+    "actions": ["disable_mod:Distant Horizons API"],
+    "texts": {
+      "en": { "title": "Two versions of the Distant Horizons API", "workaround": "Distant Horizons already brings its own API. The extra file \"Distant Horizons API\" in your profile is older and takes its place, so the game crashes in a world. Switch off \"Distant Horizons API\". You can keep Distant Horizons.", "actionLabels": ["Disable Distant Horizons API"] },
+      "de": { "title": "Zwei Versionen der Distant Horizons API", "workaround": "Distant Horizons bringt seine API schon mit. Die zusätzliche Datei „Distant Horizons API“ in deinem Profil ist älter und verdrängt sie, deshalb stürzt das Spiel in einer Welt ab. Schalte „Distant Horizons API“ aus. Distant Horizons kannst du behalten.", "actionLabels": ["Distant Horizons API deaktivieren"] },
+      "pl": { "title": "Dwie wersje Distant Horizons API", "workaround": "Distant Horizons ma już własne API. Dodatkowy plik „Distant Horizons API” w twoim profilu jest starszy i je zastępuje, dlatego gra wyłącza się w świecie. Wyłącz „Distant Horizons API”. Distant Horizons możesz zostawić.", "actionLabels": ["Wyłącz Distant Horizons API"] },
+      "fr": { "title": "Deux versions de Distant Horizons API", "workaround": "Distant Horizons contient déjà sa propre API. Le fichier supplémentaire « Distant Horizons API » de ton profil est plus ancien et prend sa place, donc le jeu plante dans un monde. Désactive « Distant Horizons API ». Tu peux garder Distant Horizons.", "actionLabels": ["Désactiver Distant Horizons API"] },
+      "it": { "title": "Due versioni di Distant Horizons API", "workaround": "Distant Horizons contiene già la propria API. Il file aggiuntivo \"Distant Horizons API\" nel tuo profilo è più vecchio e prende il suo posto, quindi il gioco va in crash in un mondo. Disattiva \"Distant Horizons API\". Puoi tenere Distant Horizons.", "actionLabels": ["Disattiva Distant Horizons API"] },
+      "tr": { "title": "Distant Horizons API'nin iki sürümü", "workaround": "Distant Horizons kendi API'sini zaten içerir. Profilindeki ek \"Distant Horizons API\" dosyası daha eski ve onun yerine geçiyor, bu yüzden oyun bir dünyada çöküyor. \"Distant Horizons API\" modunu kapat. Distant Horizons kalabilir.", "actionLabels": ["Distant Horizons API'yi kapat"] },
+      "pt": { "title": "Duas versões da Distant Horizons API", "workaround": "O Distant Horizons já traz a própria API. O arquivo extra \"Distant Horizons API\" no seu perfil é mais antigo e toma o lugar dela, por isso o jogo trava em um mundo. Desative \"Distant Horizons API\". Você pode manter o Distant Horizons.", "actionLabels": ["Desativar Distant Horizons API"] },
+      "es": { "title": "Dos versiones de Distant Horizons API", "workaround": "Distant Horizons ya incluye su propia API. El archivo adicional \"Distant Horizons API\" de tu perfil es más antiguo y ocupa su lugar, por eso el juego se cierra en un mundo. Desactiva \"Distant Horizons API\". Puedes conservar Distant Horizons.", "actionLabels": ["Desactivar Distant Horizons API"] },
+      "ru": { "title": "Две версии Distant Horizons API", "workaround": "В Distant Horizons уже есть свой API. Отдельный файл «Distant Horizons API» в твоём профиле старее и подменяет его, поэтому игра вылетает в мире. Отключи «Distant Horizons API». Distant Horizons можно оставить.", "actionLabels": ["Отключить Distant Horizons API"] },
+      "hi": { "title": "Distant Horizons API के दो वर्शन", "workaround": "Distant Horizons में उसका अपना API पहले से है। आपकी प्रोफ़ाइल की अलग फ़ाइल \"Distant Horizons API\" पुरानी है और उसकी जगह ले लेती है, इसलिए दुनिया में गेम क्रैश होता है। \"Distant Horizons API\" बंद करें। Distant Horizons रख सकते हैं।", "actionLabels": ["Distant Horizons API बंद करें"] }
+    }
   }
 }
