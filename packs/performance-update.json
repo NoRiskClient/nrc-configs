@@ -5745,6 +5745,18 @@
                 "-XX:+UseStringDeduplication",
                 "-XX:ZCollectionIntervalMinor=5"
             ]
+        },
+        {
+            "id": "vulkan-auto-1.21.11",
+            "when": {
+                "mc": "=1.21.11",
+                "loader": [
+                    "fabric"
+                ]
+            },
+            "args": [
+                "-Dnrc.graphicsApi.default=auto"
+            ]
         }
     ]
 }
