@@ -68,7 +68,7 @@
     "mod": "nrcclient",
     "status": "investigating",
     "severity": "crash",
-    "signatures": ["glintcolorizer.GlintColorMixin", "nrc$modifyGlintColor", "net.vulkanmod.mixin.render.RenderTypeM", "nrcclient"],
+    "signatures": ["nrc$modifyGlintColor", "net.vulkanmod.mixin.render.RenderTypeM"],
     "actions": ["disable_mod:vulkanmod"],
     "texts": {
       "en": { "title": "Crash on startup — glint colors (NRC) vs. VulkanMod", "summary": "Known NRC bug — our glint-color feature clashes with VulkanMod. Fix is coming, you don't need to do anything.", "workaround": "Remove VulkanMod (or ImmediatelyFast) from the mods folder, then the game starts again.", "actionLabels": ["Disable VulkanMod"] },
@@ -805,6 +805,215 @@
       "es": { "title": "El juego no arranca — el Java del launcher está roto", "summary": "Borra la carpeta Java del launcher para que descargue Java de nuevo.", "workaround": "Ajustes del launcher → Open Directory → abre la carpeta meta → borra la carpeta java. Reinicia el launcher y vuelve a abrir el juego. Si un antivirus borró archivos, permite allí la carpeta del launcher.", "message": "Falta un archivo en el Java que el launcher usa para Minecraft. Descargar Java de nuevo lo arregla." },
       "ru": { "title": "Игра не запускается — Java лаунчера повреждена", "summary": "Удалите папку Java лаунчера, чтобы он скачал Java заново.", "workaround": "Настройки лаунчера → Open Directory → откройте папку meta → удалите папку java. Перезапустите лаунчер и игру. Если антивирус удалил файлы, добавьте папку лаунчера в исключения.", "message": "В Java, которой лаунчер запускает Minecraft, не хватает файла. Повторная загрузка Java это исправит." },
       "hi": { "title": "गेम शुरू नहीं होता — लॉन्चर का Java खराब है", "summary": "लॉन्चर का Java फ़ोल्डर हटाएँ ताकि वह Java फिर से डाउनलोड करे।", "workaround": "लॉन्चर सेटिंग्स → Open Directory → meta फ़ोल्डर खोलें → java फ़ोल्डर हटाएँ। लॉन्चर और गेम फिर से शुरू करें। अगर किसी एंटीवायरस ने फ़ाइलें हटाईं, तो वहाँ लॉन्चर फ़ोल्डर को अनुमति दें।", "message": "लॉन्चर जिस Java से Minecraft चलाता है, उसमें एक फ़ाइल गायब है। Java फिर से डाउनलोड करने से यह ठीक हो जाता है।" }
+    }
+  },
+  "spotify-overlay-old-kotlin": {
+    "mc": ["1.21.11"],
+    "loader": ["fabric"],
+    "mod": "spotify-overlay",
+    "status": "investigating",
+    "severity": "crash",
+    "signatures": ["CallableReference.getBoundContextArguments()", "- spotify-overlay 1.0.17-SNAPSHOT"],
+    "actions": ["disable_mod:spotify-overlay"],
+    "texts": {
+      "en": { "title": "Crash on startup: Spotify Overlay and Kotlin", "workaround": "Spotify Overlay brings an old copy of Kotlin along, and NoRisk Client does not start with it. Our fix comes with an update. Until then, disable Spotify Overlay.", "actionLabels": ["Disable Spotify Overlay"] },
+      "de": { "title": "Absturz beim Start: Spotify Overlay und Kotlin", "workaround": "Spotify Overlay bringt eine alte Kopie von Kotlin mit, damit startet der NoRisk Client nicht. Unser Fix kommt mit einem Update. Deaktiviere Spotify Overlay bis dahin.", "actionLabels": ["Spotify Overlay deaktivieren"] },
+      "pl": { "title": "Crash przy starcie: Spotify Overlay i Kotlin", "workaround": "Spotify Overlay zawiera starą kopię Kotlina, z którą NoRisk Client się nie uruchamia. Nasza poprawka pojawi się w aktualizacji. Do tego czasu wyłącz Spotify Overlay.", "actionLabels": ["Wyłącz Spotify Overlay"] },
+      "fr": { "title": "Crash au démarrage : Spotify Overlay et Kotlin", "workaround": "Spotify Overlay contient une ancienne copie de Kotlin, avec laquelle NoRisk Client ne démarre pas. Notre correctif arrive avec une mise à jour. En attendant, désactive Spotify Overlay.", "actionLabels": ["Désactiver Spotify Overlay"] },
+      "it": { "title": "Crash all'avvio: Spotify Overlay e Kotlin", "workaround": "Spotify Overlay contiene una vecchia copia di Kotlin, con cui NoRisk Client non si avvia. Il nostro fix arriva con un aggiornamento. Fino ad allora disattiva Spotify Overlay.", "actionLabels": ["Disattiva Spotify Overlay"] },
+      "tr": { "title": "Başlangıçta çökme: Spotify Overlay ve Kotlin", "workaround": "Spotify Overlay eski bir Kotlin kopyası içeriyor ve NoRisk Client onunla başlamıyor. Düzeltmemiz bir güncellemeyle geliyor. O zamana kadar Spotify Overlay'i devre dışı bırak.", "actionLabels": ["Spotify Overlay'i devre dışı bırak"] },
+      "pt": { "title": "Crash ao iniciar: Spotify Overlay e Kotlin", "workaround": "O Spotify Overlay traz uma cópia antiga do Kotlin, com a qual o NoRisk Client não inicia. Nossa correção chega com uma atualização. Até lá, desative o Spotify Overlay.", "actionLabels": ["Desativar Spotify Overlay"] },
+      "es": { "title": "Crash al iniciar: Spotify Overlay y Kotlin", "workaround": "Spotify Overlay incluye una copia antigua de Kotlin con la que NoRisk Client no arranca. Nuestro arreglo llega con una actualización. Hasta entonces, desactiva Spotify Overlay.", "actionLabels": ["Desactivar Spotify Overlay"] },
+      "ru": { "title": "Краш при запуске: Spotify Overlay и Kotlin", "workaround": "Spotify Overlay содержит старую копию Kotlin, с которой NoRisk Client не запускается. Наше исправление выйдет с обновлением. До этого отключите Spotify Overlay.", "actionLabels": ["Отключить Spotify Overlay"] },
+      "hi": { "title": "शुरू होते ही क्रैश: Spotify Overlay और Kotlin", "workaround": "Spotify Overlay अपने साथ Kotlin की पुरानी कॉपी लाता है, जिसके साथ NoRisk Client शुरू नहीं होता। हमारा फ़िक्स एक अपडेट के साथ आएगा। तब तक Spotify Overlay बंद रखें।", "actionLabels": ["Spotify Overlay बंद करें"] }
+    }
+  },
+  "essential-picture-launcher-natives": {
+    "mc": ["1.21.11"],
+    "loader": ["fabric"],
+    "mod": "essential",
+    "status": "investigating",
+    "severity": "crash",
+    "signatures": ["ElementaRenderer has already been closed", "gg.essential.util.lwjgl3.impl.NativeImageReaderImpl", "lwjgl.dll already loaded in another classloader"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Crash when Essential shows a picture", "summary": "The game crashes when Essential shows a picture, for example in its screenshot menu or in a chat. The cause is our launcher, we are working on a fix.", "workaround": "Start the game again and do not open pictures in Essential for now. You can keep Essential. Your screenshots are still in the screenshots folder of the profile.", "message": "The game crashes when Essential shows a picture, for example in its screenshot menu or in a chat. The cause is our launcher, we are working on a fix. Start the game again and do not open pictures in Essential for now. You can keep Essential. Your screenshots are still in the screenshots folder of the profile." },
+      "de": { "title": "Absturz, wenn Essential ein Bild zeigt", "summary": "Das Spiel stürzt ab, wenn Essential ein Bild zeigt, zum Beispiel im Screenshot-Menü oder in einem Chat. Die Ursache ist unser Launcher, wir arbeiten an einem Fix.", "workaround": "Starte das Spiel neu und öffne in Essential vorerst keine Bilder. Essential kannst du behalten. Deine Screenshots liegen weiterhin im Ordner screenshots des Profils.", "message": "Das Spiel stürzt ab, wenn Essential ein Bild zeigt, zum Beispiel im Screenshot-Menü oder in einem Chat. Die Ursache ist unser Launcher, wir arbeiten an einem Fix. Starte das Spiel neu und öffne in Essential vorerst keine Bilder. Essential kannst du behalten. Deine Screenshots liegen weiterhin im Ordner screenshots des Profils." },
+      "pl": { "title": "Crash, gdy Essential pokazuje obraz", "summary": "Gra się wyłącza, gdy Essential pokazuje obraz, na przykład w menu zrzutów ekranu lub na czacie. Przyczyną jest nasz launcher, pracujemy nad poprawką.", "workaround": "Uruchom grę ponownie i na razie nie otwieraj obrazów w Essential. Essential możesz zostawić. Twoje zrzuty ekranu nadal są w folderze screenshots profilu.", "message": "Gra się wyłącza, gdy Essential pokazuje obraz, na przykład w menu zrzutów ekranu lub na czacie. Przyczyną jest nasz launcher, pracujemy nad poprawką. Uruchom grę ponownie i na razie nie otwieraj obrazów w Essential. Essential możesz zostawić. Twoje zrzuty ekranu nadal są w folderze screenshots profilu." },
+      "fr": { "title": "Crash quand Essential affiche une image", "summary": "Le jeu plante quand Essential affiche une image, par exemple dans son menu de captures ou dans une discussion. La cause est notre launcher, nous travaillons sur un correctif.", "workaround": "Relance le jeu et n'ouvre pas d'images dans Essential pour l'instant. Tu peux garder Essential. Tes captures sont toujours dans le dossier screenshots du profil.", "message": "Le jeu plante quand Essential affiche une image, par exemple dans son menu de captures ou dans une discussion. La cause est notre launcher, nous travaillons sur un correctif. Relance le jeu et n'ouvre pas d'images dans Essential pour l'instant. Tu peux garder Essential. Tes captures sont toujours dans le dossier screenshots du profil." },
+      "it": { "title": "Crash quando Essential mostra un'immagine", "summary": "Il gioco si chiude quando Essential mostra un'immagine, per esempio nel menu degli screenshot o in una chat. La causa è il nostro launcher, stiamo lavorando a un fix.", "workaround": "Riavvia il gioco e per ora non aprire immagini in Essential. Puoi tenere Essential. I tuoi screenshot sono sempre nella cartella screenshots del profilo.", "message": "Il gioco si chiude quando Essential mostra un'immagine, per esempio nel menu degli screenshot o in una chat. La causa è il nostro launcher, stiamo lavorando a un fix. Riavvia il gioco e per ora non aprire immagini in Essential. Puoi tenere Essential. I tuoi screenshot sono sempre nella cartella screenshots del profilo." },
+      "tr": { "title": "Essential bir resim gösterince çökme", "summary": "Essential bir resim gösterince oyun çöküyor, örneğin ekran görüntüsü menüsünde veya bir sohbette. Sebebi bizim launcher'ımız, düzeltme üzerinde çalışıyoruz.", "workaround": "Oyunu yeniden başlat ve şimdilik Essential'da resim açma. Essential kalabilir. Ekran görüntülerin hâlâ profilin screenshots klasöründe.", "message": "Essential bir resim gösterince oyun çöküyor, örneğin ekran görüntüsü menüsünde veya bir sohbette. Sebebi bizim launcher'ımız, düzeltme üzerinde çalışıyoruz. Oyunu yeniden başlat ve şimdilik Essential'da resim açma. Essential kalabilir. Ekran görüntülerin hâlâ profilin screenshots klasöründe." },
+      "pt": { "title": "Crash quando o Essential mostra uma imagem", "summary": "O jogo fecha quando o Essential mostra uma imagem, por exemplo no menu de capturas ou em um chat. A causa é o nosso launcher, estamos trabalhando em uma correção.", "workaround": "Inicie o jogo de novo e, por enquanto, não abra imagens no Essential. Você pode manter o Essential. Suas capturas continuam na pasta screenshots do perfil.", "message": "O jogo fecha quando o Essential mostra uma imagem, por exemplo no menu de capturas ou em um chat. A causa é o nosso launcher, estamos trabalhando em uma correção. Inicie o jogo de novo e, por enquanto, não abra imagens no Essential. Você pode manter o Essential. Suas capturas continuam na pasta screenshots do perfil." },
+      "es": { "title": "Crash cuando Essential muestra una imagen", "summary": "El juego se cierra cuando Essential muestra una imagen, por ejemplo en su menú de capturas o en un chat. La causa es nuestro launcher, estamos trabajando en un arreglo.", "workaround": "Inicia el juego de nuevo y por ahora no abras imágenes en Essential. Puedes conservar Essential. Tus capturas siguen en la carpeta screenshots del perfil.", "message": "El juego se cierra cuando Essential muestra una imagen, por ejemplo en su menú de capturas o en un chat. La causa es nuestro launcher, estamos trabajando en un arreglo. Inicia el juego de nuevo y por ahora no abras imágenes en Essential. Puedes conservar Essential. Tus capturas siguen en la carpeta screenshots del perfil." },
+      "ru": { "title": "Краш, когда Essential показывает изображение", "summary": "Игра вылетает, когда Essential показывает изображение, например в меню скриншотов или в чате. Причина в нашем лаунчере, мы работаем над исправлением.", "workaround": "Запустите игру снова и пока не открывайте изображения в Essential. Essential можно оставить. Ваши скриншоты по-прежнему в папке screenshots профиля.", "message": "Игра вылетает, когда Essential показывает изображение, например в меню скриншотов или в чате. Причина в нашем лаунчере, мы работаем над исправлением. Запустите игру снова и пока не открывайте изображения в Essential. Essential можно оставить. Ваши скриншоты по-прежнему в папке screenshots профиля." },
+      "hi": { "title": "Essential के तस्वीर दिखाने पर क्रैश", "summary": "जब Essential कोई तस्वीर दिखाता है, जैसे स्क्रीनशॉट मेन्यू या चैट में, तो गेम क्रैश हो जाता है। कारण हमारा लॉन्चर है, हम फ़िक्स पर काम कर रहे हैं।", "workaround": "गेम दोबारा शुरू करें और फ़िलहाल Essential में तस्वीरें न खोलें। Essential रख सकते हैं। आपके स्क्रीनशॉट अब भी प्रोफ़ाइल के screenshots फ़ोल्डर में हैं।", "message": "जब Essential कोई तस्वीर दिखाता है, जैसे स्क्रीनशॉट मेन्यू या चैट में, तो गेम क्रैश हो जाता है। कारण हमारा लॉन्चर है, हम फ़िक्स पर काम कर रहे हैं। गेम दोबारा शुरू करें और फ़िलहाल Essential में तस्वीरें न खोलें। Essential रख सकते हैं। आपके स्क्रीनशॉट अब भी प्रोफ़ाइल के screenshots फ़ोल्डर में हैं।" }
+    }
+  },
+  "vitrail-sodium-join": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "vitrail",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Cannot invoke \"net.minecraft.world.level.Level.tickRateManager()\" because \"this.level\" is null", "vitrail: Vitrail 0.13.0-beta"],
+    "actions": ["disable_mod:vitrail"],
+    "texts": {
+      "en": { "title": "Crash when joining a world: Vitrail and Sodium", "workaround": "Vitrail 0.13.0 does not work with this version of Sodium, so the game crashes as soon as you join a world. Disable Vitrail until it gets an update.", "actionLabels": ["Disable Vitrail"] },
+      "de": { "title": "Absturz beim Betreten einer Welt: Vitrail und Sodium", "workaround": "Vitrail 0.13.0 passt nicht zu dieser Version von Sodium, deshalb stürzt das Spiel ab, sobald du eine Welt betrittst. Deaktiviere Vitrail, bis es ein Update bekommt.", "actionLabels": ["Vitrail deaktivieren"] },
+      "pl": { "title": "Crash przy wejściu do świata: Vitrail i Sodium", "workaround": "Vitrail 0.13.0 nie działa z tą wersją Sodium, dlatego gra się wyłącza, gdy tylko wejdziesz do świata. Wyłącz Vitrail, dopóki nie dostanie aktualizacji.", "actionLabels": ["Wyłącz Vitrail"] },
+      "fr": { "title": "Crash en rejoignant un monde : Vitrail et Sodium", "workaround": "Vitrail 0.13.0 ne fonctionne pas avec cette version de Sodium, donc le jeu plante dès que tu rejoins un monde. Désactive Vitrail en attendant sa mise à jour.", "actionLabels": ["Désactiver Vitrail"] },
+      "it": { "title": "Crash entrando in un mondo: Vitrail e Sodium", "workaround": "Vitrail 0.13.0 non funziona con questa versione di Sodium, quindi il gioco si chiude appena entri in un mondo. Disattiva Vitrail finché non riceve un aggiornamento.", "actionLabels": ["Disattiva Vitrail"] },
+      "tr": { "title": "Dünyaya girerken çökme: Vitrail ve Sodium", "workaround": "Vitrail 0.13.0 bu Sodium sürümüyle çalışmıyor, bu yüzden bir dünyaya girer girmez oyun çöküyor. Güncelleme gelene kadar Vitrail'i devre dışı bırak.", "actionLabels": ["Vitrail'i devre dışı bırak"] },
+      "pt": { "title": "Crash ao entrar em um mundo: Vitrail e Sodium", "workaround": "O Vitrail 0.13.0 não funciona com esta versão do Sodium, por isso o jogo fecha assim que você entra em um mundo. Desative o Vitrail até ele receber uma atualização.", "actionLabels": ["Desativar Vitrail"] },
+      "es": { "title": "Crash al entrar en un mundo: Vitrail y Sodium", "workaround": "Vitrail 0.13.0 no funciona con esta versión de Sodium, por eso el juego se cierra en cuanto entras en un mundo. Desactiva Vitrail hasta que reciba una actualización.", "actionLabels": ["Desactivar Vitrail"] },
+      "ru": { "title": "Краш при входе в мир: Vitrail и Sodium", "workaround": "Vitrail 0.13.0 не работает с этой версией Sodium, поэтому игра вылетает сразу при входе в мир. Отключите Vitrail, пока для него не выйдет обновление.", "actionLabels": ["Отключить Vitrail"] },
+      "hi": { "title": "दुनिया में जाते ही क्रैश: Vitrail और Sodium", "workaround": "Vitrail 0.13.0 Sodium के इस संस्करण के साथ काम नहीं करता, इसलिए दुनिया में जाते ही गेम क्रैश हो जाता है। अपडेट आने तक Vitrail बंद रखें।", "actionLabels": ["Vitrail बंद करें"] }
+    }
+  },
+  "fabric-attack-block-null": {
+    "mc": ["1.21.11"],
+    "loader": ["fabric"],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["because \"result\" is null", "fabric_fireAttackBlockCallback"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "A mod crashes the game when you hit a block", "message": "One of your mods crashes the game when you hit a block. The log does not say which one. Switch off the mods you added last, one after the other, and hit a block after each start. Once it no longer crashes, you have found the mod." },
+      "de": { "title": "Ein Mod lässt das Spiel abstürzen, wenn du einen Block schlägst", "message": "Einer deiner Mods lässt das Spiel abstürzen, wenn du einen Block schlägst. Welcher es ist, steht nicht im Log. Schalte die zuletzt hinzugefügten Mods nacheinander aus und schlage nach jedem Start einen Block. Stürzt es nicht mehr ab, hast du den Mod gefunden." },
+      "pl": { "title": "Mod wyłącza grę, gdy uderzasz w blok", "message": "Jeden z twoich modów wyłącza grę, gdy uderzasz w blok. Log nie mówi, który to jest. Wyłączaj po kolei ostatnio dodane mody i po każdym uruchomieniu uderz w blok. Gdy gra przestanie się wyłączać, znalazłeś tego moda." },
+      "fr": { "title": "Un mod fait planter le jeu quand tu frappes un bloc", "message": "Un de tes mods fait planter le jeu quand tu frappes un bloc. Le log ne dit pas lequel. Désactive un par un les mods ajoutés en dernier et frappe un bloc après chaque démarrage. Quand le jeu ne plante plus, tu as trouvé le mod." },
+      "it": { "title": "Un mod fa chiudere il gioco quando colpisci un blocco", "message": "Uno dei tuoi mod fa chiudere il gioco quando colpisci un blocco. Il log non dice quale. Disattiva uno alla volta i mod aggiunti per ultimi e colpisci un blocco dopo ogni avvio. Quando il gioco non si chiude più, hai trovato il mod." },
+      "tr": { "title": "Bir bloğa vurduğunda bir mod oyunu çökertiyor", "message": "Bir bloğa vurduğunda modlarından biri oyunu çökertiyor. Hangisi olduğu günlükte yazmıyor. Son eklediğin modları sırayla kapat ve her başlatmadan sonra bir bloğa vur. Oyun artık çökmüyorsa modu buldun demektir." },
+      "pt": { "title": "Um mod fecha o jogo quando você bate em um bloco", "message": "Um dos seus mods fecha o jogo quando você bate em um bloco. O log não diz qual. Desative um por um os mods adicionados por último e bata em um bloco depois de cada início. Quando o jogo não fechar mais, você encontrou o mod." },
+      "es": { "title": "Un mod cierra el juego cuando golpeas un bloque", "message": "Uno de tus mods cierra el juego cuando golpeas un bloque. El log no dice cuál. Desactiva uno por uno los últimos mods que añadiste y golpea un bloque después de cada inicio. Cuando el juego ya no se cierre, habrás encontrado el mod." },
+      "ru": { "title": "Мод вызывает краш, когда вы бьёте по блоку", "message": "Один из ваших модов вызывает краш, когда вы бьёте по блоку. Какой именно, в логе не указано. Отключайте по одному моды, добавленные последними, и после каждого запуска ударяйте по блоку. Когда краша больше не будет, мод найден." },
+      "hi": { "title": "ब्लॉक पर वार करने पर एक मॉड गेम क्रैश करता है", "message": "जब आप ब्लॉक पर वार करते हैं, तो आपका कोई एक मॉड गेम को क्रैश कर देता है। लॉग में नहीं लिखा कि कौन सा। आख़िर में जोड़े गए मॉड एक-एक करके बंद करें और हर बार गेम शुरू करने के बाद ब्लॉक पर वार करें। जब क्रैश बंद हो जाए, तो वही मॉड कारण है।" }
+    }
+  },
+  "lazy-chunk-load-lithium": {
+    "mc": ["26.2"],
+    "loader": ["fabric"],
+    "mod": "lazychunkload",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["No chunk holder after ticket has been added", "lazychunkload: Lazy Chunk Load 1.3.0"],
+    "actions": ["disable_mod:lazychunkload"],
+    "texts": {
+      "en": { "title": "Crash after a teleport: Lazy Chunk Load and Lithium", "workaround": "Lazy Chunk Load holds back the loading of the world, and Lithium cannot handle that. The game then crashes when you teleport or use a portal. Disable Lazy Chunk Load, your world stays as it is.", "actionLabels": ["Disable Lazy Chunk Load"] },
+      "de": { "title": "Absturz nach einem Teleport: Lazy Chunk Load und Lithium", "workaround": "Lazy Chunk Load bremst das Laden der Welt, damit kommt Lithium nicht zurecht. Das Spiel stürzt dann ab, wenn du dich teleportierst oder ein Portal benutzt. Deaktiviere Lazy Chunk Load, deine Welt bleibt, wie sie ist.", "actionLabels": ["Lazy Chunk Load deaktivieren"] },
+      "pl": { "title": "Crash po teleportacji: Lazy Chunk Load i Lithium", "workaround": "Lazy Chunk Load wstrzymuje ładowanie świata, a Lithium sobie z tym nie radzi. Gra wyłącza się wtedy przy teleportacji lub użyciu portalu. Wyłącz Lazy Chunk Load, twój świat pozostanie bez zmian.", "actionLabels": ["Wyłącz Lazy Chunk Load"] },
+      "fr": { "title": "Crash après une téléportation : Lazy Chunk Load et Lithium", "workaround": "Lazy Chunk Load retarde le chargement du monde, et Lithium ne le supporte pas. Le jeu plante alors quand tu te téléportes ou prends un portail. Désactive Lazy Chunk Load, ton monde reste tel quel.", "actionLabels": ["Désactiver Lazy Chunk Load"] },
+      "it": { "title": "Crash dopo un teletrasporto: Lazy Chunk Load e Lithium", "workaround": "Lazy Chunk Load frena il caricamento del mondo e Lithium non lo sopporta. Il gioco si chiude quando ti teletrasporti o usi un portale. Disattiva Lazy Chunk Load, il tuo mondo resta com'è.", "actionLabels": ["Disattiva Lazy Chunk Load"] },
+      "tr": { "title": "Işınlanmadan sonra çökme: Lazy Chunk Load ve Lithium", "workaround": "Lazy Chunk Load dünyanın yüklenmesini yavaşlatıyor, Lithium da bununla başa çıkamıyor. Işınlandığında veya portal kullandığında oyun çöküyor. Lazy Chunk Load'u devre dışı bırak, dünyan olduğu gibi kalır.", "actionLabels": ["Lazy Chunk Load'u devre dışı bırak"] },
+      "pt": { "title": "Crash após um teleporte: Lazy Chunk Load e Lithium", "workaround": "O Lazy Chunk Load segura o carregamento do mundo, e o Lithium não lida com isso. O jogo fecha quando você se teleporta ou usa um portal. Desative o Lazy Chunk Load, seu mundo continua como está.", "actionLabels": ["Desativar Lazy Chunk Load"] },
+      "es": { "title": "Crash tras un teletransporte: Lazy Chunk Load y Lithium", "workaround": "Lazy Chunk Load frena la carga del mundo y Lithium no lo soporta. El juego se cierra cuando te teletransportas o usas un portal. Desactiva Lazy Chunk Load, tu mundo se queda como está.", "actionLabels": ["Desactivar Lazy Chunk Load"] },
+      "ru": { "title": "Краш после телепортации: Lazy Chunk Load и Lithium", "workaround": "Lazy Chunk Load задерживает загрузку мира, а Lithium с этим не справляется. Игра вылетает при телепортации или входе в портал. Отключите Lazy Chunk Load, ваш мир останется прежним.", "actionLabels": ["Отключить Lazy Chunk Load"] },
+      "hi": { "title": "टेलीपोर्ट के बाद क्रैश: Lazy Chunk Load और Lithium", "workaround": "Lazy Chunk Load दुनिया के लोड होने को रोकता है और Lithium इसे संभाल नहीं पाता। टेलीपोर्ट करने या पोर्टल इस्तेमाल करने पर गेम क्रैश हो जाता है। Lazy Chunk Load बंद करें, आपकी दुनिया वैसी ही रहेगी।", "actionLabels": ["Lazy Chunk Load बंद करें"] }
+    }
+  },
+  "moreculling-too-old": {
+    "mc": ["26.4.1"],
+    "loader": ["fabric"],
+    "mod": "moreculling",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["'int net.minecraft.util.Mth.clamp(int, int, int)'", "ca.fxco.moreculling.config.cloth.DynamicIntSliderEntry.setValue"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "More Culling is too old for Minecraft 26.4", "workaround": "More Culling 1.9.2 is made for Minecraft 26.3 and crashes on 26.4.1. Replace it with version 1.10.0-beta.1, which is for 26.4." },
+      "de": { "title": "More Culling ist zu alt für Minecraft 26.4", "workaround": "More Culling 1.9.2 ist für Minecraft 26.3 gemacht und stürzt auf 26.4.1 ab. Ersetze es durch Version 1.10.0-beta.1, die für 26.4 ist." },
+      "pl": { "title": "More Culling jest za stary dla Minecraft 26.4", "workaround": "More Culling 1.9.2 jest zrobiony dla Minecraft 26.3 i wyłącza grę na 26.4.1. Zastąp go wersją 1.10.0-beta.1, która jest dla 26.4." },
+      "fr": { "title": "More Culling est trop ancien pour Minecraft 26.4", "workaround": "More Culling 1.9.2 est fait pour Minecraft 26.3 et plante sur la 26.4.1. Remplace-le par la version 1.10.0-beta.1, prévue pour la 26.4." },
+      "it": { "title": "More Culling è troppo vecchio per Minecraft 26.4", "workaround": "More Culling 1.9.2 è fatto per Minecraft 26.3 e si chiude sulla 26.4.1. Sostituiscilo con la versione 1.10.0-beta.1, che è per la 26.4." },
+      "tr": { "title": "More Culling, Minecraft 26.4 için çok eski", "workaround": "More Culling 1.9.2 Minecraft 26.3 için yapıldı ve 26.4.1'de oyunu çökertiyor. Onu 26.4 için olan 1.10.0-beta.1 sürümüyle değiştir." },
+      "pt": { "title": "More Culling é antigo demais para o Minecraft 26.4", "workaround": "O More Culling 1.9.2 foi feito para o Minecraft 26.3 e fecha o jogo na 26.4.1. Troque-o pela versão 1.10.0-beta.1, que é para a 26.4." },
+      "es": { "title": "More Culling es demasiado antiguo para Minecraft 26.4", "workaround": "More Culling 1.9.2 está hecho para Minecraft 26.3 y cierra el juego en la 26.4.1. Cámbialo por la versión 1.10.0-beta.1, que es para la 26.4." },
+      "ru": { "title": "More Culling слишком старый для Minecraft 26.4", "workaround": "More Culling 1.9.2 сделан для Minecraft 26.3 и вылетает на 26.4.1. Замените его версией 1.10.0-beta.1, она для 26.4." },
+      "hi": { "title": "More Culling Minecraft 26.4 के लिए बहुत पुराना है", "workaround": "More Culling 1.9.2 Minecraft 26.3 के लिए बना है और 26.4.1 पर क्रैश होता है। इसकी जगह 1.10.0-beta.1 लगाएँ, जो 26.4 के लिए है।" }
+    }
+  },
+  "puzzleslib-too-old": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "puzzleslib",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["No candidates were found matching dynamicRegistries:", "BiomeSelectionContextImplFabricAccessor from mod puzzleslib"],
+    "actions": ["update_mod:puzzleslib:26.3.19"],
+    "texts": {
+      "en": { "title": "Puzzles Lib is too old for your Fabric API", "workaround": "Your Puzzles Lib does not work with your newer Fabric API, that is why the game crashes when you open a world. Update Puzzles Lib. Do not switch it off, other mods need it.", "actionLabels": ["Update Puzzles Lib"] },
+      "de": { "title": "Puzzles Lib ist zu alt für deine Fabric API", "workaround": "Dein Puzzles Lib passt nicht zu deiner neueren Fabric API, deshalb stürzt das Spiel beim Öffnen einer Welt ab. Aktualisiere Puzzles Lib. Schalte es nicht ab, andere Mods brauchen es.", "actionLabels": ["Puzzles Lib aktualisieren"] },
+      "pl": { "title": "Puzzles Lib jest za stary dla twojego Fabric API", "workaround": "Twój Puzzles Lib nie działa z twoim nowszym Fabric API, dlatego gra wyłącza się przy otwieraniu świata. Zaktualizuj Puzzles Lib. Nie wyłączaj go, inne mody go potrzebują.", "actionLabels": ["Zaktualizuj Puzzles Lib"] },
+      "fr": { "title": "Puzzles Lib est trop ancien pour ta Fabric API", "workaround": "Ton Puzzles Lib ne fonctionne pas avec ta Fabric API plus récente, c'est pourquoi le jeu plante à l'ouverture d'un monde. Mets Puzzles Lib à jour. Ne le désactive pas, d'autres mods en ont besoin.", "actionLabels": ["Mettre à jour Puzzles Lib"] },
+      "it": { "title": "Puzzles Lib è troppo vecchio per la tua Fabric API", "workaround": "Il tuo Puzzles Lib non funziona con la tua Fabric API più recente, per questo il gioco si chiude quando apri un mondo. Aggiorna Puzzles Lib. Non disattivarlo, altre mod ne hanno bisogno.", "actionLabels": ["Aggiorna Puzzles Lib"] },
+      "tr": { "title": "Puzzles Lib, Fabric API sürümün için çok eski", "workaround": "Puzzles Lib sürümün daha yeni olan Fabric API ile çalışmıyor, bu yüzden bir dünya açınca oyun çöküyor. Puzzles Lib'i güncelle. Onu kapatma, diğer modların ona ihtiyacı var.", "actionLabels": ["Puzzles Lib'i güncelle"] },
+      "pt": { "title": "O Puzzles Lib é antigo demais para a sua Fabric API", "workaround": "O seu Puzzles Lib não funciona com a sua Fabric API mais nova, por isso o jogo fecha ao abrir um mundo. Atualize o Puzzles Lib. Não o desative, outros mods precisam dele.", "actionLabels": ["Atualizar o Puzzles Lib"] },
+      "es": { "title": "Puzzles Lib es demasiado antiguo para tu Fabric API", "workaround": "Tu Puzzles Lib no funciona con tu Fabric API más nueva, por eso el juego se cierra al abrir un mundo. Actualiza Puzzles Lib. No lo desactives, otros mods lo necesitan.", "actionLabels": ["Actualizar Puzzles Lib"] },
+      "ru": { "title": "Puzzles Lib слишком старый для вашего Fabric API", "workaround": "Ваш Puzzles Lib не работает с более новым Fabric API, поэтому игра вылетает при открытии мира. Обновите Puzzles Lib. Не отключайте его, он нужен другим модам.", "actionLabels": ["Обновить Puzzles Lib"] },
+      "hi": { "title": "Puzzles Lib आपके Fabric API के लिए बहुत पुराना है", "workaround": "आपका Puzzles Lib आपके नए Fabric API के साथ काम नहीं करता, इसलिए दुनिया खोलते ही गेम क्रैश होता है। Puzzles Lib को अपडेट करें। इसे बंद न करें, दूसरे मॉड को इसकी ज़रूरत है।", "actionLabels": ["Puzzles Lib अपडेट करें"] }
+    }
+  },
+  "boxlib-too-old": {
+    "mc": ["26.4.1"],
+    "loader": ["fabric"],
+    "mod": "boxlib",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["NoClassDefFoundError: net/minecraft/commands/SharedSuggestionProvider", "- boxlib 23.0.0"],
+    "actions": ["update_mod:boxlib:24.0.0"],
+    "texts": {
+      "en": { "title": "BoxLib is too old for Minecraft 26.4", "workaround": "BoxLib 23.0.0 is made for Minecraft 26.3 and crashes on 26.4 as soon as you join a world or server. Update BoxLib.", "actionLabels": ["Update BoxLib"] },
+      "de": { "title": "BoxLib ist zu alt für Minecraft 26.4", "workaround": "BoxLib 23.0.0 ist für Minecraft 26.3 gemacht und stürzt auf 26.4 ab, sobald du eine Welt oder einen Server betrittst. Aktualisiere BoxLib.", "actionLabels": ["BoxLib aktualisieren"] },
+      "pl": { "title": "BoxLib jest za stary dla Minecraft 26.4", "workaround": "BoxLib 23.0.0 jest zrobiony dla Minecraft 26.3 i wyłącza grę na 26.4, gdy wchodzisz do świata lub na serwer. Zaktualizuj BoxLib.", "actionLabels": ["Zaktualizuj BoxLib"] },
+      "fr": { "title": "BoxLib est trop ancien pour Minecraft 26.4", "workaround": "BoxLib 23.0.0 est fait pour Minecraft 26.3 et plante sur la 26.4 dès que tu rejoins un monde ou un serveur. Mets BoxLib à jour.", "actionLabels": ["Mettre à jour BoxLib"] },
+      "it": { "title": "BoxLib è troppo vecchio per Minecraft 26.4", "workaround": "BoxLib 23.0.0 è fatto per Minecraft 26.3 e si chiude sulla 26.4 appena entri in un mondo o in un server. Aggiorna BoxLib.", "actionLabels": ["Aggiorna BoxLib"] },
+      "tr": { "title": "BoxLib, Minecraft 26.4 için çok eski", "workaround": "BoxLib 23.0.0 Minecraft 26.3 için yapıldı ve 26.4'te bir dünyaya veya sunucuya girer girmez oyunu çökertiyor. BoxLib'i güncelle.", "actionLabels": ["BoxLib'i güncelle"] },
+      "pt": { "title": "O BoxLib é antigo demais para o Minecraft 26.4", "workaround": "O BoxLib 23.0.0 foi feito para o Minecraft 26.3 e fecha o jogo na 26.4 assim que você entra em um mundo ou servidor. Atualize o BoxLib.", "actionLabels": ["Atualizar o BoxLib"] },
+      "es": { "title": "BoxLib es demasiado antiguo para Minecraft 26.4", "workaround": "BoxLib 23.0.0 está hecho para Minecraft 26.3 y cierra el juego en la 26.4 en cuanto entras en un mundo o servidor. Actualiza BoxLib.", "actionLabels": ["Actualizar BoxLib"] },
+      "ru": { "title": "BoxLib слишком старый для Minecraft 26.4", "workaround": "BoxLib 23.0.0 сделан для Minecraft 26.3 и вылетает на 26.4, как только вы заходите в мир или на сервер. Обновите BoxLib.", "actionLabels": ["Обновить BoxLib"] },
+      "hi": { "title": "BoxLib Minecraft 26.4 के लिए बहुत पुराना है", "workaround": "BoxLib 23.0.0 Minecraft 26.3 के लिए बना है और 26.4 पर दुनिया या सर्वर में जाते ही क्रैश होता है। BoxLib को अपडेट करें।", "actionLabels": ["BoxLib अपडेट करें"] }
+    }
+  },
+  "cataclysm-spellbooks-newer-cataclysm": {
+    "mc": ["1.20.1"],
+    "loader": ["forge"],
+    "mod": "cataclysm_spellbooks",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["NoClassDefFoundError: com/github/L_Ender/cataclysm/client/render/entity/Ancient_Remnant_Rework_Renderer", "(cataclysm_spellbooks) encountered an error during the common_setup event phase"],
+    "actions": ["disable_mod:cataclysm_spellbooks"],
+    "texts": {
+      "en": { "title": "Cataclysm: Spellbooks does not work with your L_Ender's Cataclysm", "workaround": "No version of Cataclysm: Spellbooks for 1.20.1 works with your newer L_Ender's Cataclysm right now, so trying other versions does not help. Switch it off. Or keep both and install L_Ender's Cataclysm 3.16, then make a copy of your worlds first.", "actionLabels": ["Disable Cataclysm: Spellbooks"] },
+      "de": { "title": "Cataclysm: Spellbooks passt nicht zu deinem L_Ender's Cataclysm", "workaround": "Keine Version von Cataclysm: Spellbooks für 1.20.1 passt gerade zu deinem neueren L_Ender's Cataclysm, andere Versionen zu testen hilft also nicht. Schalte es ab. Oder behalte beide und installiere L_Ender's Cataclysm 3.16, mach dann vorher eine Kopie deiner Welten.", "actionLabels": ["Cataclysm: Spellbooks deaktivieren"] },
+      "pl": { "title": "Cataclysm: Spellbooks nie działa z twoim L_Ender's Cataclysm", "workaround": "Żadna wersja Cataclysm: Spellbooks dla 1.20.1 nie działa teraz z twoim nowszym L_Ender's Cataclysm, więc próbowanie innych wersji nie pomoże. Wyłącz go. Albo zostaw oba i zainstaluj L_Ender's Cataclysm 3.16, ale najpierw zrób kopię swoich światów.", "actionLabels": ["Wyłącz Cataclysm: Spellbooks"] },
+      "fr": { "title": "Cataclysm: Spellbooks ne fonctionne pas avec ton L_Ender's Cataclysm", "workaround": "Aucune version de Cataclysm: Spellbooks pour la 1.20.1 ne fonctionne en ce moment avec ton L_Ender's Cataclysm plus récent, essayer d'autres versions n'aide donc pas. Désactive-le. Ou garde les deux et installe L_Ender's Cataclysm 3.16, mais fais d'abord une copie de tes mondes.", "actionLabels": ["Désactiver Cataclysm: Spellbooks"] },
+      "it": { "title": "Cataclysm: Spellbooks non funziona con il tuo L_Ender's Cataclysm", "workaround": "Al momento nessuna versione di Cataclysm: Spellbooks per la 1.20.1 funziona con il tuo L_Ender's Cataclysm più recente, quindi provare altre versioni non aiuta. Disattivalo. Oppure tieni entrambi e installa L_Ender's Cataclysm 3.16, ma prima fai una copia dei tuoi mondi.", "actionLabels": ["Disattiva Cataclysm: Spellbooks"] },
+      "tr": { "title": "Cataclysm: Spellbooks, L_Ender's Cataclysm sürümünle çalışmıyor", "workaround": "Şu anda 1.20.1 için hiçbir Cataclysm: Spellbooks sürümü daha yeni olan L_Ender's Cataclysm ile çalışmıyor, bu yüzden başka sürümler denemek işe yaramaz. Onu kapat. Ya da ikisini de tut ve L_Ender's Cataclysm 3.16 kur, ama önce dünyalarının kopyasını al.", "actionLabels": ["Cataclysm: Spellbooks'u kapat"] },
+      "pt": { "title": "O Cataclysm: Spellbooks não funciona com o seu L_Ender's Cataclysm", "workaround": "No momento nenhuma versão do Cataclysm: Spellbooks para a 1.20.1 funciona com o seu L_Ender's Cataclysm mais novo, então testar outras versões não ajuda. Desative-o. Ou fique com os dois e instale o L_Ender's Cataclysm 3.16, mas antes faça uma cópia dos seus mundos.", "actionLabels": ["Desativar Cataclysm: Spellbooks"] },
+      "es": { "title": "Cataclysm: Spellbooks no funciona con tu L_Ender's Cataclysm", "workaround": "Ahora mismo ninguna versión de Cataclysm: Spellbooks para la 1.20.1 funciona con tu L_Ender's Cataclysm más nuevo, así que probar otras versiones no ayuda. Desactívalo. O quédate con los dos e instala L_Ender's Cataclysm 3.16, pero antes haz una copia de tus mundos.", "actionLabels": ["Desactivar Cataclysm: Spellbooks"] },
+      "ru": { "title": "Cataclysm: Spellbooks не работает с вашим L_Ender's Cataclysm", "workaround": "Сейчас ни одна версия Cataclysm: Spellbooks для 1.20.1 не работает с вашим более новым L_Ender's Cataclysm, поэтому пробовать другие версии бесполезно. Отключите его. Или оставьте оба и установите L_Ender's Cataclysm 3.16, но сначала сделайте копию своих миров.", "actionLabels": ["Отключить Cataclysm: Spellbooks"] },
+      "hi": { "title": "Cataclysm: Spellbooks आपके L_Ender's Cataclysm के साथ काम नहीं करता", "workaround": "अभी 1.20.1 के लिए Cataclysm: Spellbooks का कोई भी संस्करण आपके नए L_Ender's Cataclysm के साथ काम नहीं करता, इसलिए दूसरे संस्करण आज़माने से मदद नहीं मिलेगी। इसे बंद करें। या दोनों रखें और L_Ender's Cataclysm 3.16 लगाएँ, पर पहले अपनी दुनियाओं की कॉपी बना लें।", "actionLabels": ["Cataclysm: Spellbooks बंद करें"] }
+    }
+  },
+  "tacz-server-without-mod": {
+    "mc": ["1.21.1"],
+    "loader": ["neoforge"],
+    "mod": "tacz",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Payload tacz:client_player_draw_gun may not be sent to the server!", "a connection that has not performed channel negotiation"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Timeless and Classics Zero crashes on a server without the mod", "message": "The server you joined was not running the mod Timeless and Classics Zero at that moment, and then the mod crashes your game. This mostly happens while the server is still starting. Wait until it has fully started and join again. If the server does not use this mod at all, switch it off before you join." },
+      "de": { "title": "Timeless and Classics Zero stürzt auf Servern ohne den Mod ab", "message": "Auf dem Server, den du betreten hast, lief der Mod Timeless and Classics Zero gerade nicht, dann bringt er dein Spiel zum Absturz. Das passiert meistens, während der Server noch startet. Warte, bis er ganz gestartet ist, und verbinde dich noch einmal. Nutzt der Server den Mod gar nicht, schalte ihn vor dem Verbinden ab." },
+      "pl": { "title": "Timeless and Classics Zero wyłącza grę na serwerze bez tego moda", "message": "Na serwerze, do którego dołączyłeś, mod Timeless and Classics Zero akurat nie działał, a wtedy wyłącza on twoją grę. Najczęściej dzieje się to, gdy serwer jeszcze się uruchamia. Poczekaj, aż całkiem się uruchomi, i dołącz ponownie. Jeśli serwer w ogóle nie używa tego moda, wyłącz go przed dołączeniem." },
+      "fr": { "title": "Timeless and Classics Zero plante sur un serveur sans le mod", "message": "Le serveur que tu as rejoint n'utilisait pas le mod Timeless and Classics Zero à ce moment-là, et le mod fait alors planter ton jeu. Cela arrive surtout pendant que le serveur démarre encore. Attends qu'il ait complètement démarré et rejoins-le à nouveau. Si le serveur n'utilise pas du tout ce mod, désactive-le avant de le rejoindre." },
+      "it": { "title": "Timeless and Classics Zero si chiude su un server senza la mod", "message": "Il server in cui sei entrato in quel momento non usava la mod Timeless and Classics Zero, e allora la mod fa chiudere il gioco. Succede soprattutto mentre il server si sta ancora avviando. Aspetta che sia avviato del tutto ed entra di nuovo. Se il server non usa affatto questa mod, disattivala prima di entrare." },
+      "tr": { "title": "Timeless and Classics Zero, modun olmadığı sunucuda çöküyor", "message": "Girdiğin sunucuda o anda Timeless and Classics Zero modu çalışmıyordu, bu durumda mod oyununu çökertiyor. Bu çoğunlukla sunucu hâlâ başlarken olur. Tamamen açılmasını bekle ve yeniden gir. Sunucu bu modu hiç kullanmıyorsa girmeden önce modu kapat." },
+      "pt": { "title": "O Timeless and Classics Zero fecha o jogo em servidores sem o mod", "message": "O servidor em que você entrou não estava usando o mod Timeless and Classics Zero naquele momento, e aí o mod fecha o seu jogo. Isso acontece principalmente enquanto o servidor ainda está iniciando. Espere ele iniciar por completo e entre de novo. Se o servidor não usa esse mod, desative-o antes de entrar." },
+      "es": { "title": "Timeless and Classics Zero cierra el juego en servidores sin el mod", "message": "El servidor al que entraste no usaba el mod Timeless and Classics Zero en ese momento, y entonces el mod cierra tu juego. Suele pasar mientras el servidor todavía está arrancando. Espera a que arranque del todo y vuelve a entrar. Si el servidor no usa este mod, desactívalo antes de entrar." },
+      "ru": { "title": "Timeless and Classics Zero вылетает на сервере без этого мода", "message": "На сервере, на который вы зашли, мод Timeless and Classics Zero в тот момент не работал, и тогда он роняет вашу игру. Чаще всего это бывает, пока сервер ещё запускается. Подождите, пока он полностью запустится, и зайдите снова. Если сервер вообще не использует этот мод, отключите его перед входом." },
+      "hi": { "title": "Timeless and Classics Zero बिना इस मॉड वाले सर्वर पर क्रैश होता है", "message": "आप जिस सर्वर में गए, उस पर उस समय Timeless and Classics Zero मॉड नहीं चल रहा था, और तब यह मॉड आपका गेम क्रैश कर देता है। ऐसा ज़्यादातर तब होता है जब सर्वर अभी शुरू हो रहा होता है। उसके पूरी तरह शुरू होने तक रुकें और फिर से जुड़ें। अगर सर्वर यह मॉड इस्तेमाल ही नहीं करता, तो जुड़ने से पहले इसे बंद करें।" }
     }
   }
 }
