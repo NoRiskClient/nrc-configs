@@ -848,5 +848,26 @@
       "ru": { "title": "Краш, когда Essential показывает изображение", "summary": "Игра вылетает, когда Essential показывает изображение, например в меню скриншотов или в чате. Причина в нашем лаунчере, мы работаем над исправлением.", "workaround": "Запустите игру снова и пока не открывайте изображения в Essential. Essential можно оставить. Ваши скриншоты по-прежнему в папке screenshots профиля.", "message": "Игра вылетает, когда Essential показывает изображение, например в меню скриншотов или в чате. Причина в нашем лаунчере, мы работаем над исправлением. Запустите игру снова и пока не открывайте изображения в Essential. Essential можно оставить. Ваши скриншоты по-прежнему в папке screenshots профиля." },
       "hi": { "title": "Essential के तस्वीर दिखाने पर क्रैश", "summary": "जब Essential कोई तस्वीर दिखाता है, जैसे स्क्रीनशॉट मेन्यू या चैट में, तो गेम क्रैश हो जाता है। कारण हमारा लॉन्चर है, हम फ़िक्स पर काम कर रहे हैं।", "workaround": "गेम दोबारा शुरू करें और फ़िलहाल Essential में तस्वीरें न खोलें। Essential रख सकते हैं। आपके स्क्रीनशॉट अब भी प्रोफ़ाइल के screenshots फ़ोल्डर में हैं।", "message": "जब Essential कोई तस्वीर दिखाता है, जैसे स्क्रीनशॉट मेन्यू या चैट में, तो गेम क्रैश हो जाता है। कारण हमारा लॉन्चर है, हम फ़िक्स पर काम कर रहे हैं। गेम दोबारा शुरू करें और फ़िलहाल Essential में तस्वीरें न खोलें। Essential रख सकते हैं। आपके स्क्रीनशॉट अब भी प्रोफ़ाइल के screenshots फ़ोल्डर में हैं।" }
     }
+  },
+  "vitrail-sodium-join": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "vitrail",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Cannot invoke \"net.minecraft.world.level.Level.tickRateManager()\" because \"this.level\" is null", "vitrail: Vitrail 0.13.0-beta"],
+    "actions": ["disable_mod:vitrail"],
+    "texts": {
+      "en": { "title": "Crash when joining a world: Vitrail and Sodium", "workaround": "Vitrail 0.13.0 does not work with this version of Sodium, so the game crashes as soon as you join a world. Disable Vitrail until it gets an update.", "actionLabels": ["Disable Vitrail"] },
+      "de": { "title": "Absturz beim Betreten einer Welt: Vitrail und Sodium", "workaround": "Vitrail 0.13.0 passt nicht zu dieser Version von Sodium, deshalb stürzt das Spiel ab, sobald du eine Welt betrittst. Deaktiviere Vitrail, bis es ein Update bekommt.", "actionLabels": ["Vitrail deaktivieren"] },
+      "pl": { "title": "Crash przy wejściu do świata: Vitrail i Sodium", "workaround": "Vitrail 0.13.0 nie działa z tą wersją Sodium, dlatego gra się wyłącza, gdy tylko wejdziesz do świata. Wyłącz Vitrail, dopóki nie dostanie aktualizacji.", "actionLabels": ["Wyłącz Vitrail"] },
+      "fr": { "title": "Crash en rejoignant un monde : Vitrail et Sodium", "workaround": "Vitrail 0.13.0 ne fonctionne pas avec cette version de Sodium, donc le jeu plante dès que tu rejoins un monde. Désactive Vitrail en attendant sa mise à jour.", "actionLabels": ["Désactiver Vitrail"] },
+      "it": { "title": "Crash entrando in un mondo: Vitrail e Sodium", "workaround": "Vitrail 0.13.0 non funziona con questa versione di Sodium, quindi il gioco si chiude appena entri in un mondo. Disattiva Vitrail finché non riceve un aggiornamento.", "actionLabels": ["Disattiva Vitrail"] },
+      "tr": { "title": "Dünyaya girerken çökme: Vitrail ve Sodium", "workaround": "Vitrail 0.13.0 bu Sodium sürümüyle çalışmıyor, bu yüzden bir dünyaya girer girmez oyun çöküyor. Güncelleme gelene kadar Vitrail'i devre dışı bırak.", "actionLabels": ["Vitrail'i devre dışı bırak"] },
+      "pt": { "title": "Crash ao entrar em um mundo: Vitrail e Sodium", "workaround": "O Vitrail 0.13.0 não funciona com esta versão do Sodium, por isso o jogo fecha assim que você entra em um mundo. Desative o Vitrail até ele receber uma atualização.", "actionLabels": ["Desativar Vitrail"] },
+      "es": { "title": "Crash al entrar en un mundo: Vitrail y Sodium", "workaround": "Vitrail 0.13.0 no funciona con esta versión de Sodium, por eso el juego se cierra en cuanto entras en un mundo. Desactiva Vitrail hasta que reciba una actualización.", "actionLabels": ["Desactivar Vitrail"] },
+      "ru": { "title": "Краш при входе в мир: Vitrail и Sodium", "workaround": "Vitrail 0.13.0 не работает с этой версией Sodium, поэтому игра вылетает сразу при входе в мир. Отключите Vitrail, пока для него не выйдет обновление.", "actionLabels": ["Отключить Vitrail"] },
+      "hi": { "title": "दुनिया में जाते ही क्रैश: Vitrail और Sodium", "workaround": "Vitrail 0.13.0 Sodium के इस संस्करण के साथ काम नहीं करता, इसलिए दुनिया में जाते ही गेम क्रैश हो जाता है। अपडेट आने तक Vitrail बंद रखें।", "actionLabels": ["Vitrail बंद करें"] }
+    }
   }
 }
