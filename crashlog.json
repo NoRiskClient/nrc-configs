@@ -68,7 +68,7 @@
     "mod": "nrcclient",
     "status": "investigating",
     "severity": "crash",
-    "signatures": ["glintcolorizer.GlintColorMixin", "nrc$modifyGlintColor", "net.vulkanmod.mixin.render.RenderTypeM", "nrcclient"],
+    "signatures": ["nrc$modifyGlintColor", "net.vulkanmod.mixin.render.RenderTypeM"],
     "actions": ["disable_mod:vulkanmod"],
     "texts": {
       "en": { "title": "Crash on startup — glint colors (NRC) vs. VulkanMod", "summary": "Known NRC bug — our glint-color feature clashes with VulkanMod. Fix is coming, you don't need to do anything.", "workaround": "Remove VulkanMod (or ImmediatelyFast) from the mods folder, then the game starts again.", "actionLabels": ["Disable VulkanMod"] },
