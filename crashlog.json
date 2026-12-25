@@ -931,5 +931,26 @@
       "ru": { "title": "More Culling слишком старый для Minecraft 26.4", "workaround": "More Culling 1.9.2 сделан для Minecraft 26.3 и вылетает на 26.4.1. Замените его версией 1.10.0-beta.1, она для 26.4." },
       "hi": { "title": "More Culling Minecraft 26.4 के लिए बहुत पुराना है", "workaround": "More Culling 1.9.2 Minecraft 26.3 के लिए बना है और 26.4.1 पर क्रैश होता है। इसकी जगह 1.10.0-beta.1 लगाएँ, जो 26.4 के लिए है।" }
     }
+  },
+  "puzzleslib-too-old": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "puzzleslib",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["No candidates were found matching dynamicRegistries:", "BiomeSelectionContextImplFabricAccessor from mod puzzleslib"],
+    "actions": ["update_mod:puzzleslib:26.3.19"],
+    "texts": {
+      "en": { "title": "Puzzles Lib is too old for your Fabric API", "workaround": "Your Puzzles Lib does not work with your newer Fabric API, that is why the game crashes when you open a world. Update Puzzles Lib. Do not switch it off, other mods need it.", "actionLabels": ["Update Puzzles Lib"] },
+      "de": { "title": "Puzzles Lib ist zu alt für deine Fabric API", "workaround": "Dein Puzzles Lib passt nicht zu deiner neueren Fabric API, deshalb stürzt das Spiel beim Öffnen einer Welt ab. Aktualisiere Puzzles Lib. Schalte es nicht ab, andere Mods brauchen es.", "actionLabels": ["Puzzles Lib aktualisieren"] },
+      "pl": { "title": "Puzzles Lib jest za stary dla twojego Fabric API", "workaround": "Twój Puzzles Lib nie działa z twoim nowszym Fabric API, dlatego gra wyłącza się przy otwieraniu świata. Zaktualizuj Puzzles Lib. Nie wyłączaj go, inne mody go potrzebują.", "actionLabels": ["Zaktualizuj Puzzles Lib"] },
+      "fr": { "title": "Puzzles Lib est trop ancien pour ta Fabric API", "workaround": "Ton Puzzles Lib ne fonctionne pas avec ta Fabric API plus récente, c'est pourquoi le jeu plante à l'ouverture d'un monde. Mets Puzzles Lib à jour. Ne le désactive pas, d'autres mods en ont besoin.", "actionLabels": ["Mettre à jour Puzzles Lib"] },
+      "it": { "title": "Puzzles Lib è troppo vecchio per la tua Fabric API", "workaround": "Il tuo Puzzles Lib non funziona con la tua Fabric API più recente, per questo il gioco si chiude quando apri un mondo. Aggiorna Puzzles Lib. Non disattivarlo, altre mod ne hanno bisogno.", "actionLabels": ["Aggiorna Puzzles Lib"] },
+      "tr": { "title": "Puzzles Lib, Fabric API sürümün için çok eski", "workaround": "Puzzles Lib sürümün daha yeni olan Fabric API ile çalışmıyor, bu yüzden bir dünya açınca oyun çöküyor. Puzzles Lib'i güncelle. Onu kapatma, diğer modların ona ihtiyacı var.", "actionLabels": ["Puzzles Lib'i güncelle"] },
+      "pt": { "title": "O Puzzles Lib é antigo demais para a sua Fabric API", "workaround": "O seu Puzzles Lib não funciona com a sua Fabric API mais nova, por isso o jogo fecha ao abrir um mundo. Atualize o Puzzles Lib. Não o desative, outros mods precisam dele.", "actionLabels": ["Atualizar o Puzzles Lib"] },
+      "es": { "title": "Puzzles Lib es demasiado antiguo para tu Fabric API", "workaround": "Tu Puzzles Lib no funciona con tu Fabric API más nueva, por eso el juego se cierra al abrir un mundo. Actualiza Puzzles Lib. No lo desactives, otros mods lo necesitan.", "actionLabels": ["Actualizar Puzzles Lib"] },
+      "ru": { "title": "Puzzles Lib слишком старый для вашего Fabric API", "workaround": "Ваш Puzzles Lib не работает с более новым Fabric API, поэтому игра вылетает при открытии мира. Обновите Puzzles Lib. Не отключайте его, он нужен другим модам.", "actionLabels": ["Обновить Puzzles Lib"] },
+      "hi": { "title": "Puzzles Lib आपके Fabric API के लिए बहुत पुराना है", "workaround": "आपका Puzzles Lib आपके नए Fabric API के साथ काम नहीं करता, इसलिए दुनिया खोलते ही गेम क्रैश होता है। Puzzles Lib को अपडेट करें। इसे बंद न करें, दूसरे मॉड को इसकी ज़रूरत है।", "actionLabels": ["Puzzles Lib अपडेट करें"] }
+    }
   }
 }
