@@ -1015,5 +1015,25 @@
       "ru": { "title": "Timeless and Classics Zero вылетает на сервере без этого мода", "message": "На сервере, на который вы зашли, мод Timeless and Classics Zero в тот момент не работал, и тогда он роняет вашу игру. Чаще всего это бывает, пока сервер ещё запускается. Подождите, пока он полностью запустится, и зайдите снова. Если сервер вообще не использует этот мод, отключите его перед входом." },
       "hi": { "title": "Timeless and Classics Zero बिना इस मॉड वाले सर्वर पर क्रैश होता है", "message": "आप जिस सर्वर में गए, उस पर उस समय Timeless and Classics Zero मॉड नहीं चल रहा था, और तब यह मॉड आपका गेम क्रैश कर देता है। ऐसा ज़्यादातर तब होता है जब सर्वर अभी शुरू हो रहा होता है। उसके पूरी तरह शुरू होने तक रुकें और फिर से जुड़ें। अगर सर्वर यह मॉड इस्तेमाल ही नहीं करता, तो जुड़ने से पहले इसे बंद करें।" }
     }
+  },
+  "forge-damaged-game-library": {
+    "mc": ["1.20.1"],
+    "loader": ["forge"],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["UnionFileSystem$NoSuchFileException: /META-INF/versions", "bootstraplauncher@1.1.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:84)"],
+    "actions": ["repair_profile:Minecraft"],
+    "texts": {
+      "en": { "title": "A game file is damaged", "workaround": "A file that Forge needs to start is damaged on your PC. Your mods are not the cause. Click \"Repair profile\". The launcher checks the game files and downloads damaged ones again. You do not have to remove any mods." },
+      "de": { "title": "Eine Spieldatei ist beschädigt", "workaround": "Eine Datei, die Forge zum Starten braucht, ist auf deinem PC beschädigt. Deine Mods sind nicht schuld. Klicke auf „Profil reparieren“. Der Launcher prüft die Spieldateien und lädt beschädigte neu herunter. Du musst keine Mods entfernen." },
+      "pl": { "title": "Plik gry jest uszkodzony", "workaround": "Plik, którego Forge potrzebuje do uruchomienia, jest uszkodzony na twoim komputerze. To nie wina twoich modów. Kliknij „Napraw profil”. Launcher sprawdzi pliki gry i pobierze uszkodzone ponownie. Nie musisz usuwać żadnych modów." },
+      "fr": { "title": "Un fichier du jeu est endommagé", "workaround": "Un fichier dont Forge a besoin pour démarrer est endommagé sur ton PC. Tes mods n'y sont pour rien. Clique sur « Réparer le profil ». Le launcher vérifie les fichiers du jeu et retélécharge ceux qui sont endommagés. Tu n'as aucun mod à retirer." },
+      "it": { "title": "Un file del gioco è danneggiato", "workaround": "Un file che serve a Forge per avviarsi è danneggiato sul tuo PC. Le tue mod non c'entrano. Clicca su \"Ripara profilo\". Il launcher controlla i file del gioco e scarica di nuovo quelli danneggiati. Non devi rimuovere nessuna mod." },
+      "tr": { "title": "Bir oyun dosyası bozuk", "workaround": "Forge'un başlamak için ihtiyaç duyduğu bir dosya bilgisayarında bozulmuş. Sorun modlarında değil. \"Profili onar\" düğmesine tıkla. Launcher oyun dosyalarını denetler ve bozuk olanları yeniden indirir. Hiçbir modu kaldırman gerekmez." },
+      "pt": { "title": "Um arquivo do jogo está danificado", "workaround": "Um arquivo de que o Forge precisa para iniciar está danificado no seu PC. Seus mods não são a causa. Clique em \"Reparar perfil\". O launcher verifica os arquivos do jogo e baixa de novo os danificados. Você não precisa remover nenhum mod." },
+      "es": { "title": "Un archivo del juego está dañado", "workaround": "Un archivo que Forge necesita para iniciarse está dañado en tu PC. Tus mods no son la causa. Haz clic en \"Reparar perfil\". El launcher revisa los archivos del juego y vuelve a descargar los dañados. No tienes que quitar ningún mod." },
+      "ru": { "title": "Файл игры повреждён", "workaround": "Файл, который нужен Forge для запуска, повреждён на твоём ПК. Твои моды ни при чём. Нажми «Восстановить профиль». Лаунчер проверит файлы игры и заново скачает повреждённые. Удалять моды не нужно." },
+      "hi": { "title": "गेम की एक फ़ाइल खराब है", "workaround": "Forge को शुरू होने के लिए जो फ़ाइल चाहिए, वह आपके PC पर खराब है। आपके मॉड्स इसकी वजह नहीं हैं। \"प्रोफ़ाइल ठीक करें\" पर क्लिक करें। लॉन्चर गेम की फ़ाइलें जाँचता है और खराब फ़ाइलें फिर से डाउनलोड करता है। कोई मॉड हटाने की ज़रूरत नहीं है।" }
+    }
   }
 }
