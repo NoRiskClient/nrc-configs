@@ -910,5 +910,26 @@
       "ru": { "title": "Краш после телепортации: Lazy Chunk Load и Lithium", "workaround": "Lazy Chunk Load задерживает загрузку мира, а Lithium с этим не справляется. Игра вылетает при телепортации или входе в портал. Отключите Lazy Chunk Load, ваш мир останется прежним.", "actionLabels": ["Отключить Lazy Chunk Load"] },
       "hi": { "title": "टेलीपोर्ट के बाद क्रैश: Lazy Chunk Load और Lithium", "workaround": "Lazy Chunk Load दुनिया के लोड होने को रोकता है और Lithium इसे संभाल नहीं पाता। टेलीपोर्ट करने या पोर्टल इस्तेमाल करने पर गेम क्रैश हो जाता है। Lazy Chunk Load बंद करें, आपकी दुनिया वैसी ही रहेगी।", "actionLabels": ["Lazy Chunk Load बंद करें"] }
     }
+  },
+  "moreculling-too-old": {
+    "mc": ["26.4.1"],
+    "loader": ["fabric"],
+    "mod": "moreculling",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["'int net.minecraft.util.Mth.clamp(int, int, int)'", "ca.fxco.moreculling.config.cloth.DynamicIntSliderEntry.setValue"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "More Culling is too old for Minecraft 26.4", "workaround": "More Culling 1.9.2 is made for Minecraft 26.3 and crashes on 26.4.1. Replace it with version 1.10.0-beta.1, which is for 26.4." },
+      "de": { "title": "More Culling ist zu alt für Minecraft 26.4", "workaround": "More Culling 1.9.2 ist für Minecraft 26.3 gemacht und stürzt auf 26.4.1 ab. Ersetze es durch Version 1.10.0-beta.1, die für 26.4 ist." },
+      "pl": { "title": "More Culling jest za stary dla Minecraft 26.4", "workaround": "More Culling 1.9.2 jest zrobiony dla Minecraft 26.3 i wyłącza grę na 26.4.1. Zastąp go wersją 1.10.0-beta.1, która jest dla 26.4." },
+      "fr": { "title": "More Culling est trop ancien pour Minecraft 26.4", "workaround": "More Culling 1.9.2 est fait pour Minecraft 26.3 et plante sur la 26.4.1. Remplace-le par la version 1.10.0-beta.1, prévue pour la 26.4." },
+      "it": { "title": "More Culling è troppo vecchio per Minecraft 26.4", "workaround": "More Culling 1.9.2 è fatto per Minecraft 26.3 e si chiude sulla 26.4.1. Sostituiscilo con la versione 1.10.0-beta.1, che è per la 26.4." },
+      "tr": { "title": "More Culling, Minecraft 26.4 için çok eski", "workaround": "More Culling 1.9.2 Minecraft 26.3 için yapıldı ve 26.4.1'de oyunu çökertiyor. Onu 26.4 için olan 1.10.0-beta.1 sürümüyle değiştir." },
+      "pt": { "title": "More Culling é antigo demais para o Minecraft 26.4", "workaround": "O More Culling 1.9.2 foi feito para o Minecraft 26.3 e fecha o jogo na 26.4.1. Troque-o pela versão 1.10.0-beta.1, que é para a 26.4." },
+      "es": { "title": "More Culling es demasiado antiguo para Minecraft 26.4", "workaround": "More Culling 1.9.2 está hecho para Minecraft 26.3 y cierra el juego en la 26.4.1. Cámbialo por la versión 1.10.0-beta.1, que es para la 26.4." },
+      "ru": { "title": "More Culling слишком старый для Minecraft 26.4", "workaround": "More Culling 1.9.2 сделан для Minecraft 26.3 и вылетает на 26.4.1. Замените его версией 1.10.0-beta.1, она для 26.4." },
+      "hi": { "title": "More Culling Minecraft 26.4 के लिए बहुत पुराना है", "workaround": "More Culling 1.9.2 Minecraft 26.3 के लिए बना है और 26.4.1 पर क्रैश होता है। इसकी जगह 1.10.0-beta.1 लगाएँ, जो 26.4 के लिए है।" }
+    }
   }
 }
