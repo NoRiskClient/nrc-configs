@@ -973,5 +973,26 @@
       "ru": { "title": "BoxLib слишком старый для Minecraft 26.4", "workaround": "BoxLib 23.0.0 сделан для Minecraft 26.3 и вылетает на 26.4, как только вы заходите в мир или на сервер. Обновите BoxLib.", "actionLabels": ["Обновить BoxLib"] },
       "hi": { "title": "BoxLib Minecraft 26.4 के लिए बहुत पुराना है", "workaround": "BoxLib 23.0.0 Minecraft 26.3 के लिए बना है और 26.4 पर दुनिया या सर्वर में जाते ही क्रैश होता है। BoxLib को अपडेट करें।", "actionLabels": ["BoxLib अपडेट करें"] }
     }
+  },
+  "cataclysm-spellbooks-newer-cataclysm": {
+    "mc": ["1.20.1"],
+    "loader": ["forge"],
+    "mod": "cataclysm_spellbooks",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["NoClassDefFoundError: com/github/L_Ender/cataclysm/client/render/entity/Ancient_Remnant_Rework_Renderer", "(cataclysm_spellbooks) encountered an error during the common_setup event phase"],
+    "actions": ["disable_mod:cataclysm_spellbooks"],
+    "texts": {
+      "en": { "title": "Cataclysm: Spellbooks does not work with your L_Ender's Cataclysm", "workaround": "No version of Cataclysm: Spellbooks for 1.20.1 works with your newer L_Ender's Cataclysm right now, so trying other versions does not help. Switch it off. Or keep both and install L_Ender's Cataclysm 3.16, then make a copy of your worlds first.", "actionLabels": ["Disable Cataclysm: Spellbooks"] },
+      "de": { "title": "Cataclysm: Spellbooks passt nicht zu deinem L_Ender's Cataclysm", "workaround": "Keine Version von Cataclysm: Spellbooks für 1.20.1 passt gerade zu deinem neueren L_Ender's Cataclysm, andere Versionen zu testen hilft also nicht. Schalte es ab. Oder behalte beide und installiere L_Ender's Cataclysm 3.16, mach dann vorher eine Kopie deiner Welten.", "actionLabels": ["Cataclysm: Spellbooks deaktivieren"] },
+      "pl": { "title": "Cataclysm: Spellbooks nie działa z twoim L_Ender's Cataclysm", "workaround": "Żadna wersja Cataclysm: Spellbooks dla 1.20.1 nie działa teraz z twoim nowszym L_Ender's Cataclysm, więc próbowanie innych wersji nie pomoże. Wyłącz go. Albo zostaw oba i zainstaluj L_Ender's Cataclysm 3.16, ale najpierw zrób kopię swoich światów.", "actionLabels": ["Wyłącz Cataclysm: Spellbooks"] },
+      "fr": { "title": "Cataclysm: Spellbooks ne fonctionne pas avec ton L_Ender's Cataclysm", "workaround": "Aucune version de Cataclysm: Spellbooks pour la 1.20.1 ne fonctionne en ce moment avec ton L_Ender's Cataclysm plus récent, essayer d'autres versions n'aide donc pas. Désactive-le. Ou garde les deux et installe L_Ender's Cataclysm 3.16, mais fais d'abord une copie de tes mondes.", "actionLabels": ["Désactiver Cataclysm: Spellbooks"] },
+      "it": { "title": "Cataclysm: Spellbooks non funziona con il tuo L_Ender's Cataclysm", "workaround": "Al momento nessuna versione di Cataclysm: Spellbooks per la 1.20.1 funziona con il tuo L_Ender's Cataclysm più recente, quindi provare altre versioni non aiuta. Disattivalo. Oppure tieni entrambi e installa L_Ender's Cataclysm 3.16, ma prima fai una copia dei tuoi mondi.", "actionLabels": ["Disattiva Cataclysm: Spellbooks"] },
+      "tr": { "title": "Cataclysm: Spellbooks, L_Ender's Cataclysm sürümünle çalışmıyor", "workaround": "Şu anda 1.20.1 için hiçbir Cataclysm: Spellbooks sürümü daha yeni olan L_Ender's Cataclysm ile çalışmıyor, bu yüzden başka sürümler denemek işe yaramaz. Onu kapat. Ya da ikisini de tut ve L_Ender's Cataclysm 3.16 kur, ama önce dünyalarının kopyasını al.", "actionLabels": ["Cataclysm: Spellbooks'u kapat"] },
+      "pt": { "title": "O Cataclysm: Spellbooks não funciona com o seu L_Ender's Cataclysm", "workaround": "No momento nenhuma versão do Cataclysm: Spellbooks para a 1.20.1 funciona com o seu L_Ender's Cataclysm mais novo, então testar outras versões não ajuda. Desative-o. Ou fique com os dois e instale o L_Ender's Cataclysm 3.16, mas antes faça uma cópia dos seus mundos.", "actionLabels": ["Desativar Cataclysm: Spellbooks"] },
+      "es": { "title": "Cataclysm: Spellbooks no funciona con tu L_Ender's Cataclysm", "workaround": "Ahora mismo ninguna versión de Cataclysm: Spellbooks para la 1.20.1 funciona con tu L_Ender's Cataclysm más nuevo, así que probar otras versiones no ayuda. Desactívalo. O quédate con los dos e instala L_Ender's Cataclysm 3.16, pero antes haz una copia de tus mundos.", "actionLabels": ["Desactivar Cataclysm: Spellbooks"] },
+      "ru": { "title": "Cataclysm: Spellbooks не работает с вашим L_Ender's Cataclysm", "workaround": "Сейчас ни одна версия Cataclysm: Spellbooks для 1.20.1 не работает с вашим более новым L_Ender's Cataclysm, поэтому пробовать другие версии бесполезно. Отключите его. Или оставьте оба и установите L_Ender's Cataclysm 3.16, но сначала сделайте копию своих миров.", "actionLabels": ["Отключить Cataclysm: Spellbooks"] },
+      "hi": { "title": "Cataclysm: Spellbooks आपके L_Ender's Cataclysm के साथ काम नहीं करता", "workaround": "अभी 1.20.1 के लिए Cataclysm: Spellbooks का कोई भी संस्करण आपके नए L_Ender's Cataclysm के साथ काम नहीं करता, इसलिए दूसरे संस्करण आज़माने से मदद नहीं मिलेगी। इसे बंद करें। या दोनों रखें और L_Ender's Cataclysm 3.16 लगाएँ, पर पहले अपनी दुनियाओं की कॉपी बना लें।", "actionLabels": ["Cataclysm: Spellbooks बंद करें"] }
+    }
   }
 }
