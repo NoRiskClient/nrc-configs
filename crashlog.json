@@ -1015,5 +1015,88 @@
       "ru": { "title": "Timeless and Classics Zero вылетает на сервере без этого мода", "message": "На сервере, на который вы зашли, мод Timeless and Classics Zero в тот момент не работал, и тогда он роняет вашу игру. Чаще всего это бывает, пока сервер ещё запускается. Подождите, пока он полностью запустится, и зайдите снова. Если сервер вообще не использует этот мод, отключите его перед входом." },
       "hi": { "title": "Timeless and Classics Zero बिना इस मॉड वाले सर्वर पर क्रैश होता है", "message": "आप जिस सर्वर में गए, उस पर उस समय Timeless and Classics Zero मॉड नहीं चल रहा था, और तब यह मॉड आपका गेम क्रैश कर देता है। ऐसा ज़्यादातर तब होता है जब सर्वर अभी शुरू हो रहा होता है। उसके पूरी तरह शुरू होने तक रुकें और फिर से जुड़ें। अगर सर्वर यह मॉड इस्तेमाल ही नहीं करता, तो जुड़ने से पहले इसे बंद करें।" }
     }
+  },
+  "forge-damaged-game-library": {
+    "mc": ["1.20.1"],
+    "loader": ["forge"],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["UnionFileSystem$NoSuchFileException: /META-INF/versions", "bootstraplauncher@1.1.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:84)"],
+    "actions": ["repair_profile:Minecraft"],
+    "texts": {
+      "en": { "title": "A game file is damaged", "workaround": "A file that Forge needs to start is damaged on your PC. Your mods are not the cause. Click \"Repair profile\". The launcher checks the game files and downloads damaged ones again. You do not have to remove any mods." },
+      "de": { "title": "Eine Spieldatei ist beschädigt", "workaround": "Eine Datei, die Forge zum Starten braucht, ist auf deinem PC beschädigt. Deine Mods sind nicht schuld. Klicke auf „Profil reparieren“. Der Launcher prüft die Spieldateien und lädt beschädigte neu herunter. Du musst keine Mods entfernen." },
+      "pl": { "title": "Plik gry jest uszkodzony", "workaround": "Plik, którego Forge potrzebuje do uruchomienia, jest uszkodzony na twoim komputerze. To nie wina twoich modów. Kliknij „Napraw profil”. Launcher sprawdzi pliki gry i pobierze uszkodzone ponownie. Nie musisz usuwać żadnych modów." },
+      "fr": { "title": "Un fichier du jeu est endommagé", "workaround": "Un fichier dont Forge a besoin pour démarrer est endommagé sur ton PC. Tes mods n'y sont pour rien. Clique sur « Réparer le profil ». Le launcher vérifie les fichiers du jeu et retélécharge ceux qui sont endommagés. Tu n'as aucun mod à retirer." },
+      "it": { "title": "Un file del gioco è danneggiato", "workaround": "Un file che serve a Forge per avviarsi è danneggiato sul tuo PC. Le tue mod non c'entrano. Clicca su \"Ripara profilo\". Il launcher controlla i file del gioco e scarica di nuovo quelli danneggiati. Non devi rimuovere nessuna mod." },
+      "tr": { "title": "Bir oyun dosyası bozuk", "workaround": "Forge'un başlamak için ihtiyaç duyduğu bir dosya bilgisayarında bozulmuş. Sorun modlarında değil. \"Profili onar\" düğmesine tıkla. Launcher oyun dosyalarını denetler ve bozuk olanları yeniden indirir. Hiçbir modu kaldırman gerekmez." },
+      "pt": { "title": "Um arquivo do jogo está danificado", "workaround": "Um arquivo de que o Forge precisa para iniciar está danificado no seu PC. Seus mods não são a causa. Clique em \"Reparar perfil\". O launcher verifica os arquivos do jogo e baixa de novo os danificados. Você não precisa remover nenhum mod." },
+      "es": { "title": "Un archivo del juego está dañado", "workaround": "Un archivo que Forge necesita para iniciarse está dañado en tu PC. Tus mods no son la causa. Haz clic en \"Reparar perfil\". El launcher revisa los archivos del juego y vuelve a descargar los dañados. No tienes que quitar ningún mod." },
+      "ru": { "title": "Файл игры повреждён", "workaround": "Файл, который нужен Forge для запуска, повреждён на твоём ПК. Твои моды ни при чём. Нажми «Восстановить профиль». Лаунчер проверит файлы игры и заново скачает повреждённые. Удалять моды не нужно." },
+      "hi": { "title": "गेम की एक फ़ाइल खराब है", "workaround": "Forge को शुरू होने के लिए जो फ़ाइल चाहिए, वह आपके PC पर खराब है। आपके मॉड्स इसकी वजह नहीं हैं। \"प्रोफ़ाइल ठीक करें\" पर क्लिक करें। लॉन्चर गेम की फ़ाइलें जाँचता है और खराब फ़ाइलें फिर से डाउनलोड करता है। कोई मॉड हटाने की ज़रूरत नहीं है।" }
+    }
+  },
+  "distant-horizons-older-api-file": {
+    "mc": ["26.3"],
+    "loader": ["fabric"],
+    "mod": "dh-api",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["AbstractDhApiRenderDefinition.getModelTableWrapper()'", "- dh-api 1.0"],
+    "actions": ["disable_mod:Distant Horizons API"],
+    "texts": {
+      "en": { "title": "Two versions of the Distant Horizons API", "workaround": "Distant Horizons already brings its own API. The extra file \"Distant Horizons API\" in your profile is older and takes its place, so the game crashes in a world. Switch off \"Distant Horizons API\". You can keep Distant Horizons.", "actionLabels": ["Disable Distant Horizons API"] },
+      "de": { "title": "Zwei Versionen der Distant Horizons API", "workaround": "Distant Horizons bringt seine API schon mit. Die zusätzliche Datei „Distant Horizons API“ in deinem Profil ist älter und verdrängt sie, deshalb stürzt das Spiel in einer Welt ab. Schalte „Distant Horizons API“ aus. Distant Horizons kannst du behalten.", "actionLabels": ["Distant Horizons API deaktivieren"] },
+      "pl": { "title": "Dwie wersje Distant Horizons API", "workaround": "Distant Horizons ma już własne API. Dodatkowy plik „Distant Horizons API” w twoim profilu jest starszy i je zastępuje, dlatego gra wyłącza się w świecie. Wyłącz „Distant Horizons API”. Distant Horizons możesz zostawić.", "actionLabels": ["Wyłącz Distant Horizons API"] },
+      "fr": { "title": "Deux versions de Distant Horizons API", "workaround": "Distant Horizons contient déjà sa propre API. Le fichier supplémentaire « Distant Horizons API » de ton profil est plus ancien et prend sa place, donc le jeu plante dans un monde. Désactive « Distant Horizons API ». Tu peux garder Distant Horizons.", "actionLabels": ["Désactiver Distant Horizons API"] },
+      "it": { "title": "Due versioni di Distant Horizons API", "workaround": "Distant Horizons contiene già la propria API. Il file aggiuntivo \"Distant Horizons API\" nel tuo profilo è più vecchio e prende il suo posto, quindi il gioco va in crash in un mondo. Disattiva \"Distant Horizons API\". Puoi tenere Distant Horizons.", "actionLabels": ["Disattiva Distant Horizons API"] },
+      "tr": { "title": "Distant Horizons API'nin iki sürümü", "workaround": "Distant Horizons kendi API'sini zaten içerir. Profilindeki ek \"Distant Horizons API\" dosyası daha eski ve onun yerine geçiyor, bu yüzden oyun bir dünyada çöküyor. \"Distant Horizons API\" modunu kapat. Distant Horizons kalabilir.", "actionLabels": ["Distant Horizons API'yi kapat"] },
+      "pt": { "title": "Duas versões da Distant Horizons API", "workaround": "O Distant Horizons já traz a própria API. O arquivo extra \"Distant Horizons API\" no seu perfil é mais antigo e toma o lugar dela, por isso o jogo trava em um mundo. Desative \"Distant Horizons API\". Você pode manter o Distant Horizons.", "actionLabels": ["Desativar Distant Horizons API"] },
+      "es": { "title": "Dos versiones de Distant Horizons API", "workaround": "Distant Horizons ya incluye su propia API. El archivo adicional \"Distant Horizons API\" de tu perfil es más antiguo y ocupa su lugar, por eso el juego se cierra en un mundo. Desactiva \"Distant Horizons API\". Puedes conservar Distant Horizons.", "actionLabels": ["Desactivar Distant Horizons API"] },
+      "ru": { "title": "Две версии Distant Horizons API", "workaround": "В Distant Horizons уже есть свой API. Отдельный файл «Distant Horizons API» в твоём профиле старее и подменяет его, поэтому игра вылетает в мире. Отключи «Distant Horizons API». Distant Horizons можно оставить.", "actionLabels": ["Отключить Distant Horizons API"] },
+      "hi": { "title": "Distant Horizons API के दो वर्शन", "workaround": "Distant Horizons में उसका अपना API पहले से है। आपकी प्रोफ़ाइल की अलग फ़ाइल \"Distant Horizons API\" पुरानी है और उसकी जगह ले लेती है, इसलिए दुनिया में गेम क्रैश होता है। \"Distant Horizons API\" बंद करें। Distant Horizons रख सकते हैं।", "actionLabels": ["Distant Horizons API बंद करें"] }
+    }
+  },
+  "cursors-extended-empty-settings": {
+    "mc": ["26.1.2"],
+    "loader": ["fabric"],
+    "mod": "cursors_extended",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["CursorsExtended.CONFIG\" is null", "cursors_extended.config.Config.getOrCreateSettings("],
+    "actions": ["disable_mod:Cursors Extended"],
+    "texts": {
+      "en": { "title": "Cursors Extended cannot read its settings", "workaround": "The settings file of Cursors Extended is empty, so the game crashes on every start. Open the profile folder, go to \"config\" and delete the file \"cursors_extended.json\". The mod makes a new one on the next start. Or switch off Cursors Extended.", "actionLabels": ["Disable Cursors Extended"] },
+      "de": { "title": "Cursors Extended kann seine Einstellungen nicht lesen", "workaround": "Die Einstellungsdatei von Cursors Extended ist leer, deshalb stürzt das Spiel bei jedem Start ab. Öffne den Profilordner, geh in „config“ und lösche die Datei „cursors_extended.json“. Die Mod macht beim nächsten Start eine neue. Oder schalte Cursors Extended aus.", "actionLabels": ["Cursors Extended deaktivieren"] },
+      "pl": { "title": "Cursors Extended nie może odczytać swoich ustawień", "workaround": "Plik ustawień Cursors Extended jest pusty, dlatego gra wyłącza się przy każdym starcie. Otwórz folder profilu, wejdź do „config” i usuń plik „cursors_extended.json”. Mod zrobi nowy przy następnym starcie. Możesz też wyłączyć Cursors Extended.", "actionLabels": ["Wyłącz Cursors Extended"] },
+      "fr": { "title": "Cursors Extended ne peut pas lire ses réglages", "workaround": "Le fichier de réglages de Cursors Extended est vide, donc le jeu plante à chaque lancement. Ouvre le dossier du profil, va dans « config » et supprime le fichier « cursors_extended.json ». Le mod en crée un nouveau au prochain lancement. Ou désactive Cursors Extended.", "actionLabels": ["Désactiver Cursors Extended"] },
+      "it": { "title": "Cursors Extended non riesce a leggere le sue impostazioni", "workaround": "Il file delle impostazioni di Cursors Extended è vuoto, quindi il gioco va in crash a ogni avvio. Apri la cartella del profilo, vai in \"config\" ed elimina il file \"cursors_extended.json\". La mod ne crea uno nuovo al prossimo avvio. Oppure disattiva Cursors Extended.", "actionLabels": ["Disattiva Cursors Extended"] },
+      "tr": { "title": "Cursors Extended ayarlarını okuyamıyor", "workaround": "Cursors Extended ayar dosyası boş, bu yüzden oyun her açılışta çöküyor. Profil klasörünü aç, \"config\" klasörüne gir ve \"cursors_extended.json\" dosyasını sil. Mod bir sonraki açılışta yenisini yapar. Ya da Cursors Extended modunu kapat.", "actionLabels": ["Cursors Extended modunu kapat"] },
+      "pt": { "title": "Cursors Extended não consegue ler suas configurações", "workaround": "O arquivo de configurações do Cursors Extended está vazio, por isso o jogo trava em todo início. Abra a pasta do perfil, entre em \"config\" e apague o arquivo \"cursors_extended.json\". O mod cria um novo no próximo início. Ou desative o Cursors Extended.", "actionLabels": ["Desativar Cursors Extended"] },
+      "es": { "title": "Cursors Extended no puede leer sus ajustes", "workaround": "El archivo de ajustes de Cursors Extended está vacío, por eso el juego se cierra en cada inicio. Abre la carpeta del perfil, entra en \"config\" y borra el archivo \"cursors_extended.json\". El mod crea uno nuevo en el próximo inicio. O desactiva Cursors Extended.", "actionLabels": ["Desactivar Cursors Extended"] },
+      "ru": { "title": "Cursors Extended не может прочитать свои настройки", "workaround": "Файл настроек Cursors Extended пуст, поэтому игра вылетает при каждом запуске. Открой папку профиля, зайди в «config» и удали файл «cursors_extended.json». Мод создаст новый при следующем запуске. Или отключи Cursors Extended.", "actionLabels": ["Отключить Cursors Extended"] },
+      "hi": { "title": "Cursors Extended अपनी सेटिंग नहीं पढ़ पा रहा", "workaround": "Cursors Extended की सेटिंग फ़ाइल खाली है, इसलिए गेम हर बार शुरू होते ही क्रैश होता है। प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"cursors_extended.json\" फ़ाइल हटाएँ। मॉड अगली बार शुरू होने पर नई बना देगा। या Cursors Extended बंद करें।", "actionLabels": ["Cursors Extended बंद करें"] }
+    }
+  },
+  "decocraft-boat-with-vulkan": {
+    "mc": ["26.4.1"],
+    "loader": ["fabric"],
+    "mod": "decocraft",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Missing uniform binding(9) should be a COMBINED_IMAGE_SAMPLER", "- decocraft 4.0.6"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Decocraft crashes with Vulkan when a boat is in view", "workaround": "Before you open the world, go to Options → Video Settings → Graphics API in the main menu, choose \"Prefer OpenGL\" and restart the game. Do not switch off Decocraft, its blocks would disappear from your world.", "message": "Decocraft 4.0.6 has a bug with the Vulkan graphics: the game crashes as soon as a boat is in view." },
+      "de": { "title": "Decocraft stürzt mit Vulkan ab, wenn ein Boot zu sehen ist", "workaround": "Geh im Hauptmenü, bevor du die Welt öffnest, auf Optionen → Grafikeinstellungen → Grafikschnittstelle, wähle „OpenGL bevorzugen“ und starte das Spiel neu. Schalte Decocraft nicht aus, sonst verschwinden seine Blöcke aus deiner Welt.", "message": "Decocraft 4.0.6 hat einen Fehler mit der Vulkan-Grafik: Das Spiel stürzt ab, sobald ein Boot zu sehen ist." },
+      "pl": { "title": "Decocraft wyłącza grę z Vulkanem, gdy widać łódkę", "workaround": "Zanim otworzysz świat, wejdź w menu głównym w Opcje → Ustawienia graficzne → API graficzne, wybierz „Preferuj OpenGL” i uruchom grę ponownie. Nie wyłączaj Decocraft, bo jego bloki znikną z twojego świata.", "message": "Decocraft 4.0.6 ma błąd z grafiką Vulkan: gra wyłącza się, gdy tylko widać łódkę." },
+      "fr": { "title": "Decocraft plante avec Vulkan quand un bateau est visible", "workaround": "Avant d'ouvrir le monde, va dans Options → Graphismes → API graphique depuis le menu principal, choisis « OpenGL » et relance le jeu. Ne désactive pas Decocraft, ses blocs disparaîtraient de ton monde.", "message": "Decocraft 4.0.6 a un bug avec les graphismes Vulkan : le jeu plante dès qu'un bateau est visible." },
+      "it": { "title": "Decocraft va in crash con Vulkan quando si vede una barca", "workaround": "Prima di aprire il mondo, dal menu principale vai in Opzioni → Grafica → Libreria, scegli \"OpenGL\" e riavvia il gioco. Non disattivare Decocraft, i suoi blocchi sparirebbero dal tuo mondo.", "message": "Decocraft 4.0.6 ha un bug con la grafica Vulkan: il gioco va in crash appena si vede una barca." },
+      "tr": { "title": "Decocraft, Vulkan ile bir tekne görününce çöküyor", "workaround": "Dünyayı açmadan önce ana menüde Seçenekler → Görüntü Ayarları → Grafik API bölümüne gir, \"OpenGL Tercih Et\" seçeneğini seç ve oyunu yeniden başlat. Decocraft modunu kapatma, yoksa blokları dünyandan kaybolur.", "message": "Decocraft 4.0.6 sürümünde Vulkan grafikleriyle ilgili bir hata var: bir tekne göründüğü anda oyun çöküyor." },
+      "pt": { "title": "Decocraft trava com Vulkan quando há um barco à vista", "workaround": "Antes de abrir o mundo, vá em Opções → Gráficos → API gráfica no menu principal, escolha \"Preferir OpenGL\" e reinicie o jogo. Não desative o Decocraft, os blocos dele sumiriam do seu mundo.", "message": "O Decocraft 4.0.6 tem um erro com os gráficos Vulkan: o jogo trava assim que um barco aparece." },
+      "es": { "title": "Decocraft se cierra con Vulkan cuando se ve un bote", "workaround": "Antes de abrir el mundo, ve en el menú principal a Opciones → Gráficos → API de gráficos, elige \"OpenGL\" y reinicia el juego. No desactives Decocraft, sus bloques desaparecerían de tu mundo.", "message": "Decocraft 4.0.6 tiene un error con los gráficos Vulkan: el juego se cierra en cuanto se ve un bote." },
+      "ru": { "title": "Decocraft вылетает с Vulkan, когда видна лодка", "workaround": "Прежде чем открыть мир, зайди в главном меню в Настройки → Настройки графики → Графический API, выбери «OpenGL» и перезапусти игру. Не отключай Decocraft, иначе его блоки исчезнут из твоего мира.", "message": "В Decocraft 4.0.6 есть ошибка с графикой Vulkan: игра вылетает, как только видна лодка." },
+      "hi": { "title": "नाव दिखते ही Decocraft Vulkan के साथ क्रैश होता है", "workaround": "दुनिया खोलने से पहले मुख्य मेनू में विकल्प → वीडियो सेटिंग → Graphics API में जाएँ, \"Prefer OpenGL\" चुनें और गेम फिर से शुरू करें। Decocraft बंद न करें, वरना उसके ब्लॉक आपकी दुनिया से गायब हो जाएँगे।", "message": "Decocraft 4.0.6 में Vulkan ग्राफ़िक्स के साथ एक गड़बड़ी है: नाव दिखते ही गेम क्रैश हो जाता है।" }
+    }
   }
 }
