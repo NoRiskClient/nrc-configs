@@ -806,5 +806,26 @@
       "ru": { "title": "Игра не запускается — Java лаунчера повреждена", "summary": "Удалите папку Java лаунчера, чтобы он скачал Java заново.", "workaround": "Настройки лаунчера → Open Directory → откройте папку meta → удалите папку java. Перезапустите лаунчер и игру. Если антивирус удалил файлы, добавьте папку лаунчера в исключения.", "message": "В Java, которой лаунчер запускает Minecraft, не хватает файла. Повторная загрузка Java это исправит." },
       "hi": { "title": "गेम शुरू नहीं होता — लॉन्चर का Java खराब है", "summary": "लॉन्चर का Java फ़ोल्डर हटाएँ ताकि वह Java फिर से डाउनलोड करे।", "workaround": "लॉन्चर सेटिंग्स → Open Directory → meta फ़ोल्डर खोलें → java फ़ोल्डर हटाएँ। लॉन्चर और गेम फिर से शुरू करें। अगर किसी एंटीवायरस ने फ़ाइलें हटाईं, तो वहाँ लॉन्चर फ़ोल्डर को अनुमति दें।", "message": "लॉन्चर जिस Java से Minecraft चलाता है, उसमें एक फ़ाइल गायब है। Java फिर से डाउनलोड करने से यह ठीक हो जाता है।" }
     }
+  },
+  "spotify-overlay-old-kotlin": {
+    "mc": ["1.21.11"],
+    "loader": ["fabric"],
+    "mod": "spotify-overlay",
+    "status": "investigating",
+    "severity": "crash",
+    "signatures": ["CallableReference.getBoundContextArguments()", "- spotify-overlay 1.0.17-SNAPSHOT"],
+    "actions": ["disable_mod:spotify-overlay"],
+    "texts": {
+      "en": { "title": "Crash on startup: Spotify Overlay and Kotlin", "workaround": "Spotify Overlay brings an old copy of Kotlin along, and NoRisk Client does not start with it. Our fix comes with an update. Until then, disable Spotify Overlay.", "actionLabels": ["Disable Spotify Overlay"] },
+      "de": { "title": "Absturz beim Start: Spotify Overlay und Kotlin", "workaround": "Spotify Overlay bringt eine alte Kopie von Kotlin mit, damit startet der NoRisk Client nicht. Unser Fix kommt mit einem Update. Deaktiviere Spotify Overlay bis dahin.", "actionLabels": ["Spotify Overlay deaktivieren"] },
+      "pl": { "title": "Crash przy starcie: Spotify Overlay i Kotlin", "workaround": "Spotify Overlay zawiera starą kopię Kotlina, z którą NoRisk Client się nie uruchamia. Nasza poprawka pojawi się w aktualizacji. Do tego czasu wyłącz Spotify Overlay.", "actionLabels": ["Wyłącz Spotify Overlay"] },
+      "fr": { "title": "Crash au démarrage : Spotify Overlay et Kotlin", "workaround": "Spotify Overlay contient une ancienne copie de Kotlin, avec laquelle NoRisk Client ne démarre pas. Notre correctif arrive avec une mise à jour. En attendant, désactive Spotify Overlay.", "actionLabels": ["Désactiver Spotify Overlay"] },
+      "it": { "title": "Crash all'avvio: Spotify Overlay e Kotlin", "workaround": "Spotify Overlay contiene una vecchia copia di Kotlin, con cui NoRisk Client non si avvia. Il nostro fix arriva con un aggiornamento. Fino ad allora disattiva Spotify Overlay.", "actionLabels": ["Disattiva Spotify Overlay"] },
+      "tr": { "title": "Başlangıçta çökme: Spotify Overlay ve Kotlin", "workaround": "Spotify Overlay eski bir Kotlin kopyası içeriyor ve NoRisk Client onunla başlamıyor. Düzeltmemiz bir güncellemeyle geliyor. O zamana kadar Spotify Overlay'i devre dışı bırak.", "actionLabels": ["Spotify Overlay'i devre dışı bırak"] },
+      "pt": { "title": "Crash ao iniciar: Spotify Overlay e Kotlin", "workaround": "O Spotify Overlay traz uma cópia antiga do Kotlin, com a qual o NoRisk Client não inicia. Nossa correção chega com uma atualização. Até lá, desative o Spotify Overlay.", "actionLabels": ["Desativar Spotify Overlay"] },
+      "es": { "title": "Crash al iniciar: Spotify Overlay y Kotlin", "workaround": "Spotify Overlay incluye una copia antigua de Kotlin con la que NoRisk Client no arranca. Nuestro arreglo llega con una actualización. Hasta entonces, desactiva Spotify Overlay.", "actionLabels": ["Desactivar Spotify Overlay"] },
+      "ru": { "title": "Краш при запуске: Spotify Overlay и Kotlin", "workaround": "Spotify Overlay содержит старую копию Kotlin, с которой NoRisk Client не запускается. Наше исправление выйдет с обновлением. До этого отключите Spotify Overlay.", "actionLabels": ["Отключить Spotify Overlay"] },
+      "hi": { "title": "शुरू होते ही क्रैश: Spotify Overlay और Kotlin", "workaround": "Spotify Overlay अपने साथ Kotlin की पुरानी कॉपी लाता है, जिसके साथ NoRisk Client शुरू नहीं होता। हमारा फ़िक्स एक अपडेट के साथ आएगा। तब तक Spotify Overlay बंद रखें।", "actionLabels": ["Spotify Overlay बंद करें"] }
+    }
   }
 }
