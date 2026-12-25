@@ -1077,5 +1077,26 @@
       "ru": { "title": "Cursors Extended не может прочитать свои настройки", "workaround": "Файл настроек Cursors Extended пуст, поэтому игра вылетает при каждом запуске. Открой папку профиля, зайди в «config» и удали файл «cursors_extended.json». Мод создаст новый при следующем запуске. Или отключи Cursors Extended.", "actionLabels": ["Отключить Cursors Extended"] },
       "hi": { "title": "Cursors Extended अपनी सेटिंग नहीं पढ़ पा रहा", "workaround": "Cursors Extended की सेटिंग फ़ाइल खाली है, इसलिए गेम हर बार शुरू होते ही क्रैश होता है। प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"cursors_extended.json\" फ़ाइल हटाएँ। मॉड अगली बार शुरू होने पर नई बना देगा। या Cursors Extended बंद करें।", "actionLabels": ["Cursors Extended बंद करें"] }
     }
+  },
+  "decocraft-boat-with-vulkan": {
+    "mc": ["26.4.1"],
+    "loader": ["fabric"],
+    "mod": "decocraft",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Missing uniform binding(9) should be a COMBINED_IMAGE_SAMPLER", "- decocraft 4.0.6"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Decocraft crashes with Vulkan when a boat is in view", "workaround": "Before you open the world, go to Options → Video Settings → Graphics API in the main menu, choose \"Prefer OpenGL\" and restart the game. Do not switch off Decocraft, its blocks would disappear from your world.", "message": "Decocraft 4.0.6 has a bug with the Vulkan graphics: the game crashes as soon as a boat is in view." },
+      "de": { "title": "Decocraft stürzt mit Vulkan ab, wenn ein Boot zu sehen ist", "workaround": "Geh im Hauptmenü, bevor du die Welt öffnest, auf Optionen → Grafikeinstellungen → Grafikschnittstelle, wähle „OpenGL bevorzugen“ und starte das Spiel neu. Schalte Decocraft nicht aus, sonst verschwinden seine Blöcke aus deiner Welt.", "message": "Decocraft 4.0.6 hat einen Fehler mit der Vulkan-Grafik: Das Spiel stürzt ab, sobald ein Boot zu sehen ist." },
+      "pl": { "title": "Decocraft wyłącza grę z Vulkanem, gdy widać łódkę", "workaround": "Zanim otworzysz świat, wejdź w menu głównym w Opcje → Ustawienia graficzne → API graficzne, wybierz „Preferuj OpenGL” i uruchom grę ponownie. Nie wyłączaj Decocraft, bo jego bloki znikną z twojego świata.", "message": "Decocraft 4.0.6 ma błąd z grafiką Vulkan: gra wyłącza się, gdy tylko widać łódkę." },
+      "fr": { "title": "Decocraft plante avec Vulkan quand un bateau est visible", "workaround": "Avant d'ouvrir le monde, va dans Options → Graphismes → API graphique depuis le menu principal, choisis « OpenGL » et relance le jeu. Ne désactive pas Decocraft, ses blocs disparaîtraient de ton monde.", "message": "Decocraft 4.0.6 a un bug avec les graphismes Vulkan : le jeu plante dès qu'un bateau est visible." },
+      "it": { "title": "Decocraft va in crash con Vulkan quando si vede una barca", "workaround": "Prima di aprire il mondo, dal menu principale vai in Opzioni → Grafica → Libreria, scegli \"OpenGL\" e riavvia il gioco. Non disattivare Decocraft, i suoi blocchi sparirebbero dal tuo mondo.", "message": "Decocraft 4.0.6 ha un bug con la grafica Vulkan: il gioco va in crash appena si vede una barca." },
+      "tr": { "title": "Decocraft, Vulkan ile bir tekne görününce çöküyor", "workaround": "Dünyayı açmadan önce ana menüde Seçenekler → Görüntü Ayarları → Grafik API bölümüne gir, \"OpenGL Tercih Et\" seçeneğini seç ve oyunu yeniden başlat. Decocraft modunu kapatma, yoksa blokları dünyandan kaybolur.", "message": "Decocraft 4.0.6 sürümünde Vulkan grafikleriyle ilgili bir hata var: bir tekne göründüğü anda oyun çöküyor." },
+      "pt": { "title": "Decocraft trava com Vulkan quando há um barco à vista", "workaround": "Antes de abrir o mundo, vá em Opções → Gráficos → API gráfica no menu principal, escolha \"Preferir OpenGL\" e reinicie o jogo. Não desative o Decocraft, os blocos dele sumiriam do seu mundo.", "message": "O Decocraft 4.0.6 tem um erro com os gráficos Vulkan: o jogo trava assim que um barco aparece." },
+      "es": { "title": "Decocraft se cierra con Vulkan cuando se ve un bote", "workaround": "Antes de abrir el mundo, ve en el menú principal a Opciones → Gráficos → API de gráficos, elige \"OpenGL\" y reinicia el juego. No desactives Decocraft, sus bloques desaparecerían de tu mundo.", "message": "Decocraft 4.0.6 tiene un error con los gráficos Vulkan: el juego se cierra en cuanto se ve un bote." },
+      "ru": { "title": "Decocraft вылетает с Vulkan, когда видна лодка", "workaround": "Прежде чем открыть мир, зайди в главном меню в Настройки → Настройки графики → Графический API, выбери «OpenGL» и перезапусти игру. Не отключай Decocraft, иначе его блоки исчезнут из твоего мира.", "message": "В Decocraft 4.0.6 есть ошибка с графикой Vulkan: игра вылетает, как только видна лодка." },
+      "hi": { "title": "नाव दिखते ही Decocraft Vulkan के साथ क्रैश होता है", "workaround": "दुनिया खोलने से पहले मुख्य मेनू में विकल्प → वीडियो सेटिंग → Graphics API में जाएँ, \"Prefer OpenGL\" चुनें और गेम फिर से शुरू करें। Decocraft बंद न करें, वरना उसके ब्लॉक आपकी दुनिया से गायब हो जाएँगे।", "message": "Decocraft 4.0.6 में Vulkan ग्राफ़िक्स के साथ एक गड़बड़ी है: नाव दिखते ही गेम क्रैश हो जाता है।" }
+    }
   }
 }
