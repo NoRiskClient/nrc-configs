@@ -994,5 +994,26 @@
       "ru": { "title": "Cataclysm: Spellbooks не работает с вашим L_Ender's Cataclysm", "workaround": "Сейчас ни одна версия Cataclysm: Spellbooks для 1.20.1 не работает с вашим более новым L_Ender's Cataclysm, поэтому пробовать другие версии бесполезно. Отключите его. Или оставьте оба и установите L_Ender's Cataclysm 3.16, но сначала сделайте копию своих миров.", "actionLabels": ["Отключить Cataclysm: Spellbooks"] },
       "hi": { "title": "Cataclysm: Spellbooks आपके L_Ender's Cataclysm के साथ काम नहीं करता", "workaround": "अभी 1.20.1 के लिए Cataclysm: Spellbooks का कोई भी संस्करण आपके नए L_Ender's Cataclysm के साथ काम नहीं करता, इसलिए दूसरे संस्करण आज़माने से मदद नहीं मिलेगी। इसे बंद करें। या दोनों रखें और L_Ender's Cataclysm 3.16 लगाएँ, पर पहले अपनी दुनियाओं की कॉपी बना लें।", "actionLabels": ["Cataclysm: Spellbooks बंद करें"] }
     }
+  },
+  "tacz-server-without-mod": {
+    "mc": ["1.21.1"],
+    "loader": ["neoforge"],
+    "mod": "tacz",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Payload tacz:client_player_draw_gun may not be sent to the server!", "a connection that has not performed channel negotiation"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Timeless and Classics Zero crashes on a server without the mod", "message": "The server you joined was not running the mod Timeless and Classics Zero at that moment, and then the mod crashes your game. This mostly happens while the server is still starting. Wait until it has fully started and join again. If the server does not use this mod at all, switch it off before you join." },
+      "de": { "title": "Timeless and Classics Zero stürzt auf Servern ohne den Mod ab", "message": "Auf dem Server, den du betreten hast, lief der Mod Timeless and Classics Zero gerade nicht, dann bringt er dein Spiel zum Absturz. Das passiert meistens, während der Server noch startet. Warte, bis er ganz gestartet ist, und verbinde dich noch einmal. Nutzt der Server den Mod gar nicht, schalte ihn vor dem Verbinden ab." },
+      "pl": { "title": "Timeless and Classics Zero wyłącza grę na serwerze bez tego moda", "message": "Na serwerze, do którego dołączyłeś, mod Timeless and Classics Zero akurat nie działał, a wtedy wyłącza on twoją grę. Najczęściej dzieje się to, gdy serwer jeszcze się uruchamia. Poczekaj, aż całkiem się uruchomi, i dołącz ponownie. Jeśli serwer w ogóle nie używa tego moda, wyłącz go przed dołączeniem." },
+      "fr": { "title": "Timeless and Classics Zero plante sur un serveur sans le mod", "message": "Le serveur que tu as rejoint n'utilisait pas le mod Timeless and Classics Zero à ce moment-là, et le mod fait alors planter ton jeu. Cela arrive surtout pendant que le serveur démarre encore. Attends qu'il ait complètement démarré et rejoins-le à nouveau. Si le serveur n'utilise pas du tout ce mod, désactive-le avant de le rejoindre." },
+      "it": { "title": "Timeless and Classics Zero si chiude su un server senza la mod", "message": "Il server in cui sei entrato in quel momento non usava la mod Timeless and Classics Zero, e allora la mod fa chiudere il gioco. Succede soprattutto mentre il server si sta ancora avviando. Aspetta che sia avviato del tutto ed entra di nuovo. Se il server non usa affatto questa mod, disattivala prima di entrare." },
+      "tr": { "title": "Timeless and Classics Zero, modun olmadığı sunucuda çöküyor", "message": "Girdiğin sunucuda o anda Timeless and Classics Zero modu çalışmıyordu, bu durumda mod oyununu çökertiyor. Bu çoğunlukla sunucu hâlâ başlarken olur. Tamamen açılmasını bekle ve yeniden gir. Sunucu bu modu hiç kullanmıyorsa girmeden önce modu kapat." },
+      "pt": { "title": "O Timeless and Classics Zero fecha o jogo em servidores sem o mod", "message": "O servidor em que você entrou não estava usando o mod Timeless and Classics Zero naquele momento, e aí o mod fecha o seu jogo. Isso acontece principalmente enquanto o servidor ainda está iniciando. Espere ele iniciar por completo e entre de novo. Se o servidor não usa esse mod, desative-o antes de entrar." },
+      "es": { "title": "Timeless and Classics Zero cierra el juego en servidores sin el mod", "message": "El servidor al que entraste no usaba el mod Timeless and Classics Zero en ese momento, y entonces el mod cierra tu juego. Suele pasar mientras el servidor todavía está arrancando. Espera a que arranque del todo y vuelve a entrar. Si el servidor no usa este mod, desactívalo antes de entrar." },
+      "ru": { "title": "Timeless and Classics Zero вылетает на сервере без этого мода", "message": "На сервере, на который вы зашли, мод Timeless and Classics Zero в тот момент не работал, и тогда он роняет вашу игру. Чаще всего это бывает, пока сервер ещё запускается. Подождите, пока он полностью запустится, и зайдите снова. Если сервер вообще не использует этот мод, отключите его перед входом." },
+      "hi": { "title": "Timeless and Classics Zero बिना इस मॉड वाले सर्वर पर क्रैश होता है", "message": "आप जिस सर्वर में गए, उस पर उस समय Timeless and Classics Zero मॉड नहीं चल रहा था, और तब यह मॉड आपका गेम क्रैश कर देता है। ऐसा ज़्यादातर तब होता है जब सर्वर अभी शुरू हो रहा होता है। उसके पूरी तरह शुरू होने तक रुकें और फिर से जुड़ें। अगर सर्वर यह मॉड इस्तेमाल ही नहीं करता, तो जुड़ने से पहले इसे बंद करें।" }
+    }
   }
 }
