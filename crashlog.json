@@ -869,5 +869,25 @@
       "ru": { "title": "Краш при входе в мир: Vitrail и Sodium", "workaround": "Vitrail 0.13.0 не работает с этой версией Sodium, поэтому игра вылетает сразу при входе в мир. Отключите Vitrail, пока для него не выйдет обновление.", "actionLabels": ["Отключить Vitrail"] },
       "hi": { "title": "दुनिया में जाते ही क्रैश: Vitrail और Sodium", "workaround": "Vitrail 0.13.0 Sodium के इस संस्करण के साथ काम नहीं करता, इसलिए दुनिया में जाते ही गेम क्रैश हो जाता है। अपडेट आने तक Vitrail बंद रखें।", "actionLabels": ["Vitrail बंद करें"] }
     }
+  },
+  "fabric-attack-block-null": {
+    "mc": ["1.21.11"],
+    "loader": ["fabric"],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["because \"result\" is null", "fabric_fireAttackBlockCallback"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "A mod crashes the game when you hit a block", "message": "One of your mods crashes the game when you hit a block. The log does not say which one. Switch off the mods you added last, one after the other, and hit a block after each start. Once it no longer crashes, you have found the mod." },
+      "de": { "title": "Ein Mod lässt das Spiel abstürzen, wenn du einen Block schlägst", "message": "Einer deiner Mods lässt das Spiel abstürzen, wenn du einen Block schlägst. Welcher es ist, steht nicht im Log. Schalte die zuletzt hinzugefügten Mods nacheinander aus und schlage nach jedem Start einen Block. Stürzt es nicht mehr ab, hast du den Mod gefunden." },
+      "pl": { "title": "Mod wyłącza grę, gdy uderzasz w blok", "message": "Jeden z twoich modów wyłącza grę, gdy uderzasz w blok. Log nie mówi, który to jest. Wyłączaj po kolei ostatnio dodane mody i po każdym uruchomieniu uderz w blok. Gdy gra przestanie się wyłączać, znalazłeś tego moda." },
+      "fr": { "title": "Un mod fait planter le jeu quand tu frappes un bloc", "message": "Un de tes mods fait planter le jeu quand tu frappes un bloc. Le log ne dit pas lequel. Désactive un par un les mods ajoutés en dernier et frappe un bloc après chaque démarrage. Quand le jeu ne plante plus, tu as trouvé le mod." },
+      "it": { "title": "Un mod fa chiudere il gioco quando colpisci un blocco", "message": "Uno dei tuoi mod fa chiudere il gioco quando colpisci un blocco. Il log non dice quale. Disattiva uno alla volta i mod aggiunti per ultimi e colpisci un blocco dopo ogni avvio. Quando il gioco non si chiude più, hai trovato il mod." },
+      "tr": { "title": "Bir bloğa vurduğunda bir mod oyunu çökertiyor", "message": "Bir bloğa vurduğunda modlarından biri oyunu çökertiyor. Hangisi olduğu günlükte yazmıyor. Son eklediğin modları sırayla kapat ve her başlatmadan sonra bir bloğa vur. Oyun artık çökmüyorsa modu buldun demektir." },
+      "pt": { "title": "Um mod fecha o jogo quando você bate em um bloco", "message": "Um dos seus mods fecha o jogo quando você bate em um bloco. O log não diz qual. Desative um por um os mods adicionados por último e bata em um bloco depois de cada início. Quando o jogo não fechar mais, você encontrou o mod." },
+      "es": { "title": "Un mod cierra el juego cuando golpeas un bloque", "message": "Uno de tus mods cierra el juego cuando golpeas un bloque. El log no dice cuál. Desactiva uno por uno los últimos mods que añadiste y golpea un bloque después de cada inicio. Cuando el juego ya no se cierre, habrás encontrado el mod." },
+      "ru": { "title": "Мод вызывает краш, когда вы бьёте по блоку", "message": "Один из ваших модов вызывает краш, когда вы бьёте по блоку. Какой именно, в логе не указано. Отключайте по одному моды, добавленные последними, и после каждого запуска ударяйте по блоку. Когда краша больше не будет, мод найден." },
+      "hi": { "title": "ब्लॉक पर वार करने पर एक मॉड गेम क्रैश करता है", "message": "जब आप ब्लॉक पर वार करते हैं, तो आपका कोई एक मॉड गेम को क्रैश कर देता है। लॉग में नहीं लिखा कि कौन सा। आख़िर में जोड़े गए मॉड एक-एक करके बंद करें और हर बार गेम शुरू करने के बाद ब्लॉक पर वार करें। जब क्रैश बंद हो जाए, तो वही मॉड कारण है।" }
+    }
   }
 }
