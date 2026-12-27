@@ -2905,7 +2905,7 @@
   "nrc.multiinstance.packets": "Pacotes/s",
   "nrc.multiinstance.chunks": "Chunks",
   "nrc.multiinstance.world_load": "Mundo",
-  "nrc.multiinstance.preview_load": "Pré-visualização",
+  "nrc.multiinstance.preview_load": "Imagem",
   "nrc.multiinstance.worlds_load": "Mundos",
   "nrc.multiinstance.previews_load": "Pré-visualizações",
   "nrc.multiinstance.dialog_title": "Adicionar instância",

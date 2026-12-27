@@ -2052,7 +2052,7 @@
   "nrc.multiinstance.packets": "Pakker/s",
   "nrc.multiinstance.chunks": "Chunks",
   "nrc.multiinstance.world_load": "Verden",
-  "nrc.multiinstance.preview_load": "Forhåndsvisning",
+  "nrc.multiinstance.preview_load": "Bilde",
   "nrc.multiinstance.worlds_load": "Verdener",
   "nrc.multiinstance.previews_load": "Forhåndsvisninger",
   "nrc.multiinstance.dialog_title": "Legg til instans",
