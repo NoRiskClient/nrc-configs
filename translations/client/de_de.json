@@ -2528,6 +2528,7 @@
   "nrc.cosmetics.spray.error.server_cooldown": "Du sprühst zu schnell",
   "nrc.cosmetics.spray.error.refused": "Dieses Spray wurde abgelehnt",
   "nrc.ui.modules.value.sprayVisibility": "Spray-Sichtbarkeit",
+  "nrc.ui.modules.value.sprayEmote": "Spray-Emote",
   "nrc.ui.modules.value.customSky": "Custom Sky",
   "nrc.ui.modules.description.custom_sky": "Ersetzt den Himmel durch animierte eigene Himmel, Farben und Wetter.",
   "nrc.ui.modules.description.customSky": "Ersetzt den Himmel durch animierte eigene Himmel, Farben und Wetter.",

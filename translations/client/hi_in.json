@@ -2526,6 +2526,7 @@
   "nrc.cosmetics.spray.error.server_cooldown": "आप बहुत तेज़ी से स्प्रे कर रहे हैं",
   "nrc.cosmetics.spray.error.refused": "यह स्प्रे अस्वीकार कर दिया गया",
   "nrc.ui.modules.value.sprayVisibility": "स्प्रे दृश्यता",
+  "nrc.ui.modules.value.sprayEmote": "स्प्रे इमोट",
   "nrc.ui.modules.value.customSky": "कस्टम आकाश",
   "nrc.ui.modules.description.custom_sky": "आकाश को एनिमेटेड कस्टम आकाश, रंगों और मौसम से बदलता है।",
   "nrc.ui.modules.description.customSky": "आकाश को एनिमेटेड कस्टम आकाश, रंगों और मौसम से बदलता है।",
