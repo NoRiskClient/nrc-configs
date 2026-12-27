@@ -5757,6 +5757,42 @@
             "args": [
                 "-Dnrc.graphicsApi.default=auto"
             ]
+        },
+        {
+            "id": "vulkan-auto-26.1",
+            "when": {
+                "mc": "=26.1",
+                "loader": [
+                    "fabric"
+                ]
+            },
+            "args": [
+                "-Dnrc.graphicsApi.default=auto"
+            ]
+        },
+        {
+            "id": "vulkan-auto-26.1.1",
+            "when": {
+                "mc": "=26.1.1",
+                "loader": [
+                    "fabric"
+                ]
+            },
+            "args": [
+                "-Dnrc.graphicsApi.default=auto"
+            ]
+        },
+        {
+            "id": "vulkan-auto-26.1.2",
+            "when": {
+                "mc": "=26.1.2",
+                "loader": [
+                    "fabric"
+                ]
+            },
+            "args": [
+                "-Dnrc.graphicsApi.default=auto"
+            ]
         }
     ]
 }
