@@ -2526,6 +2526,7 @@
   "nrc.cosmetics.spray.error.disabled": "Spraye są wyłączone w twoich ustawieniach",
   "nrc.ui.modules.value.sprayVisibility": "Widoczność sprayów",
   "nrc.ui.modules.value.sprayEmote": "Emotka sprayu",
+  "nrc.ui.modules.value.spraySounds": "Dźwięki sprayów",
   "nrc.ui.modules.description.sprays": "Wybierz, czyje spraye widzisz, jaką emotkę wykonujesz podczas sprayowania i czy są dźwięki. Wyłączone: nie widzisz sprayów.",
   "nrc.ui.modules.value.customSky": "Własne niebo",
   "nrc.ui.modules.description.custom_sky": "Zastępuje niebo animowanymi własnymi niebami, kolorami i pogodą.",

@@ -2530,6 +2530,7 @@
   "nrc.cosmetics.spray.error.disabled": "Sprays sind in deinen Einstellungen ausgeschaltet",
   "nrc.ui.modules.value.sprayVisibility": "Spray-Sichtbarkeit",
   "nrc.ui.modules.value.sprayEmote": "Spray-Emote",
+  "nrc.ui.modules.value.spraySounds": "Spray-Sounds",
   "nrc.ui.modules.description.sprays": "Lege fest, wessen Sprays du siehst, welches Emote du beim Sprühen machst und ob es Sounds gibt. Aus: Du siehst keine Sprays.",
   "nrc.ui.modules.value.customSky": "Custom Sky",
   "nrc.ui.modules.description.custom_sky": "Ersetzt den Himmel durch animierte eigene Himmel, Farben und Wetter.",

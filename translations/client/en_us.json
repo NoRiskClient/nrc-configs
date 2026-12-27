@@ -2530,6 +2530,7 @@
   "nrc.cosmetics.spray.error.disabled": "Sprays are turned off in your settings",
   "nrc.ui.modules.value.sprayVisibility": "Spray Visibility",
   "nrc.ui.modules.value.sprayEmote": "Spray Emote",
+  "nrc.ui.modules.value.spraySounds": "Spray Sounds",
   "nrc.ui.modules.description.sprays": "Choose whose sprays you see, which emote you play while spraying and whether there are sounds. Off: you see no sprays.",
   "nrc.ui.modules.value.customSky": "Custom Sky",
   "nrc.ui.modules.description.custom_sky": "Replaces the sky with animated custom skies, colors and weather.",
