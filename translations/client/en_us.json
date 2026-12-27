@@ -2873,7 +2873,7 @@
   "nrc.ui.modules.description.2048": "Slide and merge tiles up to 2048, solo or against a friend.",
   "nrc.ui.modules.description.multi_instance": "Play with several accounts on different servers at once and switch without reconnecting",
   "nrc.ui.modules.value.openKey": "Open instances",
-  "nrc.ui.modules.value.addKey": "Add account",
+  "nrc.ui.modules.value.addKey": "Add instance",
   "nrc.ui.modules.value.pausePreviewsKey": "Pause all previews",
   "nrc.ui.modules.value.showTiles": "Show previews in game",
   "nrc.ui.modules.value.newPreviews": "New accounts open as",
