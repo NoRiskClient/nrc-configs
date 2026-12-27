@@ -2876,7 +2876,7 @@
   "nrc.ui.modules.value.addKey": "Add account",
   "nrc.ui.modules.value.pausePreviewsKey": "Pause all previews",
   "nrc.ui.modules.value.showTiles": "Show previews in game",
-  "nrc.ui.modules.value.tileLayout": "Arrangement",
+  "nrc.ui.modules.value.newPreviews": "New accounts open as",
   "nrc.ui.modules.value.showLastChat": "Show last chat message",
   "nrc.ui.modules.value.previewFps": "Preview FPS",
   "nrc.ui.modules.value.previewDistance": "Background render distance",
