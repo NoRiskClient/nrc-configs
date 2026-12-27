@@ -2888,7 +2888,7 @@
   "nrc.multiinstance.loading": "Loading preview…",
   "nrc.multiinstance.active": "Active",
   "nrc.multiinstance.add": "Add account",
-  "nrc.multiinstance.pause": "Turn preview off",
+  "nrc.multiinstance.pause": "Turn preview off (account stays connected)",
   "nrc.multiinstance.resume": "Turn preview on",
   "nrc.multiinstance.pause_all": "Turn all previews off",
   "nrc.multiinstance.resume_all": "Turn all previews on",

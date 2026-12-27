@@ -2888,7 +2888,7 @@
   "nrc.multiinstance.loading": "Vorschau lädt…",
   "nrc.multiinstance.active": "Aktiv",
   "nrc.multiinstance.add": "Account hinzufügen",
-  "nrc.multiinstance.pause": "Vorschau ausschalten",
+  "nrc.multiinstance.pause": "Vorschau ausschalten (Account bleibt verbunden)",
   "nrc.multiinstance.resume": "Vorschau einschalten",
   "nrc.multiinstance.pause_all": "Alle Vorschauen ausschalten",
   "nrc.multiinstance.resume_all": "Alle Vorschauen einschalten",
