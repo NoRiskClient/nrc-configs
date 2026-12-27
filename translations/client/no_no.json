@@ -2999,6 +2999,7 @@
   "nrc.ui.modules.description.server_preview": "Viser ikonet, meldingen, spillerne og pingen til en server mens du skriver inn adressen i direkte tilkobling.",
   "nrc.ui.modules.description.item_inspect": "Se nærmere på gjenstanden i hånden med en animasjon når du trykker på en tast.",
   "nrc.ui.modules.value.inspectKey": "Inspeksjonstast",
+  "nrc.ui.modules.value.inspectSpeed": "Inspeksjonshastighet",
   "nrc.ui.modules.value.inspectSounds": "Inspeksjonslyder",
   "nrc.error.login_invalid": "Innloggingen din er ikke lenger gyldig. Start spillet på nytt fra launcheren.",
   "nrc.ui.minigames.world.hint.grabbed": "Rull: avstand · Shift: størrelse",
