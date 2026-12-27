@@ -2524,6 +2524,7 @@
   "nrc.cosmetics.spray.error.server_cooldown": "Çok hızlı sprey yapıyorsun",
   "nrc.cosmetics.spray.error.refused": "Bu sprey reddedildi",
   "nrc.ui.modules.value.sprayVisibility": "Sprey Görünürlüğü",
+  "nrc.ui.modules.value.sprayEmote": "Sprey İfadesi",
   "nrc.ui.modules.value.customSky": "Özel Gökyüzü",
   "nrc.ui.modules.description.custom_sky": "Gökyüzünü animasyonlu özel gökyüzleri, renkler ve hava durumuyla değiştirir.",
   "nrc.ui.modules.description.customSky": "Gökyüzünü animasyonlu özel gökyüzleri, renkler ve hava durumuyla değiştirir.",
