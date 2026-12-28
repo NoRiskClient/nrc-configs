@@ -2529,7 +2529,7 @@
   "nrc.ui.modules.value.sprayVisibility": "स्प्रे दृश्यता",
   "nrc.ui.modules.value.sprayEmote": "स्प्रे इमोट",
   "nrc.ui.modules.value.spraySounds": "स्प्रे ध्वनियाँ",
-  "nrc.ui.modules.description.sprays": "चुनें कि आप किसके स्प्रे देखते हैं, स्प्रे करते समय कौन सा इमोट चलता है और ध्वनियाँ हों या नहीं। बंद: आपको कोई स्प्रे नहीं दिखता।",
+  "nrc.ui.modules.description.sprays": "दीवारों पर चित्र स्प्रे करें और चुनें कि आप किसके स्प्रे देखते हैं।",
   "nrc.ui.modules.value.customSky": "कस्टम आकाश",
   "nrc.ui.modules.description.custom_sky": "आकाश को एनिमेटेड कस्टम आकाश, रंगों और मौसम से बदलता है।",
   "nrc.ui.modules.description.customSky": "आकाश को एनिमेटेड कस्टम आकाश, रंगों और मौसम से बदलता है।",

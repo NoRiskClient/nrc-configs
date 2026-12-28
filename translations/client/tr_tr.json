@@ -2527,7 +2527,7 @@
   "nrc.ui.modules.value.sprayVisibility": "Sprey Görünürlüğü",
   "nrc.ui.modules.value.sprayEmote": "Sprey İfadesi",
   "nrc.ui.modules.value.spraySounds": "Sprey Sesleri",
-  "nrc.ui.modules.description.sprays": "Kimin spreylerini göreceğini, sprey yaparken hangi ifadenin oynatılacağını ve seslerin açık olup olmadığını seç. Kapalı: hiç sprey görmezsin.",
+  "nrc.ui.modules.description.sprays": "Duvarlara resimler sprey yap ve kimin spreylerini göreceğini seç.",
   "nrc.ui.modules.value.customSky": "Özel Gökyüzü",
   "nrc.ui.modules.description.custom_sky": "Gökyüzünü animasyonlu özel gökyüzleri, renkler ve hava durumuyla değiştirir.",
   "nrc.ui.modules.description.customSky": "Gökyüzünü animasyonlu özel gökyüzleri, renkler ve hava durumuyla değiştirir.",

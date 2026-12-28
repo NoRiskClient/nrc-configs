@@ -2529,7 +2529,7 @@
   "nrc.ui.modules.value.sprayVisibility": "Visibilità degli spray",
   "nrc.ui.modules.value.sprayEmote": "Emote spray",
   "nrc.ui.modules.value.spraySounds": "Suoni spray",
-  "nrc.ui.modules.description.sprays": "Scegli di chi vedere gli spray, quale emote fare mentre spruzzi e se ci sono suoni. Disattivato: non vedi nessuno spray.",
+  "nrc.ui.modules.description.sprays": "Spruzza immagini sui muri e scegli di chi vedere gli spray.",
   "nrc.ui.modules.value.customSky": "Cielo personalizzato",
   "nrc.ui.modules.description.custom_sky": "Sostituisce il cielo con cieli animati, colori e meteo personalizzati.",
   "nrc.ui.modules.description.customSky": "Sostituisce il cielo con cieli animati, colori e meteo personalizzati.",
