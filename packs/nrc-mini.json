@@ -131,17 +131,17 @@
                 },
                 "1.21.4": {
                     "fabric": {
-                        "identifier": "26.4.6445275-working+fabric.1.21.4",
+                        "identifier": "26.4.7685437-working+fabric.1.21.4",
                         "filename": null,
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.6445275-working+forge.1.21.4",
+                        "identifier": "26.4.7685437-working+forge.1.21.4",
                         "filename": null,
                         "source": null
                     },
                     "neoforge": {
-                        "identifier": "26.4.6445275-working+neoforge.1.21.4",
+                        "identifier": "26.4.7685437-working+neoforge.1.21.4",
                         "filename": null,
                         "source": null
                     }
@@ -238,12 +238,12 @@
                         "source": null
                     },
                     "forge": {
-                        "identifier": "26.4.6445275-working+forge.1.21.11",
+                        "identifier": "26.4.7685437-working+forge.1.21.11",
                         "filename": null,
                         "source": null
                     },
                     "neoforge": {
-                        "identifier": "26.4.6445275-working+neoforge.1.21.11",
+                        "identifier": "26.4.7685437-working+neoforge.1.21.11",
                         "filename": null,
                         "source": null
                     }
